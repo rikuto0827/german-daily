@@ -2953,8 +2953,132 @@ const GERMAN_REPORTS = [
     { question: "やることがあって忙しいと伝えるフレーズはどれ？", choices: ["Ich habe zu tun.", "Keine Ursache!", "Mach schnell!", "Das macht nichts."], answerIndex: 0, explanation: "„Ich habe zu tun.“は「やることがある、忙しい」という定番フレーズ。" }
   ]
 }
+,
+{
+  date: "2026-10-10",
+  dateLabel: "2026年10月10日（土・復習）",
+  readTimeMin: 12,
+  coreItems: [
+    {
+      type: "noun", term: "die Firma", plural: "die Firmen",
+      meaning_ja: "会社、企業",
+      examples: [
+        { de: "Ich arbeite bei einer großen Firma.", ja: "私は大きな会社で働いています。" },
+        { de: "Die Firma hat viele Mitarbeiter.", ja: "その会社には多くの社員がいます。" }
+      ],
+      related: [ { term: "das Unternehmen", note_ja: "「企業」。Firmaとほぼ同じ意味で使われる、より書き言葉的な類義語。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Firmen で語尾に -n を付ける規則的なパターン。「〜で働く」は bei＋Dativ（3格）を使い、„bei einer Firma arbeiten“の形が基本。"
+    },
+    {
+      type: "noun", term: "der Termin", plural: "die Termine",
+      meaning_ja: "予定、約束の日時、面談",
+      examples: [
+        { de: "Ich habe heute einen Termin beim Arzt.", ja: "私は今日、医者の予約があります。" },
+        { de: "Wann ist dein nächster Termin?", ja: "あなたの次の予定はいつですか？" }
+      ],
+      related: [ { term: "der Kalender", note_ja: "「カレンダー、予定表」。Terminを管理するときに使う関連語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Termine で語尾に -e を付ける規則的なパターン。„einen Termin machen“（予約を取る）、„einen Termin haben“（予定がある）という組み合わせが頻出。"
+    },
+    {
+      type: "noun", term: "der Schrank", plural: "die Schränke",
+      meaning_ja: "たんす、収納家具",
+      examples: [
+        { de: "Der Schrank ist voller Kleidung.", ja: "そのたんすは服でいっぱいです。" },
+        { de: "Ich räume meine Kleidung in den Schrank.", ja: "私は服をたんすにしまいます。" }
+      ],
+      related: [ { term: "das Regal", note_ja: "「棚」。Schrank（扉付きの収納家具）に対し、Regalは扉のない開いた棚を指す。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Schränke で語幹の母音がウムラウト化するパターン（a→ä）。der Garten→die Gärtenと同じタイプ。„in den Schrank räumen“（たんすにしまう）のように4格（Akkusativ）と組み合わせて使う。"
+    },
+    {
+      type: "verb", term: "anrufen", conjugation: "ich rufe an / du rufst an / er-sie-es ruft an",
+      meaning_ja: "電話をかける",
+      examples: [
+        { de: "Ich rufe meinen Chef an.", ja: "私は上司に電話をかけます。" },
+        { de: "Rufst du mich nach der Arbeit an?", ja: "仕事の後に私に電話してくれますか？" }
+      ],
+      related: [ { term: "das Telefon", note_ja: "「電話（機）」。anrufenするときに使う道具。" } ],
+      explanation_ja: "分離動詞（rufen＋an）。文中では前綴り an が文末に移動する（例: Ich rufe dich an.）。rufenだけだと「呼ぶ」という意味で、anを付けることで「電話をかける」という意味に変わる。"
+    },
+    {
+      type: "verb", term: "aufhören", conjugation: "ich höre auf / du hörst auf / er-sie-es hört auf",
+      meaning_ja: "やめる、終える",
+      examples: [
+        { de: "Ich höre um siebzehn Uhr mit der Arbeit auf.", ja: "私は17時に仕事を終えます。" },
+        { de: "Hör bitte auf zu reden!", ja: "どうかおしゃべりをやめてください！" }
+      ],
+      related: [ { term: "anfangen", note_ja: "「始める」。aufhörenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（規則動詞）。前綴り auf- は人称変化すると文末に移動する。„aufhören + zu + 不定形“（〜するのをやめる）の形もよく使われる。"
+    },
+    {
+      type: "verb", term: "vergessen", conjugation: "ich vergesse / du vergisst / er-sie-es vergisst",
+      meaning_ja: "忘れる",
+      examples: [
+        { de: "Ich vergesse oft meinen Schlüssel.", ja: "私はよく鍵を忘れます。" },
+        { de: "Vergiss das nicht!", ja: "それを忘れないで！" }
+      ],
+      related: [ { term: "sich erinnern", note_ja: "「思い出す、覚えている」。vergessen（忘れる）と対になる再帰動詞。" } ],
+      explanation_ja: "不規則動詞（幹母音変化 e→i）。geben・nehmen・treffenと同じ変化パターンで、語幹が-ssで終わるためduとerの形がどちらも vergisst になる（heißenのheißtと同じ現象）。命令形„Vergiss (das) nicht!“は日常会話でよく使う。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "pünktlich",
+      meaning_ja: "時間通りの、時間に正確な",
+      examples: [
+        { de: "Er ist immer pünktlich.", ja: "彼はいつも時間通りです。" },
+        { de: "Bitte sei morgen pünktlich!", ja: "明日は時間通りに来てね！" }
+      ],
+      related: [ { term: "unpünktlich", note_ja: "「時間に遅れる、不正確な」。un-を付けると反対の意味になるパターン。" } ],
+      explanation_ja: "時間の正確さを表す基本形容詞。ドイツでは時間厳守が重視される文化があり、仕事や約束の場面で非常によく使われる語。"
+    },
+    {
+      term: "ruhig",
+      meaning_ja: "静かな、落ち着いた",
+      examples: [
+        { de: "Das Büro ist heute sehr ruhig.", ja: "そのオフィスは今日とても静かです。" },
+        { de: "Er bleibt auch in Stresssituationen ruhig.", ja: "彼はストレスの多い状況でも落ち着いています。" }
+      ],
+      related: [ { term: "laut", note_ja: "「うるさい」。ruhigの対義語。" } ],
+      explanation_ja: "場所の静けさだけでなく、人の性格の「落ち着き」も表せる基本形容詞。既出の laut（うるさい）と対で覚えると効率的。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Keine Ursache!",
+      meaning_ja: "どういたしまして、気にしないで",
+      examples: [
+        { de: "Danke für deine Hilfe! – Keine Ursache!", ja: "助けてくれてありがとう！—どういたしまして！" },
+        { de: "Keine Ursache, das mache ich gern.", ja: "気にしないで、喜んでやるよ。" }
+      ],
+      explanation_ja: "„Bitte schön!“と同様にお礼への返答として使える表現。直訳は「原因なし」で、「大したことではない」という気持ちを表す。"
+    },
+    {
+      phrase: "Setz dich!",
+      meaning_ja: "座って！",
+      examples: [
+        { de: "Setz dich bitte!", ja: "どうぞ座ってください！" },
+        { de: "Setz dich, das Essen ist fertig.", ja: "座って、料理ができたよ。" }
+      ],
+      explanation_ja: "再帰動詞 sich setzen（座る、動作）の命令形。すでに学んだ sitzen（座っている、状態）との違いに注意：setzenは「座る動作」、sitzenは「座っている状態」を表す。"
+    }
+  ],
+  grammarTip: {
+    title: "今週の復習：接続詞weil・時の前置詞・Dativ前置詞のまとめ",
+    body_ja: "今週は3つの重要文法を学びました。①weil（〜なので）で始まる理由を表す文では、動詞が必ず文末に移動します（通常の語順のままのdennとの違いに注意）。②時を表す前置詞は単位によって使い分け、時刻にはum（um acht Uhr）、曜日・日付にはam（am Montag）、月・季節・年にはim（im Oktober）を使います。③mit・nach・bei・von・zu・aus・seitは意味に関わらず常にDativ（3格）を取る前置詞です。どれも「文中の役割や決まりによって語順・語形が変わる」という共通点を意識して復習しましょう。"
+  },
+  todayQuiz: [
+    { question: "「die Firma」の複数形は？", choices: ["die Firmen", "die Firmas", "die Firma", "der Firmen"], answerIndex: 0, explanation: "-aで終わる女性名詞Firmaの複数形は語尾を-enに変えてdie Firmenになる。" },
+    { question: "「Termin」の意味として正しいものは？", choices: ["予定、約束の日時", "休憩", "会社、企業", "たんす"], answerIndex: 0, explanation: "Terminは「予定、約束の日時、面談」を意味する男性名詞。" },
+    { question: "「Schrank（たんす）」の複数形は？", choices: ["die Schränke", "die Schranke", "die Schränken", "der Schränke"], answerIndex: 0, explanation: "複数形はdie Schränkeで、語幹の母音がウムラウト化するパターン（a→ä）。" },
+    { question: "Ergänze: „___ du mich nach der Arbeit an?\"（anrufenを正しい形に）", choices: ["Rufe", "Rufst", "Ruft", "Rufen"], answerIndex: 1, explanation: "anrufenは分離動詞。主語duの形はrufstで、前綴りanは文末に残る。" },
+    { question: "Ergänze: „Du ___ oft deinen Schlüssel.\"（vergessenを正しい形に）", choices: ["vergesse", "vergisst", "vergesst", "vergessen"], answerIndex: 1, explanation: "vergessenは不規則動詞（e→i）で、語幹が-ssで終わるためduとerの形がどちらもvergisstになる。" },
+    { question: "「pünktlich」の反対の意味を持つ語は？", choices: ["unpünktlich", "unruhig", "unhöflich", "unordentlich"], answerIndex: 0, explanation: "pünktlich（時間通りの）の反対はun-を付けたunpünktlich。" },
+    { question: "„Ich bin müde, ___ ich schlecht geschlafen habe.\"（weilを使う場合の正しい語順）", choices: ["weil ich schlecht geschlafen habe", "weil habe ich schlecht geschlafen", "weil ich habe schlecht geschlafen", "weil geschlafen ich habe schlecht"], answerIndex: 0, explanation: "weil（〜なので）で始まる文では、動詞（ここではhabe）が文末に置かれる。" },
+    { question: "常にDativ（3格）を取る前置詞はどれ？", choices: ["seit", "für", "ohne", "durch"], answerIndex: 0, explanation: "seitは常にDativを取る前置詞。für/ohne/durchは常にAkkusativを取る。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-11-28)
+// ── END_DATA ──  (last sync: 2026-12-01)
 
 function esc(s){
   if(s===undefined||s===null) return '';
