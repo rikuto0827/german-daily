@@ -146,130 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-10-10",
-  dateLabel: "2026年10月10日（土・復習）",
-  readTimeMin: 12,
-  coreItems: [
-    {
-      type: "noun", term: "die Firma", plural: "die Firmen",
-      meaning_ja: "会社、企業",
-      examples: [
-        { de: "Ich arbeite bei einer großen Firma.", ja: "私は大きな会社で働いています。" },
-        { de: "Die Firma hat viele Mitarbeiter.", ja: "その会社には多くの社員がいます。" }
-      ],
-      related: [ { term: "das Unternehmen", note_ja: "「企業」。Firmaとほぼ同じ意味で使われる、より書き言葉的な類義語。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Firmen で語尾に -n を付ける規則的なパターン。「〜で働く」は bei＋Dativ（3格）を使い、„bei einer Firma arbeiten“の形が基本。"
-    },
-    {
-      type: "noun", term: "der Termin", plural: "die Termine",
-      meaning_ja: "予定、約束の日時、面談",
-      examples: [
-        { de: "Ich habe heute einen Termin beim Arzt.", ja: "私は今日、医者の予約があります。" },
-        { de: "Wann ist dein nächster Termin?", ja: "あなたの次の予定はいつですか？" }
-      ],
-      related: [ { term: "der Kalender", note_ja: "「カレンダー、予定表」。Terminを管理するときに使う関連語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Termine で語尾に -e を付ける規則的なパターン。„einen Termin machen“（予約を取る）、„einen Termin haben“（予定がある）という組み合わせが頻出。"
-    },
-    {
-      type: "noun", term: "der Schrank", plural: "die Schränke",
-      meaning_ja: "たんす、収納家具",
-      examples: [
-        { de: "Der Schrank ist voller Kleidung.", ja: "そのたんすは服でいっぱいです。" },
-        { de: "Ich räume meine Kleidung in den Schrank.", ja: "私は服をたんすにしまいます。" }
-      ],
-      related: [ { term: "das Regal", note_ja: "「棚」。Schrank（扉付きの収納家具）に対し、Regalは扉のない開いた棚を指す。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Schränke で語幹の母音がウムラウト化するパターン（a→ä）。der Garten→die Gärtenと同じタイプ。„in den Schrank räumen“（たんすにしまう）のように4格（Akkusativ）と組み合わせて使う。"
-    },
-    {
-      type: "verb", term: "anrufen", conjugation: "ich rufe an / du rufst an / er-sie-es ruft an",
-      meaning_ja: "電話をかける",
-      examples: [
-        { de: "Ich rufe meinen Chef an.", ja: "私は上司に電話をかけます。" },
-        { de: "Rufst du mich nach der Arbeit an?", ja: "仕事の後に私に電話してくれますか？" }
-      ],
-      related: [ { term: "das Telefon", note_ja: "「電話（機）」。anrufenするときに使う道具。" } ],
-      explanation_ja: "分離動詞（rufen＋an）。文中では前綴り an が文末に移動する（例: Ich rufe dich an.）。rufenだけだと「呼ぶ」という意味で、anを付けることで「電話をかける」という意味に変わる。"
-    },
-    {
-      type: "verb", term: "aufhören", conjugation: "ich höre auf / du hörst auf / er-sie-es hört auf",
-      meaning_ja: "やめる、終える",
-      examples: [
-        { de: "Ich höre um siebzehn Uhr mit der Arbeit auf.", ja: "私は17時に仕事を終えます。" },
-        { de: "Hör bitte auf zu reden!", ja: "どうかおしゃべりをやめてください！" }
-      ],
-      related: [ { term: "anfangen", note_ja: "「始める」。aufhörenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（規則動詞）。前綴り auf- は人称変化すると文末に移動する。„aufhören + zu + 不定形“（〜するのをやめる）の形もよく使われる。"
-    },
-    {
-      type: "verb", term: "vergessen", conjugation: "ich vergesse / du vergisst / er-sie-es vergisst",
-      meaning_ja: "忘れる",
-      examples: [
-        { de: "Ich vergesse oft meinen Schlüssel.", ja: "私はよく鍵を忘れます。" },
-        { de: "Vergiss das nicht!", ja: "それを忘れないで！" }
-      ],
-      related: [ { term: "sich erinnern", note_ja: "「思い出す、覚えている」。vergessen（忘れる）と対になる再帰動詞。" } ],
-      explanation_ja: "不規則動詞（幹母音変化 e→i）。geben・nehmen・treffenと同じ変化パターンで、語幹が-ssで終わるためduとerの形がどちらも vergisst になる（heißenのheißtと同じ現象）。命令形„Vergiss (das) nicht!“は日常会話でよく使う。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "pünktlich",
-      meaning_ja: "時間通りの、時間に正確な",
-      examples: [
-        { de: "Er ist immer pünktlich.", ja: "彼はいつも時間通りです。" },
-        { de: "Bitte sei morgen pünktlich!", ja: "明日は時間通りに来てね！" }
-      ],
-      related: [ { term: "unpünktlich", note_ja: "「時間に遅れる、不正確な」。un-を付けると反対の意味になるパターン。" } ],
-      explanation_ja: "時間の正確さを表す基本形容詞。ドイツでは時間厳守が重視される文化があり、仕事や約束の場面で非常によく使われる語。"
-    },
-    {
-      term: "ruhig",
-      meaning_ja: "静かな、落ち着いた",
-      examples: [
-        { de: "Das Büro ist heute sehr ruhig.", ja: "そのオフィスは今日とても静かです。" },
-        { de: "Er bleibt auch in Stresssituationen ruhig.", ja: "彼はストレスの多い状況でも落ち着いています。" }
-      ],
-      related: [ { term: "laut", note_ja: "「うるさい」。ruhigの対義語。" } ],
-      explanation_ja: "場所の静けさだけでなく、人の性格の「落ち着き」も表せる基本形容詞。既出の laut（うるさい）と対で覚えると効率的。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Keine Ursache!",
-      meaning_ja: "どういたしまして、気にしないで",
-      examples: [
-        { de: "Danke für deine Hilfe! – Keine Ursache!", ja: "助けてくれてありがとう！—どういたしまして！" },
-        { de: "Keine Ursache, das mache ich gern.", ja: "気にしないで、喜んでやるよ。" }
-      ],
-      explanation_ja: "„Bitte schön!“と同様にお礼への返答として使える表現。直訳は「原因なし」で、「大したことではない」という気持ちを表す。"
-    },
-    {
-      phrase: "Setz dich!",
-      meaning_ja: "座って！",
-      examples: [
-        { de: "Setz dich bitte!", ja: "どうぞ座ってください！" },
-        { de: "Setz dich, das Essen ist fertig.", ja: "座って、料理ができたよ。" }
-      ],
-      explanation_ja: "再帰動詞 sich setzen（座る、動作）の命令形。すでに学んだ sitzen（座っている、状態）との違いに注意：setzenは「座る動作」、sitzenは「座っている状態」を表す。"
-    }
-  ],
-  grammarTip: {
-    title: "今週の復習：接続詞weil・時の前置詞・Dativ前置詞のまとめ",
-    body_ja: "今週は3つの重要文法を学びました。①weil（〜なので）で始まる理由を表す文では、動詞が必ず文末に移動します（通常の語順のままのdennとの違いに注意）。②時を表す前置詞は単位によって使い分け、時刻にはum（um acht Uhr）、曜日・日付にはam（am Montag）、月・季節・年にはim（im Oktober）を使います。③mit・nach・bei・von・zu・aus・seitは意味に関わらず常にDativ（3格）を取る前置詞です。どれも「文中の役割や決まりによって語順・語形が変わる」という共通点を意識して復習しましょう。"
-  },
-  todayQuiz: [
-    { question: "「die Firma」の複数形は？", choices: ["die Firmen", "die Firmas", "die Firma", "der Firmen"], answerIndex: 0, explanation: "-aで終わる女性名詞Firmaの複数形は語尾を-enに変えてdie Firmenになる。" },
-    { question: "「Termin」の意味として正しいものは？", choices: ["予定、約束の日時", "休憩", "会社、企業", "たんす"], answerIndex: 0, explanation: "Terminは「予定、約束の日時、面談」を意味する男性名詞。" },
-    { question: "「Schrank（たんす）」の複数形は？", choices: ["die Schränke", "die Schranke", "die Schränken", "der Schränke"], answerIndex: 0, explanation: "複数形はdie Schränkeで、語幹の母音がウムラウト化するパターン（a→ä）。" },
-    { question: "Ergänze: „___ du mich nach der Arbeit an?\"（anrufenを正しい形に）", choices: ["Rufe", "Rufst", "Ruft", "Rufen"], answerIndex: 1, explanation: "anrufenは分離動詞。主語duの形はrufstで、前綴りanは文末に残る。" },
-    { question: "Ergänze: „Du ___ oft deinen Schlüssel.\"（vergessenを正しい形に）", choices: ["vergesse", "vergisst", "vergesst", "vergessen"], answerIndex: 1, explanation: "vergessenは不規則動詞（e→i）で、語幹が-ssで終わるためduとerの形がどちらもvergisstになる。" },
-    { question: "「pünktlich」の反対の意味を持つ語は？", choices: ["unpünktlich", "unruhig", "unhöflich", "unordentlich"], answerIndex: 0, explanation: "pünktlich（時間通りの）の反対はun-を付けたunpünktlich。" },
-    { question: "„Ich bin müde, ___ ich schlecht geschlafen habe.\"（weilを使う場合の正しい語順）", choices: ["weil ich schlecht geschlafen habe", "weil habe ich schlecht geschlafen", "weil ich habe schlecht geschlafen", "weil geschlafen ich habe schlecht"], answerIndex: 0, explanation: "weil（〜なので）で始まる文では、動詞（ここではhabe）が文末に置かれる。" },
-    { question: "常にDativ（3格）を取る前置詞はどれ？", choices: ["seit", "für", "ohne", "durch"], answerIndex: 0, explanation: "seitは常にDativを取る前置詞。für/ohne/durchは常にAkkusativを取る。" }
-  ]
-}
-,
-{
   date: "2026-10-13",
   dateLabel: "2026年10月13日（火）",
   readTimeMin: 18,
@@ -1983,8 +1859,141 @@ const GERMAN_REPORTS = [
     { question: "カードで支払えるか確認したいときに使うフレーズはどれ？", choices: ["Kann ich mit Karte bezahlen?", "Wie komme ich zum Bahnhof?", "Ich habe meine PIN vergessen.", "Gute Reise!"], answerIndex: 0, explanation: "「カードで払えますか？」は Kann ich mit Karte bezahlen? という。" }
   ]
 }
+,
+{
+  date: "2026-12-01",
+  dateLabel: "2026年12月1日（火）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Winter", plural: "die Winter",
+      meaning_ja: "冬",
+      examples: [
+        { de: "Der Winter ist meine Lieblingsjahreszeit.", ja: "冬は私の一番好きな季節です。" },
+        { de: "Im Winter schneit es oft.", ja: "冬にはよく雪が降ります。" }
+      ],
+      related: [ { term: "der Sommer", note_ja: "「夏」。Winterと対になる季節を表す語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Winter で変化しない無変化パターン（der Lehrer・das Fensterと同じグループ）。季節を表す語は „im + 季節“ の形で使い、„im Winter“（冬に）のように前置詞imと組み合わせるのが基本。"
+    },
+    {
+      type: "noun", term: "die Kerze", plural: "die Kerzen",
+      meaning_ja: "ろうそく",
+      examples: [
+        { de: "Wir zünden heute die erste Kerze an.", ja: "私たちは今日、最初のろうそくに火をつけます。" },
+        { de: "Die Kerze brennt sehr ruhig.", ja: "そのろうそくは静かに燃えています。" }
+      ],
+      related: [ { term: "anzünden", note_ja: "「火をつける」。Kerzeと一緒によく使われる分離動詞。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Kerzen で語尾に -n を付ける規則的なパターン。アドベント（Advent）の時期には毎週日曜日に一本ずつKerzeに火をつける習慣があり、12月によく使われる季節の単語。"
+    },
+    {
+      type: "noun", term: "der Stern", plural: "die Sterne",
+      meaning_ja: "星",
+      examples: [
+        { de: "Der Himmel ist voller Sterne.", ja: "空は星でいっぱいです。" },
+        { de: "Im Dezember sieht man viele Sterne als Dekoration.", ja: "12月には飾りとして多くの星を見かけます。" }
+      ],
+      related: [ { term: "der Himmel", note_ja: "「空」。Sternが見える場所を表す語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Sterne で語尾に -e を付ける規則的なパターン。クリスマスの時期には窓や部屋の飾りとしてStern型のライトがよく使われる。"
+    },
+    {
+      type: "verb", term: "schneien", conjugation: "ich schneie / du schneist / er-sie-es schneit",
+      meaning_ja: "雪が降る",
+      examples: [
+        { de: "Es schneit heute den ganzen Tag.", ja: "今日は一日中雪が降っています。" },
+        { de: "Schneit es morgen auch?", ja: "明日も雪は降りますか？" }
+      ],
+      related: [ { term: "der Schnee", note_ja: "「雪」。schneien（雪が降る）の名詞形。" } ],
+      explanation_ja: "規則動詞（語幹 schnei- に -e/-st/-t を付ける）。regnen（雨が降る）と同じく天候を表す非人称動詞で、主語には常にes（それ）を使い、実際には„es schneit“（雪が降る）の形でしか使わない点に注意。"
+    },
+    {
+      type: "verb", term: "feiern", conjugation: "ich feiere / du feierst / er-sie-es feiert",
+      meaning_ja: "祝う、パーティーをする",
+      examples: [
+        { de: "Wir feiern dieses Jahr zusammen Weihnachten.", ja: "私たちは今年一緒にクリスマスを祝います。" },
+        { de: "Feierst du deinen Geburtstag groß?", ja: "あなたは誕生日を盛大に祝いますか？" }
+      ],
+      related: [ { term: "die Feier", note_ja: "「祝賀会、パーティー」。feiernから作られる名詞。" } ],
+      explanation_ja: "規則動詞（語幹 feier- に -e/-st/-t を付ける）。語幹がすでに -er で終わるため、ich形は feiere のように -e が重なる形になる点に注意。誕生日や祝日など「お祝いする」場面で広く使われる基本動詞。"
+    },
+    {
+      type: "verb", term: "schenken", conjugation: "ich schenke / du schenkst / er-sie-es schenkt",
+      meaning_ja: "（人に物を）プレゼントする",
+      examples: [
+        { de: "Ich schenke meiner Mutter einen Schal.", ja: "私は母にマフラーをプレゼントします。" },
+        { de: "Was schenkst du deinem Vater zu Weihnachten?", ja: "あなたはクリスマスに父に何をプレゼントしますか？" }
+      ],
+      related: [ { term: "das Geschenk", note_ja: "「プレゼント」。schenkenから作られる名詞。" } ],
+      explanation_ja: "規則動詞。„jemandem（Dativ）etwas（Akkusativ）schenken“（人[3格]に物[4格]をプレゼントする）という形で、Dativ（人）とAkkusativ（物）の両方を取る点がポイント。贈り物の場面で頻出する動詞。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "weiß",
+      meaning_ja: "白い",
+      examples: [
+        { de: "Die Berge sind im Winter weiß.", ja: "山々は冬に白くなります。" },
+        { de: "Sie trägt ein weißes Kleid.", ja: "彼女は白いドレスを着ています。" }
+      ],
+      related: [ { term: "der Schnee", note_ja: "「雪」。weiß（白い）で表されることが多い自然現象。" } ],
+      explanation_ja: "色を表す基本形容詞。名詞の前に置くときは語尾変化し„ein weißes Kleid“（中性・Akkusativ）のようになる。雪（Schnee）の色を表すときによく使われる。"
+    },
+    {
+      term: "gemütlich",
+      meaning_ja: "居心地が良い、くつろげる",
+      examples: [
+        { de: "Das Café ist sehr gemütlich.", ja: "そのカフェはとても居心地が良いです。" },
+        { de: "Wir sitzen gemütlich zu Hause.", ja: "私たちは家でくつろいで過ごしています。" }
+      ],
+      related: [ { term: "die Gemütlichkeit", note_ja: "「居心地の良さ」。gemütlichから作られる名詞。" } ],
+      explanation_ja: "場所や雰囲気の「居心地の良さ」を表す、ドイツ語らしい基本形容詞。冬に家の中で暖かくくつろぐ様子を表すときに特によく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Frohe Weihnachten!",
+      meaning_ja: "メリークリスマス！",
+      examples: [
+        { de: "Frohe Weihnachten und ein gutes neues Jahr!", ja: "メリークリスマス、そして良いお年を！" },
+        { de: "Ich wünsche dir Frohe Weihnachten!", ja: "あなたにメリークリスマスを！" }
+      ],
+      explanation_ja: "クリスマスの時期に使う定番の挨拶。froh（嬉しい、楽しい）とWeihnachten（クリスマス）を組み合わせた表現で、口頭でもカードでもよく使われる。"
+    },
+    {
+      phrase: "Guten Rutsch!",
+      meaning_ja: "良いお年を！",
+      examples: [
+        { de: "Guten Rutsch ins neue Jahr!", ja: "良いお年を！（新しい年へ良いスタートを）" },
+        { de: "Wir sehen uns 2027. Guten Rutsch!", ja: "2027年に会いましょう。良いお年を！" }
+      ],
+      explanation_ja: "大晦日や年末に言う決まり文句。直訳は「良い滑り」で、新しい年へスムーズに移れますように、という意味合いのくだけた表現。"
+    },
+    {
+      phrase: "Wie schön!",
+      meaning_ja: "なんて素敵！",
+      examples: [
+        { de: "Du hast ein Geschenk für mich? Wie schön!", ja: "私にプレゼントがあるの？なんて素敵！" },
+        { de: "Wie schön, dass du da bist!", ja: "あなたがここにいてくれて、なんて素敵なこと！" }
+      ],
+      explanation_ja: "感動や喜びを表すときに使う短い決まり文句。形容詞schön（美しい、素敵な）をそのまま感嘆文として使う、日常会話で頻出のリアクション表現。"
+    }
+  ],
+  grammarTip: {
+    title: "日付の言い方：am 1. Dezember — 序数（Ordnungszahl）の基本",
+    body_ja: "ドイツ語で日付を言うときは「am＋序数（Ordnungszahl）＋月」の形を使います。序数は1〜19までは基数に -te を、20以降は -ste を付けて作ります（例：drei→der dritte、zwanzig→der zwanzigste）。日付では序数の後にピリオドを付けて省略形で書くのが一般的で、„am 1. Dezember“（12月1日に）のように表します。eins→erste、drei→dritte、sieben→siebteなど一部は不規則に変化するので、よく使う日付の数字から覚えていきましょう。"
+  },
+  todayQuiz: [
+    { question: "「der Winter」の複数形は？", choices: ["die Winter", "die Wintere", "die Winters", "der Winter"], answerIndex: 0, explanation: "-erで終わる男性名詞Winterの複数形は変化しないdie Winter（der Lehrer, das Fensterと同じ無変化パターン）。" },
+    { question: "「die Kerze」の複数形は？", choices: ["die Kerzen", "die Kerzes", "die Kerze", "der Kerzen"], answerIndex: 0, explanation: "-eで終わる女性名詞Kerzeの複数形は語尾に-nを付けるdie Kerzenという規則的なパターン。" },
+    { question: "Ergänze: „Im Dezember ___ es oft.\"（schneienを正しい形に）", choices: ["schneie", "schneist", "schneit", "schneien"], answerIndex: 2, explanation: "schneienは天候を表す非人称動詞で、主語esの形は常にschneit（規則動詞の3人称単数語尾-t）。" },
+    { question: "Ergänze: „Wir ___ dieses Jahr zusammen Weihnachten.\"（feiernを正しい形に）", choices: ["feiere", "feierst", "feiert", "feiern"], answerIndex: 3, explanation: "主語がwir（1人称複数）なので語尾は-en。feiernが正解。" },
+    { question: "Ergänze: „Ich ___ meiner Mutter einen Schal.\"（schenkenを正しい形に）", choices: ["schenke", "schenkst", "schenkt", "schenken"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。schenkenは„人[Dativ]に物[Akkusativ]をプレゼントする\"の形で使う。" },
+    { question: "「gemütlich」の意味として正しいものは？", choices: ["居心地が良い、くつろげる", "忙しい、せわしない", "退屈な", "新鮮な"], answerIndex: 0, explanation: "gemütlichは場所や雰囲気の「居心地の良さ」を表す形容詞。" },
+    { question: "「weiß」の意味として正しいものは？", choices: ["白い", "黒い", "赤い", "青い"], answerIndex: 0, explanation: "weißは色を表す基本形容詞で「白い」という意味。" },
+    { question: "„Mein Geburtstag ist ___ 3. Mai.\"（日付を表す正しい前置詞）", choices: ["am", "im", "um", "an"], answerIndex: 0, explanation: "日付（日にち）を表すときは „am＋序数“ の形を使う。amはan+demの融合形。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-11-28)
+// ── END_DATA ──  (last sync: 2026-12-01)
 
 function esc(s){
   if(s===undefined||s===null) return '';
