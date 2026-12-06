@@ -3220,8 +3220,141 @@ const GERMAN_REPORTS = [
     { question: "食事の前に乾杯するときに使うフレーズはどれ？", choices: ["Prost!", "Kein Problem!", "Bis bald!", "Alles Gute!"], answerIndex: 0, explanation: "Prost!は飲み物を飲む前に言う乾杯の決まり文句。" }
   ]
 }
+,
+{
+  date: "2026-10-14",
+  dateLabel: "2026年10月14日（水）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Kopf", plural: "die Köpfe",
+      meaning_ja: "頭",
+      examples: [
+        { de: "Mein Kopf tut weh.", ja: "頭が痛いです。" },
+        { de: "Er hat einen großen Kopf.", ja: "彼は頭が大きいです。" }
+      ],
+      related: [ { term: "der Bauch", note_ja: "「お腹」。体の部位を表す基本語として一緒に覚えておきたい。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Köpfe で語幹の母音がウムラウト化するパターン（o→ö）。„Kopfschmerzen“（頭痛）のように複合語としてもよく使われる、体の部位の基本語。"
+    },
+    {
+      type: "noun", term: "der Bauch", plural: "die Bäuche",
+      meaning_ja: "お腹、腹部",
+      examples: [
+        { de: "Mein Bauch tut weh.", ja: "お腹が痛いです。" },
+        { de: "Nach dem Essen ist mein Bauch voll.", ja: "食事の後、私のお腹はいっぱいです。" }
+      ],
+      related: [ { term: "der Kopf", note_ja: "「頭」。体の部位を表す基本語として一緒に覚えておきたい。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Bäuche で語幹の母音がウムラウト化するパターン（au→äu）。„Bauchschmerzen“（腹痛）のように„Schmerzen“と組み合わせて痛みを表すことが多い。"
+    },
+    {
+      type: "noun", term: "die Erkältung", plural: "die Erkältungen",
+      meaning_ja: "風邪",
+      examples: [
+        { de: "Ich habe eine Erkältung.", ja: "私は風邪をひいています。" },
+        { de: "Im Winter habe ich oft eine Erkältung.", ja: "冬に私はよく風邪をひきます。" }
+      ],
+      related: [ { term: "der Arzt / die Ärztin", note_ja: "「医者（男性形／女性形）」。Erkältungがひどいときに訪ねる相手。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Erkältungen で語尾に -en を付ける規則的なパターン。„eine Erkältung haben“（風邪をひいている）の形で使うのが基本で、動詞erkälten（冷やす）から派生した名詞。"
+    },
+    {
+      type: "verb", term: "husten", conjugation: "ich huste / du hustest / er-sie-es hustet",
+      meaning_ja: "咳をする",
+      examples: [
+        { de: "Ich huste seit zwei Tagen.", ja: "私は2日前から咳をしています。" },
+        { de: "Hustest du noch?", ja: "まだ咳が出ていますか？" }
+      ],
+      related: [ { term: "die Erkältung", note_ja: "「風邪」。hustenはErkältungの代表的な症状の一つ。" } ],
+      explanation_ja: "規則動詞だが、語幹 hust- が -t で終わるため、warten・öffnenと同じ理由で du/er の形に -e- が入り hustest/hustet になる。体の症状を伝える基本動詞の一つ。"
+    },
+    {
+      type: "verb", term: "sich fühlen", conjugation: "ich fühle mich / du fühlst dich / er-sie-es fühlt sich",
+      meaning_ja: "（自分が）〜だと感じる",
+      examples: [
+        { de: "Ich fühle mich heute nicht gut.", ja: "私は今日気分が良くありません。" },
+        { de: "Wie fühlst du dich?", ja: "気分はどうですか？" }
+      ],
+      related: [ { term: "fühlen", note_ja: "再帰代名詞sichを付けずに使うと「（物を）触って感じる」という別の意味になる。" } ],
+      explanation_ja: "再帰動詞（規則変化＋再帰代名詞）。主語に応じてmich/dich/sich等の4格の再帰代名詞を動詞の直後に置く。„sich fühlen＋形容詞“（〜な気分だ）の形で体調や気分を伝える頻出表現。"
+    },
+    {
+      type: "verb", term: "frieren", conjugation: "ich friere / du frierst / er-sie-es friert",
+      meaning_ja: "寒く感じる、凍える",
+      examples: [
+        { de: "Ich friere, mir ist kalt.", ja: "寒くて凍えそうです。" },
+        { de: "Im Winter friert sie oft.", ja: "冬、彼女はよく寒がります。" }
+      ],
+      related: [ { term: "kalt", note_ja: "「寒い」。frieren（凍える）の原因となる形容詞。" } ],
+      explanation_ja: "現在人称変化は規則的（過去形frorや過去分詞gefrorenは不規則）。„mir ist kalt“（私は寒い）と似た意味だが、frierenは主語（人）が「寒く感じる」ことを動詞で直接表す点が異なる。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "krank",
+      meaning_ja: "病気の",
+      examples: [
+        { de: "Mein Bruder ist krank.", ja: "私の兄は病気です。" },
+        { de: "Ich bin seit gestern krank.", ja: "私は昨日から病気です。" }
+      ],
+      related: [ { term: "gesund", note_ja: "「健康な」。krankの対義語。" } ],
+      explanation_ja: "体調不良を表す基本形容詞。„krank sein“（病気である）の形で使い、学校や仕事を休む理由を説明するときに頻出する。"
+    },
+    {
+      term: "gesund",
+      meaning_ja: "健康な",
+      examples: [
+        { de: "Obst und Gemüse sind gesund.", ja: "果物と野菜は健康的です。" },
+        { de: "Zum Glück ist meine Familie gesund.", ja: "幸い、私の家族は健康です。" }
+      ],
+      related: [ { term: "krank", note_ja: "「病気の」。gesundの対義語。" } ],
+      explanation_ja: "krankの対義語で、人の健康状態だけでなく食べ物の「健康的さ」を表すときにも使う（gesundes Essen＝健康的な食事）。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Mir geht es nicht gut.",
+      meaning_ja: "気分が良くありません",
+      examples: [
+        { de: "Mir geht es heute nicht gut.", ja: "今日は気分が良くありません。" },
+        { de: "Mir geht es nicht gut, ich bleibe im Bett.", ja: "気分が良くないので、ベッドにいます。" }
+      ],
+      explanation_ja: "„Wie geht es dir?“（元気ですか？）への答えの否定バージョン。主語のように見えるesだが、実際に体調の主体はmir（私に、Dativ）で表される。"
+    },
+    {
+      phrase: "Ich habe Kopfschmerzen.",
+      meaning_ja: "頭痛がします",
+      examples: [
+        { de: "Ich habe seit heute Morgen Kopfschmerzen.", ja: "私は今朝から頭痛がします。" },
+        { de: "Hast du auch Kopfschmerzen?", ja: "あなたも頭痛がしますか？" }
+      ],
+      explanation_ja: "KopfとSchmerzen（痛み、常に複数形で使う）を組み合わせた複合語。„Bauchschmerzen“（腹痛）など他の体の部位にも同じ型が使える。"
+    },
+    {
+      phrase: "Gute Besserung!",
+      meaning_ja: "お大事に！（早く良くなりますように）",
+      examples: [
+        { de: "Du bist krank? Gute Besserung!", ja: "病気なの？お大事に！" },
+        { de: "Gute Besserung, ruh dich gut aus!", ja: "お大事に、ゆっくり休んでね！" }
+      ],
+      explanation_ja: "病気の人を気遣うときの定番フレーズ。直訳は「良い快復を」。Viel Glück!やAlles Gute!と同じく、名詞のみで動詞を省略した決まり文句。"
+    }
+  ],
+  grammarTip: {
+    title: "「Mir geht es gut」— Dativ（3格）が主語のように見える表現",
+    body_ja: "„Mir geht es gut.“（私は元気です）という文では、文法上の主語はes（それ）で、体調の主体である「私」はmir（Dativ、3格）で表されます。このように人をDativにして状態や感覚を表す表現はドイツ語に多くあります（例：„Das schmeckt mir.“味が私に合う＝美味しい、„Das gefällt mir.“それが私の気に入る）。日本語の「私は元気です」のように人を主語にしたくなりますが、ドイツ語ではDativの位置に置く点がA2で特に注意すべきポイントです。"
+  },
+  todayQuiz: [
+    { question: "「Kopf（頭）」の複数形は？", choices: ["die Köpfe", "die Kopfe", "die Köpfen", "der Köpfe"], answerIndex: 0, explanation: "複数形はdie Köpfeで、語幹の母音がウムラウト化するパターン（o→ö）。" },
+    { question: "Ergänze: „Ich ___ seit zwei Tagen.“（hustenを正しい形に）", choices: ["huste", "hustest", "hustet", "husten"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。husteが正解。" },
+    { question: "Ergänze: „Wie ___ du dich?“（sich fühlenを正しい形に）", choices: ["fühle", "fühlst", "fühlt", "fühlen"], answerIndex: 1, explanation: "主語がdu（2人称単数）なので語尾は-st。fühlstが正解（再帰代名詞はdich）。" },
+    { question: "「Bauch（お腹）」の複数形は？", choices: ["die Bäuche", "die Bauche", "die Bäuchen", "der Bäuche"], answerIndex: 0, explanation: "複数形はdie Bäucheで、語幹の母音がウムラウト化するパターン（au→äu）。" },
+    { question: "「krank」の反対の意味を持つ形容詞は？", choices: ["gesund", "müde", "traurig", "stark"], answerIndex: 0, explanation: "krank（病気の）の反対はgesund（健康な）。" },
+    { question: "Ergänze: „Es ist kalt, ich ___.“（frierenを正しい形に）", choices: ["friere", "frierst", "friert", "frieren"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。friereが正解。" },
+    { question: "病気の人を気遣うときに使うフレーズはどれ？", choices: ["Gute Besserung!", "Guten Appetit!", "Viel Spaß!", "Herzlichen Glückwunsch!"], answerIndex: 0, explanation: "„Gute Besserung!“は病気の人に「お大事に」と伝える定番フレーズ。" },
+    { question: "„Mir geht es gut.“でmirが表す格はどれ？", choices: ["Dativ（3格）", "Akkusativ（4格）", "Nominativ（1格）", "Genitiv（2格）"], answerIndex: 0, explanation: "mirは人称代名詞ichのDativ（3格）形で、体調の主体をDativで表す構文。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-02)
+// ── END_DATA ──  (last sync: 2026-12-05)
 
 function esc(s){
   if(s===undefined||s===null) return '';
