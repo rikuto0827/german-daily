@@ -146,130 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-10-26",
-  dateLabel: "2026年10月26日（月）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "der Wecker", plural: "die Wecker",
-      meaning_ja: "目覚まし時計",
-      examples: [
-        { de: "Mein Wecker klingelt um sechs Uhr.", ja: "私の目覚まし時計は6時に鳴ります。" },
-        { de: "Ich stelle den Wecker auf sieben Uhr.", ja: "私は目覚まし時計を7時に設定します。" }
-      ],
-      related: [ { term: "klingeln", note_ja: "「鳴る」。Weckerの動作を表す動詞。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Wecker で変化しない無変化パターン（Schlüssel、Zimmerと同じグループ）。„den Wecker stellen“（目覚まし時計をセットする）は日常でよく使う表現。"
-    },
-    {
-      type: "noun", term: "die Dusche", plural: "die Duschen",
-      meaning_ja: "シャワー",
-      examples: [
-        { de: "Ich nehme jeden Morgen eine Dusche.", ja: "私は毎朝シャワーを浴びます。" },
-        { de: "Die Dusche ist heute kalt.", ja: "そのシャワーは今日冷たいです。" }
-      ],
-      related: [ { term: "duschen", note_ja: "動詞「シャワーを浴びる」。名詞Duscheとセットで覚える。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Duschen で語尾に -n を付ける規則的なパターン。„eine Dusche nehmen“（シャワーを浴びる）は動詞 duschen と同じ意味の言い回し。"
-    },
-    {
-      type: "noun", term: "das Frühstück", plural: "die Frühstücke",
-      meaning_ja: "朝食",
-      examples: [
-        { de: "Ich mache jeden Tag Frühstück.", ja: "私は毎日朝食を作ります。" },
-        { de: "Das Frühstück ist fertig!", ja: "朝食ができました！" }
-      ],
-      related: [ { term: "frühstücken", note_ja: "動詞「朝食を食べる」。Frühstückと同じ語源。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Frühstücke だが、通常は単数形で使うことが多い。„Frühstück machen“（朝食を作る）の形でよく使われる。"
-    },
-    {
-      type: "verb", term: "aufstehen", conjugation: "ich stehe auf / du stehst auf / er-sie-es steht auf",
-      meaning_ja: "起きる、起床する",
-      examples: [
-        { de: "Ich stehe jeden Tag um sechs Uhr auf.", ja: "私は毎日6時に起きます。" },
-        { de: "Wann stehst du normalerweise auf?", ja: "あなたは普段何時に起きますか？" }
-      ],
-      related: [ { term: "der Wecker", note_ja: "「目覚まし時計」。aufstehenのきっかけとなる語。" } ],
-      explanation_ja: "分離動詞。auf-が文末に移動し、stehen の部分だけが人称変化する（ich stehe...auf）。過去分詞は aufgestanden で、現在完了形では sein を使う（移動・状態変化の動詞グループ）。"
-    },
-    {
-      type: "verb", term: "frühstücken", conjugation: "ich frühstücke / du frühstückst / er-sie-es frühstückt",
-      meaning_ja: "朝食を食べる",
-      examples: [
-        { de: "Ich frühstücke um sieben Uhr.", ja: "私は7時に朝食を食べます。" },
-        { de: "Frühstückst du zu Hause oder im Büro?", ja: "あなたは家で、それとも会社で朝食を食べますか？" }
-      ],
-      related: [ { term: "das Frühstück", note_ja: "名詞「朝食」。動詞frühstückenと同じ語源。" } ],
-      explanation_ja: "規則動詞。名詞Frühstückから作られた動詞で、frühとstückenに分かれる分離動詞ではない点に注意。語幹が -ck- で終わるため、duの形は frühstückst になる。"
-    },
-    {
-      type: "verb", term: "sich freuen", conjugation: "ich freue mich / du freust dich / er-sie-es freut sich",
-      meaning_ja: "喜ぶ、嬉しく思う",
-      examples: [
-        { de: "Ich freue mich auf das Wochenende.", ja: "私は週末を楽しみにしています。" },
-        { de: "Freust du dich über das Geschenk?", ja: "あなたはそのプレゼントを嬉しく思いますか？" }
-      ],
-      related: [ { term: "die Freude", note_ja: "名詞「喜び」。sich freuenと同じ語源。" } ],
-      explanation_ja: "再帰動詞。„sich freuen auf＋4格“（これから起こることを楽しみにする）と „sich freuen über＋4格“（すでに起こったことを喜ぶ）で前置詞の使い分けに注意したい、A2で頻出する感情表現。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "einfach",
-      meaning_ja: "簡単な、シンプルな",
-      examples: [
-        { de: "Diese Übung ist einfach.", ja: "この練習は簡単です。" },
-        { de: "Das Rezept ist ganz einfach.", ja: "そのレシピはとても簡単です。" }
-      ],
-      related: [ { term: "schwierig", note_ja: "「難しい」。einfachの対義語。" } ],
-      explanation_ja: "「簡単な」という意味の基本形容詞。副詞としても使われ、„Das geht einfach.“（それは簡単にできる）のような文でも頻出する。"
-    },
-    {
-      term: "schwierig",
-      meaning_ja: "難しい",
-      examples: [
-        { de: "Die Prüfung war sehr schwierig.", ja: "その試験はとても難しかったです。" },
-        { de: "Deutsch zu lernen ist manchmal schwierig.", ja: "ドイツ語を学ぶのは時々難しいです。" }
-      ],
-      related: [ { term: "einfach", note_ja: "「簡単な」。schwierigの対義語。" } ],
-      explanation_ja: "einfachの対義語。schwer（重い・難しい）と似た意味だが、schwierigは「複雑で難しい」というニュアンスが強く、試験や課題などによく使われる。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Schlaf gut!",
-      meaning_ja: "おやすみ、良い睡眠を",
-      examples: [
-        { de: "Ich gehe jetzt ins Bett. Schlaf gut!", ja: "もう寝るね。おやすみ！" },
-        { de: "Schlaf gut und träum süß!", ja: "おやすみ、良い夢を！" }
-      ],
-      explanation_ja: "寝る前に言う別れの挨拶。„Gute Nacht!“とほぼ同じ意味だが、より親しみを込めた言い方。"
-    },
-    {
-      phrase: "Ich habe verschlafen.",
-      meaning_ja: "寝坊しました",
-      examples: [
-        { de: "Entschuldigung, ich habe verschlafen!", ja: "すみません、寝坊しました！" },
-        { de: "Ich habe heute Morgen verschlafen und den Bus verpasst.", ja: "今朝寝坊して、バスに乗り遅れました。" }
-      ],
-      explanation_ja: "過去分詞 verschlafen を使った現在完了形の決まり文句。遅刻の理由を説明するときによく使われる。ver-は分離しない前綴りなので、動詞は分離しない。"
-    }
-  ],
-  grammarTip: {
-    title: "「〜がある」を表す es gibt ＋ 4格（Akkusativ）",
-    body_ja: "ドイツ語で「〜がある」「〜が存在する」と言うときは、„es gibt“ という決まった表現を使います。esは常に3人称単数の形（gibt）のままで、後ろに続く名詞は必ずAkkusativ（4格）になります：„Es gibt einen Supermarkt in der Nähe.“（近くにスーパーがあります）。英語のthere is/are に近い表現ですが、主語はes（それ）のまま変わらない点がポイントです。否定したいときは „es gibt kein...“ の形で kein を使います。"
-  },
-  todayQuiz: [
-    { question: "「Wecker（目覚まし時計）」の複数形は？", choices: ["die Wecker", "die Weckern", "die Wecke", "der Wecker"], answerIndex: 0, explanation: "Weckerは単数形と複数形が同じdie Weckerになる無変化パターン（Schlüsselと同じグループ）。" },
-    { question: "Ergänze: „Ich ___ jeden Tag um sechs Uhr auf.\"（aufstehenを正しい形に）", choices: ["stehe auf", "stehst auf", "steht auf", "stehen auf"], answerIndex: 0, explanation: "主語がich（1人称単数）なのでstehe aufが正解。aufstehenは分離動詞でauf-が文末に置かれる。" },
-    { question: "Ergänze: „___ du dich auf das Wochenende?\"（sich freuenを正しい形に、疑問文）", choices: ["Freue", "Freust", "Freut", "Freuen"], answerIndex: 1, explanation: "主語がdu（2人称単数）なので語尾は-st。Freustが正解（再帰代名詞はdich）。" },
-    { question: "「einfach」の反対の意味を持つ形容詞は？", choices: ["schwierig", "schnell", "leicht", "gut"], answerIndex: 0, explanation: "einfach（簡単な）の反対はschwierig（難しい）。" },
-    { question: "Ergänze: „Er ___ um sieben Uhr.\"（frühstückenを正しい形に）", choices: ["frühstücke", "frühstückst", "frühstückt", "frühstücken"], answerIndex: 2, explanation: "主語がer（3人称単数）なので語尾は-t。frühstücktが正解。" },
-    { question: "寝る前に言う挨拶はどれ？", choices: ["Schlaf gut!", "Guten Appetit!", "Viel Spaß!", "Komm rein!"], answerIndex: 0, explanation: "„Schlaf gut!“は寝る前に言う別れの挨拶。" },
-    { question: "„Es gibt einen Supermarkt in der Nähe.\"でeinen Supermarktの格はどれ？", choices: ["Akkusativ（4格）", "Dativ（3格）", "Nominativ（1格）", "Genitiv（2格）"], answerIndex: 0, explanation: "es gibtの後ろに続く名詞は必ずAkkusativ（4格）になる。" },
-    { question: "「Ich habe verschlafen.」の意味は？", choices: ["寝坊しました", "早く起きました", "よく眠れました", "眠れませんでした"], answerIndex: 0, explanation: "verschlafenは「寝坊する」という意味の動詞の過去分詞。" }
-  ]
-}
-,
-{
   date: "2026-10-27",
   dateLabel: "2026年10月27日（火）",
   readTimeMin: 18,
@@ -1983,8 +1859,142 @@ const GERMAN_REPORTS = [
     { question: "クリスマスの挨拶として正しいフレーズはどれ？", choices: ["Frohe Weihnachten!", "Gute Reise!", "Guten Appetit!", "Viel Glück!"], answerIndex: 0, explanation: "„Frohe Weihnachten!“は「メリークリスマス！」という決まり文句。" }
   ]
 }
+,
+{
+  date: "2026-12-08",
+  dateLabel: "2026年12月8日（火）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Spaziergang", plural: "die Spaziergänge",
+      meaning_ja: "散歩",
+      examples: [
+        { de: "Wir machen heute einen Spaziergang im Park.", ja: "私たちは今日公園で散歩をします。" },
+        { de: "Nach dem Essen mache ich gern einen Spaziergang.", ja: "食事の後、私は散歩をするのが好きです。" }
+      ],
+      related: [ { term: "gehen", note_ja: "「行く、歩く」。既出動詞で、Spaziergangの動作そのものを表す。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Spaziergänge で、語幹の母音がウムラウト化するパターン（a→ä、der Ball→die Bälleと同じグループ）。「散歩する」は動詞ではなく „einen Spaziergang machen“（散歩をする）という決まった言い回しを使う点に注意。"
+    },
+    {
+      type: "noun", term: "das Fitnessstudio", plural: "die Fitnessstudios",
+      meaning_ja: "フィットネスクラブ、ジム",
+      examples: [
+        { de: "Ich gehe dreimal pro Woche ins Fitnessstudio.", ja: "私は週に3回ジムに行きます。" },
+        { de: "Das Fitnessstudio ist in der Nähe von meinem Haus.", ja: "そのジムは私の家の近くにあります。" }
+      ],
+      related: [ { term: "der Sport", note_ja: "「スポーツ」。既出語で、Fitnessstudioで行う活動を表す。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Fitnessstudios で、外来語らしく語尾に -s を付けるパターン（das Hobby→die Hobbysと同じグループ）。„ins Fitnessstudio gehen“（ジムに行く）は前置詞inと方向を表すAkkusativ（ins=in+das）を使う決まった表現。"
+    },
+    {
+      type: "noun", term: "der Ausflug", plural: "die Ausflüge",
+      meaning_ja: "遠足、小旅行",
+      examples: [
+        { de: "Am Wochenende machen wir einen Ausflug in die Berge.", ja: "週末に私たちは山へ遠足に行きます。" },
+        { de: "Der Ausflug war sehr schön.", ja: "その遠足はとても素敵でした。" }
+      ],
+      related: [ { term: "der Urlaub", note_ja: "「休暇」。既出語で、Ausflug（日帰り旅行）よりも長い休みを表す関連語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Ausflüge で、語幹の母音がウムラウト化するパターン（u→ü）。„einen Ausflug machen“（遠足に行く）はSpaziergangと同じ „machen“ を使う言い回しのパターン。"
+    },
+    {
+      type: "verb", term: "joggen", conjugation: "ich jogge / du joggst / er-sie-es joggt",
+      meaning_ja: "ジョギングする",
+      examples: [
+        { de: "Ich jogge jeden Morgen im Park.", ja: "私は毎朝公園でジョギングします。" },
+        { de: "Joggst du auch bei Regen?", ja: "あなたは雨の時もジョギングしますか？" }
+      ],
+      related: [ { term: "der Spaziergang", note_ja: "「散歩」。同じ運動系の活動として一緒に覚えると効率的。" } ],
+      explanation_ja: "英語からの外来動詞で、規則的に変化する（ich jogge / du joggst / er joggt）。現在完了形ではseinを使う（ich bin gejoggt）、移動を表す動詞のグループに含まれる点に注意。"
+    },
+    {
+      type: "verb", term: "wandern", conjugation: "ich wandere / du wanderst / er-sie-es wandert",
+      meaning_ja: "ハイキングする",
+      examples: [
+        { de: "Wir wandern am Wochenende in den Bergen.", ja: "私たちは週末に山でハイキングをします。" },
+        { de: "Wanderst du gern im Herbst?", ja: "あなたは秋にハイキングするのが好きですか？" }
+      ],
+      related: [ { term: "der Herbst", note_ja: "「秋」。既出語で、wandernをするのに人気の季節として一緒に覚える。" } ],
+      explanation_ja: "規則動詞だが、語幹が -er で終わるため ich の形で e が追加され wandere になる（発音をしやすくするための挿入）。現在完了形では sein を使う（ich bin gewandert）、移動を表す動詞のグループ。"
+    },
+    {
+      type: "verb", term: "zeichnen", conjugation: "ich zeichne / du zeichnest / er-sie-es zeichnet",
+      meaning_ja: "（絵や図を）描く",
+      examples: [
+        { de: "Meine Schwester zeichnet sehr gut.", ja: "私の姉（妹）はとても絵が上手です。" },
+        { de: "Zeichnest du auch Comics?", ja: "あなたは漫画も描きますか？" }
+      ],
+      related: [ { term: "malen", note_ja: "「（絵の具などで）描く、塗る」。既出語で、zeichnen（線で描く）と使い分ける関連語。" } ],
+      explanation_ja: "語幹が -chn で終わるため、duとer-sie-esの形で発音しやすくするための -e- が挟まる（zeichnest/zeichnet、regnenと同じ理由によるパターン）。線描画（デッサン・スケッチ）を指し、色を塗るmalenとは区別される。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "anstrengend",
+      meaning_ja: "骨の折れる、疲れる",
+      examples: [
+        { de: "Das Training war heute sehr anstrengend.", ja: "今日のトレーニングはとても大変でした。" },
+        { de: "Wandern in den Bergen ist anstrengend.", ja: "山でのハイキングは体力を使います。" }
+      ],
+      related: [ { term: "entspannend", note_ja: "「リラックスできる」。anstrengendの対義語。" } ],
+      explanation_ja: "動詞anstrengen（努力させる）の現在分詞から来た形容詞。身体的・精神的に「大変な、疲れる」活動を表すときに使う。"
+    },
+    {
+      term: "entspannend",
+      meaning_ja: "リラックスできる、気分が和らぐ",
+      examples: [
+        { de: "Ein Spaziergang im Park ist entspannend.", ja: "公園での散歩はリラックスできます。" },
+        { de: "Musik hören finde ich sehr entspannend.", ja: "音楽を聴くことは私にはとてもリラックスできると感じます。" }
+      ],
+      related: [ { term: "anstrengend", note_ja: "「骨の折れる」。entspannendの対義語。" } ],
+      explanation_ja: "動詞entspannen（リラックスさせる）の現在分詞から来た形容詞。anstrengendと対で覚えると、活動の感想を表しやすくなる。"
+    },
+    {
+      term: "aktiv",
+      meaning_ja: "活動的な、アクティブな",
+      examples: [
+        { de: "Meine Großmutter ist noch sehr aktiv.", ja: "私の祖母はまだとても活動的です。" },
+        { de: "Ich möchte in meiner Freizeit aktiv sein.", ja: "私は自由時間に活動的でいたいです。" }
+      ],
+      related: [ { term: "faul", note_ja: "「怠惰な」。既出語で、aktivと対照的なニュアンスを持つ語。" } ],
+      explanation_ja: "英語と似た形の外来形容詞で、語尾変化は他の形容詞と同じルールに従う。„aktiv sein“（活動的である）の形でよく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Ich habe Lust auf ...",
+      meaning_ja: "〜したい気分です、〜する気があります",
+      examples: [
+        { de: "Ich habe Lust auf einen Spaziergang.", ja: "私は散歩がしたい気分です。" },
+        { de: "Hast du Lust auf Kaffee?", ja: "コーヒーを飲む気はありますか？" }
+      ],
+      explanation_ja: "„Lust auf＋4格“（〜への意欲）という形で、やりたい気持ちを表す口語的な表現。否定は „Ich habe keine Lust auf...“（〜する気がない）になる。"
+    },
+    {
+      phrase: "Hast du Lust, mitzukommen?",
+      meaning_ja: "一緒に来る気はありますか？",
+      examples: [
+        { de: "Wir gehen ins Kino. Hast du Lust, mitzukommen?", ja: "私たちは映画に行きます。一緒に来る気はありますか？" },
+        { de: "Hast du Lust, mitzukommen, oder hast du keine Zeit?", ja: "一緒に来る気はありますか、それとも時間がないですか？" }
+      ],
+      explanation_ja: "„Lust haben, ...zu＋不定詞“（〜する気がある）の形。mitzukommenのように分離動詞mitkommenにzuを挟むと、zuが前綴りと動詞本体の間に入る（mit-zu-kommen）点がA2のポイント。"
+    }
+  ],
+  grammarTip: {
+    title: "gern・lieber・am liebsten — 「好き」の度合いを表す言い方",
+    body_ja: "ドイツ語では「好き」を表すとき、動詞にgern（好んで）を加えて表します：„Ich schwimme gern.“（私は泳ぐのが好きです）。もっと好きなものを言うときは比較級のlieberを使います：„Ich jogge lieber als ich schwimme.“（泳ぐよりジョギングの方が好きです）。一番好きなものは最上級のam liebstenです：„Am liebsten wandere ich.“（一番好きなのはハイキングです）。gern-lieber-am liebstenは形容詞のgut-besser-am bestenと同じように不規則に変化するグループなので、セットで覚えましょう。"
+  },
+  todayQuiz: [
+    { question: "「Spaziergang（散歩）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "Spaziergangは男性名詞なのでder Spaziergangが正解。複数形はdie Spaziergänge。" },
+    { question: "Ergänze: „Ich ___ jeden Morgen im Park.\"（joggenを正しい形に）", choices: ["jogge", "joggst", "joggt", "joggen"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。joggeが正解。" },
+    { question: "Ergänze: „Er ___ gern im Wald.\"（wandernを正しい形に）", choices: ["wandere", "wanderst", "wandert", "wandern"], answerIndex: 2, explanation: "主語がer（3人称単数）なので語尾は-t。wandertが正解。" },
+    { question: "「das Fitnessstudio」の複数形は？", choices: ["die Fitnessstudios", "die Fitnessstudien", "die Fitnessstudio", "der Fitnessstudios"], answerIndex: 0, explanation: "外来語なので語尾に-sを付けるパターン。die Fitnessstudiosが正解。" },
+    { question: "「anstrengend」の反対の意味を持つ形容詞は？", choices: ["entspannend", "aktiv", "spannend", "langweilig"], answerIndex: 0, explanation: "anstrengend（骨の折れる）の反対はentspannend（リラックスできる）。" },
+    { question: "「一番好き」を表す最上級の形はどれ？", choices: ["gern", "lieber", "am liebsten", "gut"], answerIndex: 2, explanation: "gern（好んで）→lieber（もっと好んで）→am liebsten（一番好んで）という不規則変化。am liebstenが最上級。" },
+    { question: "「Hast du Lust, mitzukommen?」の意味は？", choices: ["一緒に来る気はある？", "時間がない", "お腹が空いた", "元気？"], answerIndex: 0, explanation: "„Hast du Lust, ...zu +不定詞?“は「〜する気はある？」と誘う表現。" },
+    { question: "„Ich habe Lust auf einen Spaziergang.\"でeinen Spaziergangの格はどれ？", choices: ["Akkusativ（4格）", "Dativ（3格）", "Nominativ（1格）", "Genitiv（2格）"], answerIndex: 0, explanation: "„Lust auf“の後ろに続く名詞はAkkusativ（4格）になる。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-05)
+// ── END_DATA ──  (last sync: 2026-12-08)
 
 function esc(s){
   if(s===undefined||s===null) return '';
