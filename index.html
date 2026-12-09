@@ -146,140 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-10-27",
-  dateLabel: "2026年10月27日（火）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "die Hose", plural: "die Hosen",
-      meaning_ja: "ズボン、パンツ",
-      examples: [
-        { de: "Meine Hose ist zu lang.", ja: "私のズボンは長すぎます。" },
-        { de: "Ich kaufe eine neue Hose.", ja: "私は新しいズボンを買います。" }
-      ],
-      related: [ { term: "die Jacke", note_ja: "「ジャケット」。Hose・Jackeはどちらも衣類を表す基本語で一緒に覚えると効率的。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Hosen で語尾に -n を付ける規則的なパターン。ドイツ語では Hose は常に単数形で『ズボン1本』を表す（英語のpantsのように複数で考えない）点に注意。„eine Hose kaufen“（ズボンを買う）のように不定冠詞einを使う。"
-    },
-    {
-      type: "noun", term: "das Hemd", plural: "die Hemden",
-      meaning_ja: "ワイシャツ、シャツ",
-      examples: [
-        { de: "Er trägt ein weißes Hemd.", ja: "彼は白いシャツを着ています。" },
-        { de: "Das Hemd passt mir gut.", ja: "そのシャツは私によく合います。" }
-      ],
-      related: [ { term: "tragen", note_ja: "動詞「着ている」。衣類について話すときに必須の動詞。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Hemden で語尾に -en を付ける規則的なパターン。„tragen“（着ている・身につけている）とセットで使われることが多い。形容詞を名詞の前に置くと語尾変化する点にも注意（ein weißes Hemd）。"
-    },
-    {
-      type: "noun", term: "die Jacke", plural: "die Jacken",
-      meaning_ja: "ジャケット、上着",
-      examples: [
-        { de: "Zieh deine Jacke an, es ist kalt!", ja: "ジャケットを着て、寒いよ！" },
-        { de: "Ich habe meine Jacke im Zug vergessen.", ja: "私は電車にジャケットを忘れました。" }
-      ],
-      related: [ { term: "anziehen", note_ja: "動詞「（服を）着る」。Jackeを身につける動作として一緒に使う分離動詞。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Jacken で語尾に -n を付ける規則的なパターン。既出動詞 vergessen（忘れる）と組み合わせた„Ich habe ... vergessen.“（現在完了形）の文型もここで再確認できる。"
-    },
-    {
-      type: "verb", term: "anziehen", conjugation: "ich ziehe an / du ziehst an / er-sie-es zieht an",
-      meaning_ja: "（服を）着る",
-      examples: [
-        { de: "Ich ziehe meine Jacke an.", ja: "私はジャケットを着ます。" },
-        { de: "Zieh dir eine warme Jacke an!", ja: "暖かいジャケットを着なさい！" }
-      ],
-      related: [ { term: "ausziehen", note_ja: "「（服を）脱ぐ」。anziehenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（an-が分離前綴り）。平叙文では前綴りanが文末に移動する（ich ziehe die Jacke an）。既出のanfangen/aufhörenと同じ分離動詞のパターン。再帰代名詞と組み合わせて„sich etwas anziehen“（自分に何かを着る）の形で使うこともある。"
-    },
-    {
-      type: "verb", term: "ausziehen", conjugation: "ich ziehe aus / du ziehst aus / er-sie-es zieht aus",
-      meaning_ja: "（服を）脱ぐ",
-      examples: [
-        { de: "Ich ziehe meine Schuhe aus.", ja: "私は靴を脱ぎます。" },
-        { de: "Zieh deine nasse Jacke aus!", ja: "濡れたジャケットを脱ぎなさい！" }
-      ],
-      related: [ { term: "anziehen", note_ja: "「（服を）着る」。ausziehenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（aus-が分離前綴り）。anziehenの対義語で、前綴りが変わるだけで意味が逆になる好例。既出の nass（濡れた）と組み合わせて使うこともできる。"
-    },
-    {
-      type: "verb", term: "passen", conjugation: "ich passe / du passt / er-sie-es passt",
-      meaning_ja: "（サイズ・形が）合う",
-      examples: [
-        { de: "Die Hose passt mir nicht.", ja: "そのズボンは私に合いません。" },
-        { de: "Passt dir das Hemd?", ja: "そのシャツはあなたに合いますか？" }
-      ],
-      related: [ { term: "die Größe", note_ja: "「サイズ」。passenとセットで „Welche Größe...?“（サイズは何ですか）という表現につながる。" } ],
-      explanation_ja: "規則動詞。„jemandem passen“（誰かに合う）の形で、合う対象の人を3格（Dativ）で表す点がポイント（„Die Hose passt mir.“＝私にそのズボンは合う）。既出のsitzen（座る）と語尾変化が似ているが意味は全く異なるので注意。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "lang",
-      meaning_ja: "長い",
-      examples: [
-        { de: "Der Rock ist mir zu lang.", ja: "そのスカートは私には長すぎます。" },
-        { de: "Ich habe lange Haare.", ja: "私は長い髪をしています。" }
-      ],
-      related: [ { term: "kurz", note_ja: "「短い」。既出のlangの対義語。" } ],
-      explanation_ja: "既出の形容詞kurz（短い）の対義語。„zu + 形容詞“（〜すぎる）の形でサイズの感想を言うときに頻出する（„zu lang“＝長すぎる）。名詞の前では語尾変化する（lange Haare）。"
-    },
-    {
-      term: "eng",
-      meaning_ja: "きつい、狭い",
-      examples: [
-        { de: "Die Jacke ist mir zu eng.", ja: "そのジャケットは私にはきつすぎます。" },
-        { de: "Die Straße ist sehr eng.", ja: "その道はとても狭いです。" }
-      ],
-      related: [ { term: "locker", note_ja: "「ゆるい、リラックスした」。engの対義語に近い語で、衣服のゆるさを表すときに使う。" } ],
-      explanation_ja: "衣服の『きつさ』と道や場所の『狭さ』の両方に使える基本形容詞。既出のzu（〜すぎる）と組み合わせた„zu eng“（きつすぎる）はサイズの感想を言うときの頻出表現。"
-    },
-    {
-      term: "modisch",
-      meaning_ja: "流行の、ファッショナブルな",
-      examples: [
-        { de: "Deine neue Jacke ist sehr modisch.", ja: "あなたの新しいジャケットはとても流行に合っています。" },
-        { de: "Dieser Rock ist nicht mehr modisch.", ja: "このスカートはもう流行遅れです。" }
-      ],
-      related: [ { term: "altmodisch", note_ja: "「古風な、旧式の」。modischの対義語。" } ],
-      explanation_ja: "服装や持ち物の『今っぽさ』を表す形容詞。既出のaltmodisch（古風な）と対で覚えると効率的。既出のmodern（現代的な）とは異なり、modischはファッション・流行に限定して使う。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Das ist mir zu klein.",
-      meaning_ja: "これは私には小さすぎます。",
-      examples: [
-        { de: "Diese Schuhe sind mir zu klein.", ja: "この靴は私には小さすぎます。" },
-        { de: "Haben Sie eine größere Größe?", ja: "もっと大きいサイズはありますか？" }
-      ],
-      explanation_ja: "服や靴の試着時に使う定番フレーズ。„zu + 形容詞“（〜すぎる）と人を表す3格（mir）を組み合わせた形で、サイズが合わないことを伝える。"
-    },
-    {
-      phrase: "Welche Größe brauchst du?",
-      meaning_ja: "どのサイズが必要ですか？",
-      examples: [
-        { de: "Welche Größe brauchst du bei Schuhen?", ja: "靴のサイズはいくつが必要ですか？" },
-        { de: "Ich brauche Größe 38.", ja: "私はサイズ38が必要です。" }
-      ],
-      explanation_ja: "買い物でサイズを尋ねる基本フレーズ。既出の動詞brauchen（必要とする）を使った疑問文で、答えるときは „Ich brauche Größe ...“ の形になる。"
-    }
-  ],
-  grammarTip: {
-    title: "haben か sein か？現在完了形（Perfekt）の助動詞の選び方",
-    body_ja: "現在完了形（Perfekt）は通常 haben＋過去分詞 で作りますが、『場所の移動』や『状態の変化』を表す一部の動詞は sein を使います。代表例は gehen（行く）→ ich bin gegangen、kommen（来る）→ ich bin gekommen、fahren（乗り物で行く）→ ich bin gefahren、fliegen（飛ぶ）→ ich bin geflogen です。見分け方の目安は『自分の意志で動く・移動する動詞』＋seinやwerden（なる）になる動詞です。それ以外の多くの動詞（machen, kaufen, essenなど）はhabenを使います。辞書で動詞を調べるときにhaben/seinの表記を一緒に確認する習慣をつけましょう。"
-  },
-  todayQuiz: [
-    { question: "「Hose（ズボン）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 1, explanation: "Hoseは女性名詞なのでdie Hoseが正解。複数形はdie Hosen。" },
-    { question: "Ergänze: „Ich ___ meine Jacke an.\"（anziehenを正しい形に）", choices: ["ziehe an", "ziehst an", "zieht an", "ziehen an"], answerIndex: 0, explanation: "主語がich（1人称単数）。分離動詞anziehenはziehe anになり、anが文末に置かれる。" },
-    { question: "Ergänze: „Er ___ seine Schuhe aus.\"（ausziehenを正しい形に）", choices: ["ziehe aus", "ziehst aus", "zieht aus", "ziehen aus"], answerIndex: 2, explanation: "主語がer（3人称単数）なのでzieht ausが正解。ausziehenも分離動詞。" },
-    { question: "「Die Hose passt mir nicht.」の意味は？", choices: ["そのズボンは私に合わない", "そのズボンは私のものだ", "そのズボンは高い", "そのズボンは新しい"], answerIndex: 0, explanation: "passenは「（サイズが）合う」という意味。mirは3格で「私に」を表す。" },
-    { question: "「lang」の反対の意味を持つ形容詞は？", choices: ["kurz", "eng", "modisch", "klein"], answerIndex: 0, explanation: "lang（長い）の反対はkurz（短い）。" },
-    { question: "現在完了形でseinを使う動詞はどれ？", choices: ["kommen", "kaufen", "machen", "essen"], answerIndex: 0, explanation: "kommen（来る）は移動を表す動詞なので、Perfektの助動詞はseinを使う（ich bin gekommen）。" },
-    { question: "サイズが合わないと伝えるフレーズはどれ？", choices: ["Das ist mir zu klein.", "Welche Größe brauchst du?", "Das passt mir gut.", "Ich habe Hunger."], answerIndex: 0, explanation: "„Das ist mir zu klein.“はサイズが小さすぎることを伝える定番フレーズ。" },
-    { question: "「eng」の意味は？", choices: ["きつい、狭い", "長い", "流行の", "古い"], answerIndex: 0, explanation: "engは衣服の『きつさ』や道・場所の『狭さ』を表す形容詞。" }
-  ]
-}
-,
-{
   date: "2026-10-28",
   dateLabel: "2026年10月28日（水）",
   readTimeMin: 18,
@@ -1993,8 +1859,142 @@ const GERMAN_REPORTS = [
     { question: "„Ich habe Lust auf einen Spaziergang.\"でeinen Spaziergangの格はどれ？", choices: ["Akkusativ（4格）", "Dativ（3格）", "Nominativ（1格）", "Genitiv（2格）"], answerIndex: 0, explanation: "„Lust auf“の後ろに続く名詞はAkkusativ（4格）になる。" }
   ]
 }
+,
+{
+  date: "2026-12-09",
+  dateLabel: "2026年12月9日（水）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Computer", plural: "die Computer",
+      meaning_ja: "コンピューター",
+      examples: [
+        { de: "Mein Computer ist sehr alt.", ja: "私のコンピューターはとても古いです。" },
+        { de: "Ich arbeite jeden Tag am Computer.", ja: "私は毎日コンピューターで作業します。" }
+      ],
+      related: [ { term: "das Handy", note_ja: "「携帯電話」。Computerと同じ電子機器の仲間。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Computer で無変化（既出の der Kellner と同じ、-erで終わる名詞に多いパターン）。„am Computer arbeiten“（コンピューターで作業する）のように前置詞 an（am=an+dem）を使った形がよく使われる。英語からの外来語だが、性・格変化はドイツ語の規則にそのまま従う。"
+    },
+    {
+      type: "noun", term: "die E-Mail", plural: "die E-Mails",
+      meaning_ja: "メール、電子メール",
+      examples: [
+        { de: "Ich schreibe eine E-Mail an meinen Chef.", ja: "私は上司にメールを書きます。" },
+        { de: "Hast du meine E-Mail bekommen?", ja: "私のメールを受け取りましたか？" }
+      ],
+      related: [ { term: "schicken", note_ja: "「送る」。E-Mailを送る動作とセットで使う既出動詞。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die E-Mails で、外来語らしく語尾に -s を付けるパターン（das Hobby→die Hobbysと同じグループ）。既出の bekommen（受け取る）やschicken（送る）と組み合わせて使うことが多い。„an+人（Akkusativ）“で宛先を表す（„eine E-Mail an meinen Chef“）。"
+    },
+    {
+      type: "noun", term: "der Bildschirm", plural: "die Bildschirme",
+      meaning_ja: "画面、スクリーン",
+      examples: [
+        { de: "Der Bildschirm ist zu klein.", ja: "その画面は小さすぎます。" },
+        { de: "Mein Bildschirm ist kaputt.", ja: "私の画面は壊れています。" }
+      ],
+      related: [ { term: "kaputt", note_ja: "「壊れた」。Bildschirmの状態を表すときによく使う既出の形容詞。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Bildschirme で語尾に -e を付ける規則的なパターン。Bild（画像）とSchirm（遮るもの）が組み合わさった複合語で、複合語の性は最後の語（der Schirm）に従う（既出の der Regenschirm と同じ構造）。"
+    },
+    {
+      type: "verb", term: "drucken", conjugation: "ich drucke / du druckst / er-sie-es druckt",
+      meaning_ja: "印刷する",
+      examples: [
+        { de: "Kannst du das Dokument drucken?", ja: "その書類を印刷してもらえますか？" },
+        { de: "Der Drucker druckt sehr langsam.", ja: "そのプリンターはとても遅く印刷します。" }
+      ],
+      related: [ { term: "der Drucker", note_ja: "「プリンター」。druckenの動作をする機械。" } ],
+      explanation_ja: "規則動詞。語幹 druck- に -e/-st/-t を付けるだけのシンプルな活用（ich drucke, du druckst, er druckt）。名詞 der Drucker（プリンター）はdruckenから作られた関連語。„etwas drucken“（何かを印刷する）の対象は4格（Akkusativ）で表す。"
+    },
+    {
+      type: "verb", term: "speichern", conjugation: "ich speichere / du speicherst / er-sie-es speichert",
+      meaning_ja: "保存する",
+      examples: [
+        { de: "Ich speichere die Datei auf dem Computer.", ja: "私はそのファイルをコンピューターに保存します。" },
+        { de: "Hast du das Dokument gespeichert?", ja: "その書類を保存しましたか？" }
+      ],
+      related: [ { term: "die Datei", note_ja: "「ファイル」。speichernする対象としてよく使われる名詞。" } ],
+      explanation_ja: "規則動詞。語幹speicher-に-e/-st/-tを付けるだけのシンプルな活用。コンピューター関連の文脈で非常によく使われ、„etwas speichern“（何かを保存する）の形で使う。過去分詞はgespeichertで、現在完了形ではhabenを使う規則動詞の基本パターン。"
+    },
+    {
+      type: "verb", term: "herunterladen", conjugation: "ich lade herunter / du lädst herunter / er-sie-es lädt herunter",
+      meaning_ja: "ダウンロードする",
+      examples: [
+        { de: "Ich lade die App herunter.", ja: "私はそのアプリをダウンロードします。" },
+        { de: "Lädst du das Foto herunter?", ja: "その写真をダウンロードしますか？" }
+      ],
+      related: [ { term: "einladen", note_ja: "「招待する」。同じladenから作られる分離動詞だが意味は全く異なる。" } ],
+      explanation_ja: "分離動詞（herunter-が分離前綴り）。既出のeinladen（招待する）と同じladenの不規則変化（a→ä：ich lade, du lädst, er lädt）を保つが、前綴りherunterが文末に移動する点に注意。„etwas herunterladen“（何かをダウンロードする）はインターネットの文脈で頻出する表現。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "nützlich",
+      meaning_ja: "役に立つ、便利な",
+      examples: [
+        { de: "Dieses Programm ist sehr nützlich.", ja: "このプログラムはとても役に立ちます。" },
+        { de: "Das ist ein nützlicher Tipp.", ja: "それは役に立つアドバイスです。" }
+      ],
+      related: [ { term: "praktisch", note_ja: "「実用的な」。nützlichと似た意味で使われる既出の形容詞。" } ],
+      explanation_ja: "「役に立つ」という意味の基本形容詞。既出のpraktisch（実用的な）と意味が近く、道具やアドバイスについて話すときによく一緒に使われる。名詞の前では語尾変化する（ein nützlicher Tipp）。"
+    },
+    {
+      term: "kompliziert",
+      meaning_ja: "複雑な",
+      examples: [
+        { de: "Diese Aufgabe ist kompliziert.", ja: "この課題は複雑です。" },
+        { de: "Das Problem ist nicht so kompliziert.", ja: "その問題はそれほど複雑ではありません。" }
+      ],
+      related: [ { term: "einfach", note_ja: "「簡単な」。既出のkompliziertの対義語。" } ],
+      explanation_ja: "既出の形容詞einfach（簡単な）の対義語。„nicht so + 形容詞“（それほど〜ではない）の形で感想を和らげる言い方もよく使われる。"
+    },
+    {
+      term: "digital",
+      meaning_ja: "デジタルの",
+      examples: [
+        { de: "Ich habe ein digitales Foto gemacht.", ja: "私はデジタル写真を撮りました。" },
+        { de: "Die Rechnung kommt digital.", ja: "請求書はデジタルで届きます。" }
+      ],
+      related: [ { term: "der Computer", note_ja: "「コンピューター」。digitalな機器の代表例。" } ],
+      explanation_ja: "英語から来た外来語だが、他の形容詞と同じく名詞の前で語尾変化する（ein digitales Foto）。現代の技術・生活に関する話題で頻出する基本語。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Wie ist dein WLAN-Passwort?",
+      meaning_ja: "あなたのWi-Fiパスワードは何ですか？",
+      examples: [
+        { de: "Entschuldigung, wie ist dein WLAN-Passwort?", ja: "すみません、あなたのWi-Fiパスワードは何ですか？" },
+        { de: "Das WLAN-Passwort steht an der Wand.", ja: "Wi-Fiパスワードは壁に書いてあります。" }
+      ],
+      explanation_ja: "疑問詞wieを使って情報を尋ねる基本パターン。WLAN（無線LAN）はドイツ語でもそのまま使われる外来語で、日常生活で非常によく使う実用的なフレーズ。"
+    },
+    {
+      phrase: "Ich habe keine Internetverbindung.",
+      meaning_ja: "インターネット接続がありません。",
+      examples: [
+        { de: "Ich habe keine Internetverbindung. Kannst du mir helfen?", ja: "インターネット接続がありません。手伝ってもらえますか？" },
+        { de: "Die Internetverbindung ist sehr langsam.", ja: "インターネット接続はとても遅いです。" }
+      ],
+      explanation_ja: "既出の„Ich habe keine Zeit.“と同じhaben+keine+名詞のパターンで、持っていない状態を表す。Internetverbindung（インターネット接続）は複合語で、女性名詞die Verbindungの性に従う。"
+    }
+  ],
+  grammarTip: {
+    title: "doch — 否定疑問文に「いいえ、そうです」と答える特別な言葉",
+    body_ja: "ドイツ語の否定疑問文（例: „Hast du keine Zeit?“＝時間がないの？）に対して、実際は『いいえ、あります』と答えたいときは ja ではなく doch を使います。„Doch, ich habe Zeit.“（いいえ、時間はあります）のように、doch は否定を打ち消して肯定を強調する働きをします。逆に本当に時間がない場合は „Nein, ich habe keine Zeit.“ と nein を使います。日本語の『いいえ』の感覚と逆になる点に注意しましょう。"
+  },
+  todayQuiz: [
+    { question: "「Computer」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "Computerは男性名詞なのでder Computerが正解。複数形はdie Computerで無変化。" },
+    { question: "Ergänze: „Ich ___ die Datei auf dem Computer.\"（speichernを正しい形に）", choices: ["speichere", "speicherst", "speichert", "speichern"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。speichereが正解。" },
+    { question: "Ergänze: „Er ___ die App ___.\"（herunterladenを正しい形に）", choices: ["lädt / herunter", "lade / herunter", "lädst / herunter", "laden / herunter"], answerIndex: 0, explanation: "主語erは3人称単数でladenはa→äに変化しlädtになる。分離動詞なので前綴りherunterは文末に置かれる。" },
+    { question: "「E-Mail」の複数形は？", choices: ["die E-Mails", "die E-Mailen", "die E-Mail", "der E-Mails"], answerIndex: 0, explanation: "複数形はdie E-Mailsで、外来語らしく語尾に-sを付けるパターン。" },
+    { question: "「kompliziert」の反対の意味を持つ形容詞は？", choices: ["einfach", "nützlich", "digital", "klein"], answerIndex: 0, explanation: "kompliziert（複雑な）の反対はeinfach（簡単な）。" },
+    { question: "Wi-Fiパスワードを尋ねるフレーズはどれ？", choices: ["Wie ist dein WLAN-Passwort?", "Ich habe keine Internetverbindung.", "Was kostet das?", "Wie spät ist es?"], answerIndex: 0, explanation: "„Wie ist dein WLAN-Passwort?“がWi-Fiパスワードを尋ねる表現。" },
+    { question: "「der Bildschirm」の複数形は？", choices: ["die Bildschirme", "die Bildschirmer", "die Bildschirm", "der Bildschirme"], answerIndex: 0, explanation: "複数形はdie Bildschirmeで語尾に-eを付ける規則的なパターン。" },
+    { question: "否定疑問文„Hast du keine Zeit?\"に対して「いいえ、時間はあります」と答えるときに使う語は？", choices: ["doch", "ja", "nein", "nicht"], answerIndex: 0, explanation: "否定疑問文に対して実際は肯定の場合、„doch“を使って„Doch, ich habe Zeit.\"と答える。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-08)
+// ── END_DATA ──  (last sync: 2026-12-09)
 
 function esc(s){
   if(s===undefined||s===null) return '';
