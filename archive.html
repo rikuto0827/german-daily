@@ -3611,8 +3611,132 @@ const GERMAN_REPORTS = [
     { question: "「eng」の意味は？", choices: ["きつい、狭い", "長い", "流行の", "古い"], answerIndex: 0, explanation: "engは衣服の『きつさ』や道・場所の『狭さ』を表す形容詞。" }
   ]
 }
+,
+{
+  date: "2026-10-28",
+  dateLabel: "2026年10月28日（水）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Herbst", plural: "die Herbste",
+      meaning_ja: "秋",
+      examples: [
+        { de: "Der Herbst ist meine Lieblingsjahreszeit.", ja: "秋は私の一番好きな季節です。" },
+        { de: "Im Herbst werden die Tage kürzer.", ja: "秋は日が短くなります。" }
+      ],
+      related: [ { term: "die Jahreszeit", note_ja: "「季節」。Herbstはその一つ。" } ],
+      explanation_ja: "男性名詞（der）。複数形 die Herbste はほとんど使われず、通常単数形のまま使う。季節を言うときは前置詞im（in+dem）と組み合わせて „im Herbst“（秋に）の形になるのが基本。四季はすべて男性名詞（der Frühling, der Sommer, der Herbst, der Winter）という点も覚えておくと便利。"
+    },
+    {
+      type: "noun", term: "der Regenschirm", plural: "die Regenschirme",
+      meaning_ja: "傘",
+      examples: [
+        { de: "Ich brauche heute einen Regenschirm.", ja: "私は今日傘が必要です。" },
+        { de: "Hast du deinen Regenschirm dabei?", ja: "傘を持っていますか？" }
+      ],
+      related: [ { term: "der Regen", note_ja: "「雨」。Regenschirmはder Regen（雨）とder Schirm（遮るもの）の複合語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Regenschirme で語尾に -e を付ける規則的なパターン。既出動詞brauchenと組み合わせて„einen Regenschirm brauchen“（傘が必要）という表現でよく使われる。複合語の性は最後の要素（der Schirm）に合わせてderになる。"
+    },
+    {
+      type: "noun", term: "das Blatt", plural: "die Blätter",
+      meaning_ja: "葉、（紙の）一枚",
+      examples: [
+        { de: "Im Herbst fallen die Blätter von den Bäumen.", ja: "秋には木から葉が落ちます。" },
+        { de: "Kannst du mir ein Blatt Papier geben?", ja: "紙を一枚もらえますか？" }
+      ],
+      related: [ { term: "der Baum", note_ja: "「木」。Blatt（葉）が生えている対象として一緒に覚える。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Blätter で語尾に -er を付けてウムラウト化するパターン（das Haus→die Häuserと同じグループ）。「葉」のほかに「（紙の）一枚」という意味もあり、„ein Blatt Papier“（紙一枚）の形でよく使われる。"
+    },
+    {
+      type: "verb", term: "regnen", conjugation: "ich regne / du regnest / er-sie-es regnet",
+      meaning_ja: "雨が降る",
+      examples: [
+        { de: "Es regnet heute den ganzen Tag.", ja: "今日は一日中雨が降っています。" },
+        { de: "Morgen regnet es wahrscheinlich.", ja: "明日はおそらく雨が降るでしょう。" }
+      ],
+      related: [ { term: "der Regen", note_ja: "「雨」。regnenの名詞形。" } ],
+      explanation_ja: "規則動詞だが、主語は常にes（非人称）を使い „Es regnet.“（雨が降っている）の形でのみ使う点が特徴。既出のscheinen（輝く、„Die Sonne scheint.“）と対になる天気表現として覚えると効率的。語幹がregn-で終わるため、duの形はregnestのように-e-を挟む（öffnenと同じ理由によるパターン）。"
+    },
+    {
+      type: "verb", term: "fallen", conjugation: "ich falle / du fällst / er-sie-es fällt",
+      meaning_ja: "落ちる、倒れる",
+      examples: [
+        { de: "Die Blätter fallen im Herbst.", ja: "葉は秋に落ちます。" },
+        { de: "Pass auf, dass du nicht fällst!", ja: "転ばないように気をつけて！" }
+      ],
+      related: [ { term: "das Blatt", note_ja: "「葉」。fallen（落ちる）する対象としてセットで覚える。" } ],
+      explanation_ja: "不規則動詞（幹母音変化 a→ä）。du/erの形でfalle→fällst/fälltに変化する、tragenやschlafenと同じグループ。現在完了形ではseinを使う（ich bin gefallen）、移動・状態変化を表す動詞の仲間。"
+    },
+    {
+      type: "verb", term: "mitnehmen", conjugation: "ich nehme mit / du nimmst mit / er-sie-es nimmt mit",
+      meaning_ja: "持って行く",
+      examples: [
+        { de: "Ich nehme einen Regenschirm mit.", ja: "私は傘を持って行きます。" },
+        { de: "Nimmst du dein Handy mit?", ja: "携帯電話を持って行きますか？" }
+      ],
+      related: [ { term: "nehmen", note_ja: "「取る」。mitnehmenの元になる動詞。" } ],
+      explanation_ja: "分離動詞（mit-が分離前綴り）。既出のnehmen（不規則動詞、e→i）の人称変化はそのまま保ち、前綴りmitだけが文末に移動する（ich nehme...mit）。「〜を持って一緒に行く」という意味で、天気が悪い日に傘を持参する場面などで頻出する。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "windig",
+      meaning_ja: "風が強い",
+      examples: [
+        { de: "Heute ist es sehr windig.", ja: "今日はとても風が強いです。" },
+        { de: "Im Herbst ist es oft windig.", ja: "秋はよく風が強いです。" }
+      ],
+      related: [ { term: "der Wind", note_ja: "「風」。windigの名詞形。" } ],
+      explanation_ja: "天気を表す基本形容詞の一つ。既出のkalt、nassと同様に „Es ist windig.“ のように非人称主語esと組み合わせて天気表現に使う。多くの天気形容詞は名詞に-igを付けて作られる（Wind→windig）。"
+    },
+    {
+      term: "bewölkt",
+      meaning_ja: "曇った",
+      examples: [
+        { de: "Der Himmel ist heute bewölkt.", ja: "今日は空が曇っています。" },
+        { de: "Es bleibt den ganzen Tag bewölkt.", ja: "一日中曇りの予報です。" }
+      ],
+      related: [ { term: "die Wolke", note_ja: "「雲」。bewölktの元になる名詞。" } ],
+      explanation_ja: "動詞bewölken（雲で覆う）の過去分詞がそのまま形容詞として使われる例。既出のschön（晴れて良い天気）と対比して天気の良し悪しを話すときによく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Nimm einen Regenschirm mit!",
+      meaning_ja: "傘を持って行きなさい！",
+      examples: [
+        { de: "Es regnet. Nimm einen Regenschirm mit!", ja: "雨が降っています。傘を持って行きなさい！" },
+        { de: "Vergiss nicht, einen Regenschirm mitzunehmen.", ja: "傘を持って行くのを忘れないで。" }
+      ],
+      explanation_ja: "mitnehmenの命令形（du形）。人称代名詞duを省き、不規則動詞nehmenの命令形はnimmのまま使う。分離動詞なので前綴りmitは文末に残る。"
+    },
+    {
+      phrase: "Wie wird das Wetter morgen?",
+      meaning_ja: "明日の天気はどうなりますか？",
+      examples: [
+        { de: "Wie wird das Wetter morgen in Berlin?", ja: "明日ベルリンの天気はどうなりますか？" },
+        { de: "Es wird wahrscheinlich regnen.", ja: "おそらく雨が降るでしょう。" }
+      ],
+      explanation_ja: "既出のフレーズ„Wie ist das Wetter heute?“（今日の天気はどう？）を未来の話に広げた表現。動詞werden（〜になる）を使うことで、まだ起きていない将来の天気を尋ねることができる。"
+    }
+  ],
+  grammarTip: {
+    title: "分離動詞と非分離動詞 — 前綴りで決まる重要な違い",
+    body_ja: "ドイツ語の動詞には、前綴りが文末に移動する「分離動詞」（auf-, an-, aus-, mit-, einなど）と、前綴りが動詞から離れない「非分離動詞」（be-, ver-, ent-, er-, zer-など）があります。„Ich nehme den Schirm mit.“（分離：mitが文末）に対し、„Ich besuche meine Oma.“（非分離：be-は離れない）のように見分けます。分離動詞の前綴りには常にアクセントが置かれ、非分離動詞の前綴りにはアクセントが置かれない点も聞き分けの目安になります。新しい動詞を覚えるときは、この2つのタイプを区別する習慣をつけましょう。"
+  },
+  todayQuiz: [
+    { question: "「Herbst（秋）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "四季（Frühling, Sommer, Herbst, Winter）はすべて男性名詞なのでder Herbstが正解。" },
+    { question: "Ergänze: „Es ___ heute den ganzen Tag.\"（regnenを正しい形に）", choices: ["regne", "regnest", "regnet", "regnen"], answerIndex: 2, explanation: "regnenは常にes（非人称）を主語にし、3人称単数の形regnetを使う。" },
+    { question: "Ergänze: „Die Blätter ___ im Herbst.\"（fallenを正しい形に）", choices: ["fällt", "fallen", "fällst", "falle"], answerIndex: 1, explanation: "主語が複数（die Blätter）なので、動詞は原形と同じfallenになる。ウムラウト変化はdu/erの単数形のみ。" },
+    { question: "「das Blatt（葉）」の複数形は？", choices: ["die Blätter", "die Blatte", "die Blätte", "der Blätter"], answerIndex: 0, explanation: "複数形はdie Blätterで、語尾に-erを付けてウムラウト化するパターン。" },
+    { question: "Ergänze: „Ich ___ einen Regenschirm ___.\"（mitnehmenを正しい形に）", choices: ["nehme / mit", "nimmst / mit", "nimmt / mit", "nehmen / mit"], answerIndex: 0, explanation: "主語がich。分離動詞mitnehmenはnehmeの部分だけ変化し、前綴りmitは文末に置かれる。" },
+    { question: "「bewölkt」の意味は？", choices: ["曇った", "風が強い", "晴れた", "雨の"], answerIndex: 0, explanation: "bewölktは「曇った」という意味の形容詞。" },
+    { question: "明日の天気を尋ねるフレーズはどれ？", choices: ["Wie wird das Wetter morgen?", "Wie ist das Wetter heute?", "Wie spät ist es?", "Was kostet das?"], answerIndex: 0, explanation: "„Wie wird das Wetter morgen?“はwerdenを使って明日の天気を尋ねる表現。" },
+    { question: "非分離動詞の前綴りに分類されるものはどれ？", choices: ["be-", "auf-", "an-", "mit-"], answerIndex: 0, explanation: "be-は非分離前綴りの代表例。auf-/an-/mit-はすべて分離前綴り。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-09)
+// ── END_DATA ──  (last sync: 2026-12-11)
 
 function esc(s){
   if(s===undefined||s===null) return '';
