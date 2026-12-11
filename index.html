@@ -146,130 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-10-28",
-  dateLabel: "2026年10月28日（水）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "der Herbst", plural: "die Herbste",
-      meaning_ja: "秋",
-      examples: [
-        { de: "Der Herbst ist meine Lieblingsjahreszeit.", ja: "秋は私の一番好きな季節です。" },
-        { de: "Im Herbst werden die Tage kürzer.", ja: "秋は日が短くなります。" }
-      ],
-      related: [ { term: "die Jahreszeit", note_ja: "「季節」。Herbstはその一つ。" } ],
-      explanation_ja: "男性名詞（der）。複数形 die Herbste はほとんど使われず、通常単数形のまま使う。季節を言うときは前置詞im（in+dem）と組み合わせて „im Herbst“（秋に）の形になるのが基本。四季はすべて男性名詞（der Frühling, der Sommer, der Herbst, der Winter）という点も覚えておくと便利。"
-    },
-    {
-      type: "noun", term: "der Regenschirm", plural: "die Regenschirme",
-      meaning_ja: "傘",
-      examples: [
-        { de: "Ich brauche heute einen Regenschirm.", ja: "私は今日傘が必要です。" },
-        { de: "Hast du deinen Regenschirm dabei?", ja: "傘を持っていますか？" }
-      ],
-      related: [ { term: "der Regen", note_ja: "「雨」。Regenschirmはder Regen（雨）とder Schirm（遮るもの）の複合語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Regenschirme で語尾に -e を付ける規則的なパターン。既出動詞brauchenと組み合わせて„einen Regenschirm brauchen“（傘が必要）という表現でよく使われる。複合語の性は最後の要素（der Schirm）に合わせてderになる。"
-    },
-    {
-      type: "noun", term: "das Blatt", plural: "die Blätter",
-      meaning_ja: "葉、（紙の）一枚",
-      examples: [
-        { de: "Im Herbst fallen die Blätter von den Bäumen.", ja: "秋には木から葉が落ちます。" },
-        { de: "Kannst du mir ein Blatt Papier geben?", ja: "紙を一枚もらえますか？" }
-      ],
-      related: [ { term: "der Baum", note_ja: "「木」。Blatt（葉）が生えている対象として一緒に覚える。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Blätter で語尾に -er を付けてウムラウト化するパターン（das Haus→die Häuserと同じグループ）。「葉」のほかに「（紙の）一枚」という意味もあり、„ein Blatt Papier“（紙一枚）の形でよく使われる。"
-    },
-    {
-      type: "verb", term: "regnen", conjugation: "ich regne / du regnest / er-sie-es regnet",
-      meaning_ja: "雨が降る",
-      examples: [
-        { de: "Es regnet heute den ganzen Tag.", ja: "今日は一日中雨が降っています。" },
-        { de: "Morgen regnet es wahrscheinlich.", ja: "明日はおそらく雨が降るでしょう。" }
-      ],
-      related: [ { term: "der Regen", note_ja: "「雨」。regnenの名詞形。" } ],
-      explanation_ja: "規則動詞だが、主語は常にes（非人称）を使い „Es regnet.“（雨が降っている）の形でのみ使う点が特徴。既出のscheinen（輝く、„Die Sonne scheint.“）と対になる天気表現として覚えると効率的。語幹がregn-で終わるため、duの形はregnestのように-e-を挟む（öffnenと同じ理由によるパターン）。"
-    },
-    {
-      type: "verb", term: "fallen", conjugation: "ich falle / du fällst / er-sie-es fällt",
-      meaning_ja: "落ちる、倒れる",
-      examples: [
-        { de: "Die Blätter fallen im Herbst.", ja: "葉は秋に落ちます。" },
-        { de: "Pass auf, dass du nicht fällst!", ja: "転ばないように気をつけて！" }
-      ],
-      related: [ { term: "das Blatt", note_ja: "「葉」。fallen（落ちる）する対象としてセットで覚える。" } ],
-      explanation_ja: "不規則動詞（幹母音変化 a→ä）。du/erの形でfalle→fällst/fälltに変化する、tragenやschlafenと同じグループ。現在完了形ではseinを使う（ich bin gefallen）、移動・状態変化を表す動詞の仲間。"
-    },
-    {
-      type: "verb", term: "mitnehmen", conjugation: "ich nehme mit / du nimmst mit / er-sie-es nimmt mit",
-      meaning_ja: "持って行く",
-      examples: [
-        { de: "Ich nehme einen Regenschirm mit.", ja: "私は傘を持って行きます。" },
-        { de: "Nimmst du dein Handy mit?", ja: "携帯電話を持って行きますか？" }
-      ],
-      related: [ { term: "nehmen", note_ja: "「取る」。mitnehmenの元になる動詞。" } ],
-      explanation_ja: "分離動詞（mit-が分離前綴り）。既出のnehmen（不規則動詞、e→i）の人称変化はそのまま保ち、前綴りmitだけが文末に移動する（ich nehme...mit）。「〜を持って一緒に行く」という意味で、天気が悪い日に傘を持参する場面などで頻出する。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "windig",
-      meaning_ja: "風が強い",
-      examples: [
-        { de: "Heute ist es sehr windig.", ja: "今日はとても風が強いです。" },
-        { de: "Im Herbst ist es oft windig.", ja: "秋はよく風が強いです。" }
-      ],
-      related: [ { term: "der Wind", note_ja: "「風」。windigの名詞形。" } ],
-      explanation_ja: "天気を表す基本形容詞の一つ。既出のkalt、nassと同様に „Es ist windig.“ のように非人称主語esと組み合わせて天気表現に使う。多くの天気形容詞は名詞に-igを付けて作られる（Wind→windig）。"
-    },
-    {
-      term: "bewölkt",
-      meaning_ja: "曇った",
-      examples: [
-        { de: "Der Himmel ist heute bewölkt.", ja: "今日は空が曇っています。" },
-        { de: "Es bleibt den ganzen Tag bewölkt.", ja: "一日中曇りの予報です。" }
-      ],
-      related: [ { term: "die Wolke", note_ja: "「雲」。bewölktの元になる名詞。" } ],
-      explanation_ja: "動詞bewölken（雲で覆う）の過去分詞がそのまま形容詞として使われる例。既出のschön（晴れて良い天気）と対比して天気の良し悪しを話すときによく使われる。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Nimm einen Regenschirm mit!",
-      meaning_ja: "傘を持って行きなさい！",
-      examples: [
-        { de: "Es regnet. Nimm einen Regenschirm mit!", ja: "雨が降っています。傘を持って行きなさい！" },
-        { de: "Vergiss nicht, einen Regenschirm mitzunehmen.", ja: "傘を持って行くのを忘れないで。" }
-      ],
-      explanation_ja: "mitnehmenの命令形（du形）。人称代名詞duを省き、不規則動詞nehmenの命令形はnimmのまま使う。分離動詞なので前綴りmitは文末に残る。"
-    },
-    {
-      phrase: "Wie wird das Wetter morgen?",
-      meaning_ja: "明日の天気はどうなりますか？",
-      examples: [
-        { de: "Wie wird das Wetter morgen in Berlin?", ja: "明日ベルリンの天気はどうなりますか？" },
-        { de: "Es wird wahrscheinlich regnen.", ja: "おそらく雨が降るでしょう。" }
-      ],
-      explanation_ja: "既出のフレーズ„Wie ist das Wetter heute?“（今日の天気はどう？）を未来の話に広げた表現。動詞werden（〜になる）を使うことで、まだ起きていない将来の天気を尋ねることができる。"
-    }
-  ],
-  grammarTip: {
-    title: "分離動詞と非分離動詞 — 前綴りで決まる重要な違い",
-    body_ja: "ドイツ語の動詞には、前綴りが文末に移動する「分離動詞」（auf-, an-, aus-, mit-, einなど）と、前綴りが動詞から離れない「非分離動詞」（be-, ver-, ent-, er-, zer-など）があります。„Ich nehme den Schirm mit.“（分離：mitが文末）に対し、„Ich besuche meine Oma.“（非分離：be-は離れない）のように見分けます。分離動詞の前綴りには常にアクセントが置かれ、非分離動詞の前綴りにはアクセントが置かれない点も聞き分けの目安になります。新しい動詞を覚えるときは、この2つのタイプを区別する習慣をつけましょう。"
-  },
-  todayQuiz: [
-    { question: "「Herbst（秋）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "四季（Frühling, Sommer, Herbst, Winter）はすべて男性名詞なのでder Herbstが正解。" },
-    { question: "Ergänze: „Es ___ heute den ganzen Tag.\"（regnenを正しい形に）", choices: ["regne", "regnest", "regnet", "regnen"], answerIndex: 2, explanation: "regnenは常にes（非人称）を主語にし、3人称単数の形regnetを使う。" },
-    { question: "Ergänze: „Die Blätter ___ im Herbst.\"（fallenを正しい形に）", choices: ["fällt", "fallen", "fällst", "falle"], answerIndex: 1, explanation: "主語が複数（die Blätter）なので、動詞は原形と同じfallenになる。ウムラウト変化はdu/erの単数形のみ。" },
-    { question: "「das Blatt（葉）」の複数形は？", choices: ["die Blätter", "die Blatte", "die Blätte", "der Blätter"], answerIndex: 0, explanation: "複数形はdie Blätterで、語尾に-erを付けてウムラウト化するパターン。" },
-    { question: "Ergänze: „Ich ___ einen Regenschirm ___.\"（mitnehmenを正しい形に）", choices: ["nehme / mit", "nimmst / mit", "nimmt / mit", "nehmen / mit"], answerIndex: 0, explanation: "主語がich。分離動詞mitnehmenはnehmeの部分だけ変化し、前綴りmitは文末に置かれる。" },
-    { question: "「bewölkt」の意味は？", choices: ["曇った", "風が強い", "晴れた", "雨の"], answerIndex: 0, explanation: "bewölktは「曇った」という意味の形容詞。" },
-    { question: "明日の天気を尋ねるフレーズはどれ？", choices: ["Wie wird das Wetter morgen?", "Wie ist das Wetter heute?", "Wie spät ist es?", "Was kostet das?"], answerIndex: 0, explanation: "„Wie wird das Wetter morgen?“はwerdenを使って明日の天気を尋ねる表現。" },
-    { question: "非分離動詞の前綴りに分類されるものはどれ？", choices: ["be-", "auf-", "an-", "mit-"], answerIndex: 0, explanation: "be-は非分離前綴りの代表例。auf-/an-/mit-はすべて分離前綴り。" }
-  ]
-}
-,
-{
   date: "2026-10-29",
   dateLabel: "2026年10月29日（木）",
   readTimeMin: 18,
@@ -1993,8 +1869,151 @@ const GERMAN_REPORTS = [
     { question: "否定疑問文„Hast du keine Zeit?\"に対して「いいえ、時間はあります」と答えるときに使う語は？", choices: ["doch", "ja", "nein", "nicht"], answerIndex: 0, explanation: "否定疑問文に対して実際は肯定の場合、„doch“を使って„Doch, ich habe Zeit.\"と答える。" }
   ]
 }
+,
+{
+  date: "2026-12-11",
+  dateLabel: "2026年12月11日（金）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "die Kartoffel", plural: "die Kartoffeln",
+      meaning_ja: "じゃがいも",
+      examples: [
+        { de: "Ich kaufe heute ein Kilo Kartoffeln.", ja: "私は今日じゃがいもを1キロ買います。" },
+        { de: "Man kann Kartoffeln kochen oder braten.", ja: "じゃがいもは茹でたり焼いたりできます。" }
+      ],
+      related: [ { term: "das Gemüse", note_ja: "「野菜」。Kartoffelはその代表例の一つ。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Kartoffeln で語尾に -n を付ける規則的なパターン。買い物では „ein Kilo Kartoffeln“（じゃがいも1キロ）のように数量＋名詞の形でよく使う。既出のGemüse（野菜）という総称の中の代表例として覚えておくと話が広げやすい。"
+    },
+    {
+      type: "noun", term: "der Apfel", plural: "die Äpfel",
+      meaning_ja: "りんご",
+      examples: [
+        { de: "Ich esse jeden Tag einen Apfel.", ja: "私は毎日りんごを1つ食べます。" },
+        { de: "Die Äpfel hier sind sehr süß.", ja: "ここのりんごはとても甘いです。" }
+      ],
+      related: [ { term: "das Obst", note_ja: "「果物」。Apfelはその代表例の一つ。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Äpfel で、語尾変化なしにウムラウト化するだけで複数形になる不規則パターン（既出のder Garten→die Gärtenと同じグループ）。„ein Kilo Äpfel“のように数量表現と組み合わせてスーパーでよく使う。"
+    },
+    {
+      type: "noun", term: "die Tüte", plural: "die Tüten",
+      meaning_ja: "袋（レジ袋・紙袋）",
+      examples: [
+        { de: "Brauchen Sie eine Tüte?", ja: "袋は必要ですか？" },
+        { de: "Ich habe keine Tüte dabei.", ja: "私は袋を持っていません。" }
+      ],
+      related: [ { term: "die Tasche", note_ja: "「バッグ、カバン」。Tüteより丈夫で繰り返し使う入れ物を指す関連語。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Tüten で語尾に -n を付ける規則的なパターン。スーパーのレジで „Brauchen Sie eine Tüte?“（袋は必要ですか）と聞かれることが多く、ドイツでは有料の場合が多い点も覚えておきたい。"
+    },
+    {
+      type: "verb", term: "wiegen", conjugation: "ich wiege / du wiegst / er-sie-es wiegt",
+      meaning_ja: "重さを計る",
+      examples: [
+        { de: "Die Verkäuferin wiegt die Kartoffeln.", ja: "店員がじゃがいもの重さを計ります。" },
+        { de: "Wie viel wiegt der Apfel?", ja: "そのりんごはどのくらいの重さですか？" }
+      ],
+      related: [ { term: "das Kilo", note_ja: "「キロ」。wiegen（重さを計る）の結果を表す単位。" } ],
+      explanation_ja: "規則動詞だが、過去分詞はgewogenと不規則（強変化動詞）。A2ではまず現在形„wiegt“の形を押さえれば十分。ドイツの八百屋やパン屋では商品を量り売りすることが多く、„Wie viel wiegt das?“（それはどのくらいの重さですか）という形で量を確認する場面でよく使われる。"
+    },
+    {
+      type: "verb", term: "auswählen", conjugation: "ich wähle aus / du wählst aus / er-sie-es wählt aus",
+      meaning_ja: "選ぶ",
+      examples: [
+        { de: "Ich wähle die reifsten Äpfel aus.", ja: "私は一番熟したりんごを選びます。" },
+        { de: "Welche Kartoffeln wählst du aus?", ja: "どのじゃがいもを選びますか？" }
+      ],
+      related: [ { term: "wählen", note_ja: "「選ぶ、選挙する」。auswählenの元になる動詞。" } ],
+      explanation_ja: "分離動詞（aus-が分離前綴り）。基本動詞wählen（選ぶ）に前綴りausを付けることで「（複数の中から）選び出す」という意味合いが強まる。„Ich wähle...aus.“のように前綴りausが文末に移動する点に注意。"
+    },
+    {
+      type: "verb", term: "einpacken", conjugation: "ich packe ein / du packst ein / er-sie-es packt ein",
+      meaning_ja: "（品物を）袋に入れる、包む",
+      examples: [
+        { de: "Soll ich die Äpfel einpacken?", ja: "りんごを袋に入れましょうか？" },
+        { de: "Die Kassiererin packt alles schnell ein.", ja: "レジの人がすべてをすぐに袋に入れます。" }
+      ],
+      related: [ { term: "packen", note_ja: "「（スーツケースなどを）荷造りする」。einpackenと語源は同じだが、スーパーでは商品を袋に入れる動作を指す。" } ],
+      explanation_ja: "分離動詞（ein-が分離前綴り）。既出のpacken（スーツケースを荷造りする）に前綴りeinを付けた形で、スーパーのレジで商品をTüte（袋）に入れる動作を表す。„Soll ich...einpacken?“（〜を袋に入れましょうか）は店員がよく使う決まった言い方。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "reif",
+      meaning_ja: "熟した",
+      examples: [
+        { de: "Die Bananen sind noch nicht reif.", ja: "そのバナナはまだ熟していません。" },
+        { de: "Ein reifer Apfel schmeckt süßer.", ja: "熟したりんごはより甘い味がします。" }
+      ],
+      related: [ { term: "unreif", note_ja: "「未熟な」。reifの対義語。" } ],
+      explanation_ja: "果物や野菜が「熟している」ことを表す基本形容詞。対義語unreif（未熟な）とセットで覚えると効率的。買い物で店員に„Ist die Avocado schon reif?“（このアボカドはもう熟していますか）のように尋ねる場面でも使われる。"
+    },
+    {
+      term: "knackig",
+      meaning_ja: "パリッとした、歯ごたえのある",
+      examples: [
+        { de: "Der Salat ist schön knackig.", ja: "そのサラダはパリッとしていて美味しいです。" },
+        { de: "Ich mag knackiges Gemüse.", ja: "私は歯ごたえのある野菜が好きです。" }
+      ],
+      related: [ { term: "frisch", note_ja: "「新鮮な」。knackigな食材は多くの場合frischでもある。" } ],
+      explanation_ja: "野菜や果物の歯ごたえの良さを表す口語的な形容詞。新鮮さの目安としてドイツでも日常的に使われ、„frisch und knackig“（新鮮でパリッとした）という組み合わせでよく聞かれる。"
+    },
+    {
+      term: "preiswert",
+      meaning_ja: "お得な、割安な",
+      examples: [
+        { de: "Dieser Supermarkt ist sehr preiswert.", ja: "このスーパーはとてもお得です。" },
+        { de: "Kartoffeln sind im Moment preiswert.", ja: "じゃがいもは今お得な価格です。" }
+      ],
+      related: [ { term: "billig", note_ja: "「安い」。preiswertは『質に対して安い』という良い印象を持つ点がbilligと少し違う。" } ],
+      explanation_ja: "単に「安い」（billig）というより「値段に対して価値がある、お得だ」という良い意味合いを持つ形容詞。既出のbillig/teuerと組み合わせて買い物の会話の幅を広げられる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Was kostet das Kilo?",
+      meaning_ja: "1キロでいくらですか？",
+      examples: [
+        { de: "Entschuldigung, was kostet das Kilo Äpfel?", ja: "すみません、りんご1キロはいくらですか？" },
+        { de: "Das Kilo Kartoffeln kostet einen Euro.", ja: "じゃがいも1キロは1ユーロです。" }
+      ],
+      explanation_ja: "量り売りの食材の値段を尋ねる基本フレーズ。既出のkostenを使い、„Was kostet...?“の後に数量＋商品名を続けるだけで応用できる。"
+    },
+    {
+      phrase: "Ich nehme zwei Kilo Äpfel.",
+      meaning_ja: "りんごを2キロもらいます。",
+      examples: [
+        { de: "Ich nehme zwei Kilo Äpfel, bitte.", ja: "りんごを2キロお願いします。" },
+        { de: "Nehmen Sie auch Kartoffeln?", ja: "じゃがいもも買いますか？" }
+      ],
+      explanation_ja: "買い物で欲しい量を伝える基本表現。既出のnehmen（取る）を「買う・もらう」という意味で使う口語的な言い方で、kaufenより会話では自然に聞こえることが多い。"
+    },
+    {
+      phrase: "Brauchen Sie eine Tüte?",
+      meaning_ja: "袋は必要ですか？",
+      examples: [
+        { de: "Brauchen Sie eine Tüte, oder haben Sie eine Tasche dabei?", ja: "袋は必要ですか、それともご自分のバッグをお持ちですか？" },
+        { de: "Nein danke, ich brauche keine Tüte.", ja: "いいえ、袋は必要ありません。" }
+      ],
+      explanation_ja: "レジでよく聞かれる決まり文句。既出のbrauchen（必要とする）とkeine（否定の冠詞）を組み合わせて断る言い方„Ich brauche keine Tüte.“も一緒に覚えておくと便利。"
+    }
+  ],
+  grammarTip: {
+    title: "数量の表し方：ein Kilo Äpfel — 名詞の後に「von」は不要",
+    body_ja: "ドイツ語で「〜1キロ」「〜1本」のような数量を表すとき、英語のofのような前置詞vonは基本的に使いません。„ein Kilo Äpfel“（りんご1キロ）、„eine Tüte Milch“（牛乳1パック）のように、数量を表す名詞の後に対象の名詞をそのまま並べるのが基本の形です。この時、対象の名詞は複数形（Äpfel）になることが多い点にも注意しましょう。買い物の場面で非常によく使うパターンなので、„ein Kilo + 名詞“の形をセットで覚えておくと便利です。"
+  },
+  todayQuiz: [
+    { question: "「Kartoffel（じゃがいも）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 1, explanation: "Kartoffelは女性名詞なのでdie Kartoffelが正解。複数形はdie Kartoffelnで語尾に-nを付ける。" },
+    { question: "「der Apfel（りんご）」の複数形は？", choices: ["die Äpfel", "die Apfeln", "die Äpfeln", "der Äpfel"], answerIndex: 0, explanation: "複数形はdie Äpfelで、語尾変化なしにウムラウト化するだけの不規則パターン。" },
+    { question: "Ergänze: „Die Verkäuferin ___ die Kartoffeln.\"（wiegenを正しい形に）", choices: ["wiege", "wiegst", "wiegt", "wiegen"], answerIndex: 2, explanation: "主語がdie Verkäuferin（3人称単数）なので語尾は-t。wiegtが正解。" },
+    { question: "Ergänze: „Ich ___ die reifsten Äpfel ___.\"（auswählenを正しい形に）", choices: ["wähle / aus", "wählt / aus", "wähle / an", "auswähle / -"], answerIndex: 0, explanation: "主語がich。分離動詞auswählenはwähleの部分だけ変化し、前綴りausは文末に置かれる。" },
+    { question: "「reif」の反対の意味を持つ形容詞は？", choices: ["unreif", "knackig", "preiswert", "frisch"], answerIndex: 0, explanation: "reif（熟した）の反対はunreif（未熟な）。" },
+    { question: "「preiswert」の意味として正しいものは？", choices: ["お得な、割安な", "パリッとした", "熟した", "新鮮な"], answerIndex: 0, explanation: "preiswertは「値段に対して価値がある、お得な」という意味の形容詞。" },
+    { question: "レジで店員が袋が必要か尋ねるフレーズはどれ？", choices: ["Brauchen Sie eine Tüte?", "Was kostet das Kilo?", "Ich nehme zwei Kilo Äpfel.", "Wie viel wiegt der Apfel?"], answerIndex: 0, explanation: "„Brauchen Sie eine Tüte?“はレジでよく聞かれる「袋は必要ですか？」という決まり文句。" },
+    { question: "数量を表すとき、ドイツ語で正しい言い方はどれ？", choices: ["ein Kilo Äpfel", "ein Kilo von Äpfeln", "ein Kilo der Äpfel", "ein Kilo Apfel"], answerIndex: 0, explanation: "ドイツ語では数量を表す名詞の後にvonを使わず、対象の名詞（通常複数形）をそのまま続ける。ein Kilo Äpfelが正解。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-09)
+// ── END_DATA ──  (last sync: 2026-12-11)
 
 function esc(s){
   if(s===undefined||s===null) return '';
