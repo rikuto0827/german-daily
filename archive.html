@@ -3877,8 +3877,151 @@ const GERMAN_REPORTS = [
     { question: "「Was machst du in deiner Freizeit?」の意味は？", choices: ["あなたは自由時間に何をしますか？", "時間がありません", "それは楽しいです！", "お元気ですか？"], answerIndex: 0, explanation: "„Was machst du in deiner Freizeit?“は趣味や自由時間の過ごし方を尋ねる基本フレーズ。" }
   ]
 }
+,
+{
+  date: "2026-10-30",
+  dateLabel: "2026年10月30日（金）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "das Restaurant", plural: "die Restaurants",
+      meaning_ja: "レストラン",
+      examples: [
+        { de: "Wir gehen heute Abend ins Restaurant.", ja: "私たちは今晩レストランに行きます。" },
+        { de: "Das Restaurant ist sehr beliebt.", ja: "そのレストランはとても人気があります。" }
+      ],
+      related: [ { term: "die Speisekarte", note_ja: "「メニュー」。Restaurantで最初に受け取るもの。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Restaurants で、フランス語起源の外来語らしく語尾に -s を付ける珍しいパターン。„ins Restaurant gehen“（レストランへ行く）はinとAkkusativの組み合わせで、よく使う基本表現。"
+    },
+    {
+      type: "noun", term: "der Kellner / die Kellnerin", plural: "die Kellner / die Kellnerinnen",
+      meaning_ja: "ウェイター、ウェイトレス",
+      examples: [
+        { de: "Der Kellner bringt die Speisekarte.", ja: "ウェイターがメニューを持ってきます。" },
+        { de: "Ich frage die Kellnerin nach der Rechnung.", ja: "私はウェイトレスに会計について尋ねます。" }
+      ],
+      related: [ { term: "bestellen", note_ja: "「注文する」。Kellner / Kellnerinに対して行う基本の動作。" } ],
+      explanation_ja: "男性名詞 der Kellner と女性名詞 die Kellnerin のペア。der Lehrer / die Lehrerinと同じく-inを付けて女性形を作るパターン。複数形は die Kellner（男性、無変化）と die Kellnerinnen（女性、-nen）でそれぞれ異なる点に注意。"
+    },
+    {
+      type: "noun", term: "die Speisekarte", plural: "die Speisekarten",
+      meaning_ja: "メニュー（献立表）",
+      examples: [
+        { de: "Können wir die Speisekarte haben?", ja: "メニューをいただけますか？" },
+        { de: "Die Speisekarte ist auf Deutsch und Englisch.", ja: "メニューはドイツ語と英語で書かれています。" }
+      ],
+      related: [ { term: "bestellen", note_ja: "「注文する」。Speisekarteを見てから行う動作。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Speisekarten で語尾に -n を付ける規則的なパターン。Speise（料理）とKarte（カード、表）が組み合わさった複合名詞で、複合名詞の性は最後の語（Karte＝女性名詞）に従う。"
+    },
+    {
+      type: "verb", term: "bestellen", conjugation: "ich bestelle / du bestellst / er-sie-es bestellt",
+      meaning_ja: "注文する",
+      examples: [
+        { de: "Ich bestelle einen Kaffee.", ja: "私はコーヒーを1つ注文します。" },
+        { de: "Was bestellst du?", ja: "あなたは何を注文しますか？" }
+      ],
+      related: [ { term: "die Bestellung", note_ja: "名詞形「注文」。bestellenと語源が同じ。" } ],
+      explanation_ja: "規則動詞。be-という前綴りが付く非分離動詞で、常にひとまとまりのまま使う。注文する対象は4格（Akkusativ）で表し、„Ich bestelle einen Kaffee.“のようにeinenの形になる点に注意。"
+    },
+    {
+      type: "verb", term: "schmecken", conjugation: "ich schmecke / du schmeckst / er-sie-es schmeckt",
+      meaning_ja: "味がする、おいしい",
+      examples: [
+        { de: "Die Suppe schmeckt sehr gut.", ja: "そのスープはとてもおいしいです。" },
+        { de: "Schmeckt dir das Essen?", ja: "その料理はおいしいですか？" }
+      ],
+      related: [ { term: "lecker", note_ja: "「おいしい」。schmeckenの主語（料理）を直接形容する形容詞。" } ],
+      explanation_ja: "規則動詞。味の感想を言うときは„sein+形容詞“ではなく„schmecken+形容詞“を使うのがドイツ語らしい言い方。„Schmeckt dir...?“のように、感じる人をDativ（3格）で表す点がhelfenなどと同じパターン。"
+    },
+    {
+      type: "verb", term: "probieren", conjugation: "ich probiere / du probierst / er-sie-es probiert",
+      meaning_ja: "試す、味見する",
+      examples: [
+        { de: "Ich probiere den Kuchen.", ja: "私はそのケーキを味見します。" },
+        { de: "Probierst du den neuen Wein?", ja: "新しいワインを試してみますか？" }
+      ],
+      related: [ { term: "versuchen", note_ja: "「試みる、やってみる」。probierenと似ているが、probierenは食べ物や服など『試してみる』対象がある場合に使う。" } ],
+      explanation_ja: "規則動詞。語幹probier-に-e/-st/-tを付けるだけ。食べ物を『味見する』だけでなく、服を『試着する』ときにも使える便利な動詞。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "lecker",
+      meaning_ja: "おいしい",
+      examples: [
+        { de: "Das Essen war sehr lecker.", ja: "その料理はとてもおいしかったです。" },
+        { de: "Dieser Kuchen ist lecker!", ja: "このケーキはおいしいです！" }
+      ],
+      related: [ { term: "schmecken", note_ja: "「味がする」。leckerと組み合わせて„Das schmeckt lecker.“のようにも使われる。" } ],
+      explanation_ja: "食べ物のおいしさを表す最も基本的な形容詞のひとつ。„gut“よりも『味がおいしい』という点を強調したいときに使う、日常会話で非常によく使われる語。"
+    },
+    {
+      term: "süß",
+      meaning_ja: "甘い、かわいい",
+      examples: [
+        { de: "Der Kuchen ist mir zu süß.", ja: "そのケーキは私には甘すぎます。" },
+        { de: "Das Baby ist so süß!", ja: "その赤ちゃんはとてもかわいいです！" }
+      ],
+      related: [ { term: "sauer", note_ja: "「すっぱい」。süß（甘い）と対になる味の形容詞。" } ],
+      explanation_ja: "味の『甘い』だけでなく、人や物に対する『かわいい』という意味も持つ基本形容詞。„zu süß“（甘すぎる）のように„zu＋形容詞“で『〜すぎる』を表す表現もよく使われる。"
+    },
+    {
+      term: "satt",
+      meaning_ja: "満腹の",
+      examples: [
+        { de: "Ich bin satt, danke.", ja: "お腹がいっぱいです、ありがとう。" },
+        { de: "Bist du schon satt?", ja: "もうお腹いっぱいですか？" }
+      ],
+      related: [ { term: "hungrig", note_ja: "「お腹が空いた」。sattの対義語。" } ],
+      explanation_ja: "„sein + satt“の形で状態を表す基本形容詞。既出のhungrig（お腹が空いた）と対になる語として覚えると効率的。食事の後に„Ich bin satt.“と言うのは非常に自然な表現。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Ich habe Durst.",
+      meaning_ja: "のどが渇いています",
+      examples: [
+        { de: "Ich habe Durst. Hast du etwas zu trinken?", ja: "のどが渇いています。何か飲むものはありますか？" },
+        { de: "Nach dem Sport habe ich immer großen Durst.", ja: "スポーツの後はいつもすごくのどが渇きます。" }
+      ],
+      explanation_ja: "„Ich habe Hunger.“（お腹が空いた）と同じhaben＋無冠詞名詞の文型で、身体感覚を表す表現。形容詞durstigを使って„Ich bin durstig.“と言い換えることもできる。"
+    },
+    {
+      phrase: "Was empfehlen Sie?",
+      meaning_ja: "何がおすすめですか？",
+      examples: [
+        { de: "Was empfehlen Sie mir heute?", ja: "今日は何がおすすめですか？" },
+        { de: "Entschuldigung, was empfehlen Sie zum Trinken?", ja: "すみません、飲み物は何がおすすめですか？" }
+      ],
+      explanation_ja: "レストランなどでSie（敬称）を使って尋ねる丁寧な表現。動詞empfehlen（勧める）はhelfenと同じくe→iに変化する不規則動詞だが、Sieの形では語尾は変化しない。"
+    },
+    {
+      phrase: "Ist hier noch frei?",
+      meaning_ja: "ここ、まだ空いていますか？",
+      examples: [
+        { de: "Entschuldigung, ist hier noch frei?", ja: "すみません、ここまだ空いていますか？" },
+        { de: "Ja, der Platz ist noch frei.", ja: "はい、その席はまだ空いています。" }
+      ],
+      explanation_ja: "レストランやカフェで席が空いているかを確認するときの定番フレーズ。frei（自由な、空いている）はhier（ここ）やder Platz（席）と一緒によく使われる基本形容詞。"
+    }
+  ],
+  grammarTip: {
+    title: "疑問詞まとめ：wer / was / wann / warum / wie — W-Frageの基本",
+    body_ja: "ドイツ語の疑問詞（W-Frage）は文頭に置き、その直後に動詞を置くのが基本ルールです。wer（誰が）は人を主語として尋ね、was（何を）はものを尋ねます。wann（いつ）は時間、warum（なぜ）は理由、wie（どのように）は様子や方法を尋ねる疑問詞です。例えば„Wer bestellt die Pizza?“（誰がピザを注文しますか？）のように、疑問詞の直後に動詞、その後に残りの文が続きます。答えるときもこの語順を意識すると自然な文になります。"
+  },
+  todayQuiz: [
+    { question: "「Restaurant（レストラン）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 2, explanation: "Restaurantは中性名詞なのでdas Restaurantが正解。複数形はdie Restaurantsで外来語らしく-sを付ける。" },
+    { question: "Ergänze: „Ich ___ einen Kaffee.\"（bestellenを正しい形に）", choices: ["bestelle", "bestellst", "bestellt", "bestellen"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。bestelleが正解。" },
+    { question: "Ergänze: „Die Suppe ___ sehr gut.\"（schmeckenを正しい形に）", choices: ["schmecke", "schmeckst", "schmeckt", "schmecken"], answerIndex: 2, explanation: "主語がdie Suppe（3人称単数）なので語尾は-t。schmecktが正解。" },
+    { question: "「die Speisekarte（メニュー）」の複数形は？", choices: ["die Speisekarten", "die Speisekarte", "die Speisekartes", "der Speisekarten"], answerIndex: 0, explanation: "複数形はdie Speisekartenで、語尾に-nを付ける規則的なパターン。" },
+    { question: "「lecker」の意味として正しいものは？", choices: ["おいしい", "甘い", "満腹の", "すっぱい"], answerIndex: 0, explanation: "leckerは「おいしい」という意味の基本形容詞。" },
+    { question: "「satt」の反対の意味を持つ形容詞は？", choices: ["hungrig", "süß", "lecker", "frisch"], answerIndex: 0, explanation: "satt（満腹の）の反対はhungrig（お腹が空いた）。" },
+    { question: "のどが渇いたときに使う表現はどれ？", choices: ["Ich habe Durst.", "Ich habe Hunger.", "Ich bin satt.", "Ich bin müde."], answerIndex: 0, explanation: "„Ich habe Durst.“は『のどが渇いている』という状態を表す表現。" },
+    { question: "レストランで店員に丁寧に「何がおすすめですか？」と尋ねるには？", choices: ["Was empfehlen Sie?", "Was bestellst du?", "Ist hier noch frei?", "Wie heißt du?"], answerIndex: 0, explanation: "„Was empfehlen Sie?“はSie（敬称）を使った丁寧なおすすめの尋ね方。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-12)
+// ── END_DATA ──  (last sync: 2026-12-14)
 
 function esc(s){
   if(s===undefined||s===null) return '';
