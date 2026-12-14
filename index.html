@@ -146,149 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-10-30",
-  dateLabel: "2026年10月30日（金）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "das Restaurant", plural: "die Restaurants",
-      meaning_ja: "レストラン",
-      examples: [
-        { de: "Wir gehen heute Abend ins Restaurant.", ja: "私たちは今晩レストランに行きます。" },
-        { de: "Das Restaurant ist sehr beliebt.", ja: "そのレストランはとても人気があります。" }
-      ],
-      related: [ { term: "die Speisekarte", note_ja: "「メニュー」。Restaurantで最初に受け取るもの。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Restaurants で、フランス語起源の外来語らしく語尾に -s を付ける珍しいパターン。„ins Restaurant gehen“（レストランへ行く）はinとAkkusativの組み合わせで、よく使う基本表現。"
-    },
-    {
-      type: "noun", term: "der Kellner / die Kellnerin", plural: "die Kellner / die Kellnerinnen",
-      meaning_ja: "ウェイター、ウェイトレス",
-      examples: [
-        { de: "Der Kellner bringt die Speisekarte.", ja: "ウェイターがメニューを持ってきます。" },
-        { de: "Ich frage die Kellnerin nach der Rechnung.", ja: "私はウェイトレスに会計について尋ねます。" }
-      ],
-      related: [ { term: "bestellen", note_ja: "「注文する」。Kellner / Kellnerinに対して行う基本の動作。" } ],
-      explanation_ja: "男性名詞 der Kellner と女性名詞 die Kellnerin のペア。der Lehrer / die Lehrerinと同じく-inを付けて女性形を作るパターン。複数形は die Kellner（男性、無変化）と die Kellnerinnen（女性、-nen）でそれぞれ異なる点に注意。"
-    },
-    {
-      type: "noun", term: "die Speisekarte", plural: "die Speisekarten",
-      meaning_ja: "メニュー（献立表）",
-      examples: [
-        { de: "Können wir die Speisekarte haben?", ja: "メニューをいただけますか？" },
-        { de: "Die Speisekarte ist auf Deutsch und Englisch.", ja: "メニューはドイツ語と英語で書かれています。" }
-      ],
-      related: [ { term: "bestellen", note_ja: "「注文する」。Speisekarteを見てから行う動作。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Speisekarten で語尾に -n を付ける規則的なパターン。Speise（料理）とKarte（カード、表）が組み合わさった複合名詞で、複合名詞の性は最後の語（Karte＝女性名詞）に従う。"
-    },
-    {
-      type: "verb", term: "bestellen", conjugation: "ich bestelle / du bestellst / er-sie-es bestellt",
-      meaning_ja: "注文する",
-      examples: [
-        { de: "Ich bestelle einen Kaffee.", ja: "私はコーヒーを1つ注文します。" },
-        { de: "Was bestellst du?", ja: "あなたは何を注文しますか？" }
-      ],
-      related: [ { term: "die Bestellung", note_ja: "名詞形「注文」。bestellenと語源が同じ。" } ],
-      explanation_ja: "規則動詞。be-という前綴りが付く非分離動詞で、常にひとまとまりのまま使う。注文する対象は4格（Akkusativ）で表し、„Ich bestelle einen Kaffee.“のようにeinenの形になる点に注意。"
-    },
-    {
-      type: "verb", term: "schmecken", conjugation: "ich schmecke / du schmeckst / er-sie-es schmeckt",
-      meaning_ja: "味がする、おいしい",
-      examples: [
-        { de: "Die Suppe schmeckt sehr gut.", ja: "そのスープはとてもおいしいです。" },
-        { de: "Schmeckt dir das Essen?", ja: "その料理はおいしいですか？" }
-      ],
-      related: [ { term: "lecker", note_ja: "「おいしい」。schmeckenの主語（料理）を直接形容する形容詞。" } ],
-      explanation_ja: "規則動詞。味の感想を言うときは„sein+形容詞“ではなく„schmecken+形容詞“を使うのがドイツ語らしい言い方。„Schmeckt dir...?“のように、感じる人をDativ（3格）で表す点がhelfenなどと同じパターン。"
-    },
-    {
-      type: "verb", term: "probieren", conjugation: "ich probiere / du probierst / er-sie-es probiert",
-      meaning_ja: "試す、味見する",
-      examples: [
-        { de: "Ich probiere den Kuchen.", ja: "私はそのケーキを味見します。" },
-        { de: "Probierst du den neuen Wein?", ja: "新しいワインを試してみますか？" }
-      ],
-      related: [ { term: "versuchen", note_ja: "「試みる、やってみる」。probierenと似ているが、probierenは食べ物や服など『試してみる』対象がある場合に使う。" } ],
-      explanation_ja: "規則動詞。語幹probier-に-e/-st/-tを付けるだけ。食べ物を『味見する』だけでなく、服を『試着する』ときにも使える便利な動詞。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "lecker",
-      meaning_ja: "おいしい",
-      examples: [
-        { de: "Das Essen war sehr lecker.", ja: "その料理はとてもおいしかったです。" },
-        { de: "Dieser Kuchen ist lecker!", ja: "このケーキはおいしいです！" }
-      ],
-      related: [ { term: "schmecken", note_ja: "「味がする」。leckerと組み合わせて„Das schmeckt lecker.“のようにも使われる。" } ],
-      explanation_ja: "食べ物のおいしさを表す最も基本的な形容詞のひとつ。„gut“よりも『味がおいしい』という点を強調したいときに使う、日常会話で非常によく使われる語。"
-    },
-    {
-      term: "süß",
-      meaning_ja: "甘い、かわいい",
-      examples: [
-        { de: "Der Kuchen ist mir zu süß.", ja: "そのケーキは私には甘すぎます。" },
-        { de: "Das Baby ist so süß!", ja: "その赤ちゃんはとてもかわいいです！" }
-      ],
-      related: [ { term: "sauer", note_ja: "「すっぱい」。süß（甘い）と対になる味の形容詞。" } ],
-      explanation_ja: "味の『甘い』だけでなく、人や物に対する『かわいい』という意味も持つ基本形容詞。„zu süß“（甘すぎる）のように„zu＋形容詞“で『〜すぎる』を表す表現もよく使われる。"
-    },
-    {
-      term: "satt",
-      meaning_ja: "満腹の",
-      examples: [
-        { de: "Ich bin satt, danke.", ja: "お腹がいっぱいです、ありがとう。" },
-        { de: "Bist du schon satt?", ja: "もうお腹いっぱいですか？" }
-      ],
-      related: [ { term: "hungrig", note_ja: "「お腹が空いた」。sattの対義語。" } ],
-      explanation_ja: "„sein + satt“の形で状態を表す基本形容詞。既出のhungrig（お腹が空いた）と対になる語として覚えると効率的。食事の後に„Ich bin satt.“と言うのは非常に自然な表現。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Ich habe Durst.",
-      meaning_ja: "のどが渇いています",
-      examples: [
-        { de: "Ich habe Durst. Hast du etwas zu trinken?", ja: "のどが渇いています。何か飲むものはありますか？" },
-        { de: "Nach dem Sport habe ich immer großen Durst.", ja: "スポーツの後はいつもすごくのどが渇きます。" }
-      ],
-      explanation_ja: "„Ich habe Hunger.“（お腹が空いた）と同じhaben＋無冠詞名詞の文型で、身体感覚を表す表現。形容詞durstigを使って„Ich bin durstig.“と言い換えることもできる。"
-    },
-    {
-      phrase: "Was empfehlen Sie?",
-      meaning_ja: "何がおすすめですか？",
-      examples: [
-        { de: "Was empfehlen Sie mir heute?", ja: "今日は何がおすすめですか？" },
-        { de: "Entschuldigung, was empfehlen Sie zum Trinken?", ja: "すみません、飲み物は何がおすすめですか？" }
-      ],
-      explanation_ja: "レストランなどでSie（敬称）を使って尋ねる丁寧な表現。動詞empfehlen（勧める）はhelfenと同じくe→iに変化する不規則動詞だが、Sieの形では語尾は変化しない。"
-    },
-    {
-      phrase: "Ist hier noch frei?",
-      meaning_ja: "ここ、まだ空いていますか？",
-      examples: [
-        { de: "Entschuldigung, ist hier noch frei?", ja: "すみません、ここまだ空いていますか？" },
-        { de: "Ja, der Platz ist noch frei.", ja: "はい、その席はまだ空いています。" }
-      ],
-      explanation_ja: "レストランやカフェで席が空いているかを確認するときの定番フレーズ。frei（自由な、空いている）はhier（ここ）やder Platz（席）と一緒によく使われる基本形容詞。"
-    }
-  ],
-  grammarTip: {
-    title: "疑問詞まとめ：wer / was / wann / warum / wie — W-Frageの基本",
-    body_ja: "ドイツ語の疑問詞（W-Frage）は文頭に置き、その直後に動詞を置くのが基本ルールです。wer（誰が）は人を主語として尋ね、was（何を）はものを尋ねます。wann（いつ）は時間、warum（なぜ）は理由、wie（どのように）は様子や方法を尋ねる疑問詞です。例えば„Wer bestellt die Pizza?“（誰がピザを注文しますか？）のように、疑問詞の直後に動詞、その後に残りの文が続きます。答えるときもこの語順を意識すると自然な文になります。"
-  },
-  todayQuiz: [
-    { question: "「Restaurant（レストラン）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 2, explanation: "Restaurantは中性名詞なのでdas Restaurantが正解。複数形はdie Restaurantsで外来語らしく-sを付ける。" },
-    { question: "Ergänze: „Ich ___ einen Kaffee.\"（bestellenを正しい形に）", choices: ["bestelle", "bestellst", "bestellt", "bestellen"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。bestelleが正解。" },
-    { question: "Ergänze: „Die Suppe ___ sehr gut.\"（schmeckenを正しい形に）", choices: ["schmecke", "schmeckst", "schmeckt", "schmecken"], answerIndex: 2, explanation: "主語がdie Suppe（3人称単数）なので語尾は-t。schmecktが正解。" },
-    { question: "「die Speisekarte（メニュー）」の複数形は？", choices: ["die Speisekarten", "die Speisekarte", "die Speisekartes", "der Speisekarten"], answerIndex: 0, explanation: "複数形はdie Speisekartenで、語尾に-nを付ける規則的なパターン。" },
-    { question: "「lecker」の意味として正しいものは？", choices: ["おいしい", "甘い", "満腹の", "すっぱい"], answerIndex: 0, explanation: "leckerは「おいしい」という意味の基本形容詞。" },
-    { question: "「satt」の反対の意味を持つ形容詞は？", choices: ["hungrig", "süß", "lecker", "frisch"], answerIndex: 0, explanation: "satt（満腹の）の反対はhungrig（お腹が空いた）。" },
-    { question: "のどが渇いたときに使う表現はどれ？", choices: ["Ich habe Durst.", "Ich habe Hunger.", "Ich bin satt.", "Ich bin müde."], answerIndex: 0, explanation: "„Ich habe Durst.“は『のどが渇いている』という状態を表す表現。" },
-    { question: "レストランで店員に丁寧に「何がおすすめですか？」と尋ねるには？", choices: ["Was empfehlen Sie?", "Was bestellst du?", "Ist hier noch frei?", "Wie heißt du?"], answerIndex: 0, explanation: "„Was empfehlen Sie?“はSie（敬称）を使った丁寧なおすすめの尋ね方。" }
-  ]
-}
-,
-{
   date: "2026-11-17",
   dateLabel: "2026年11月17日（火）",
   readTimeMin: 18,
@@ -1985,8 +1842,151 @@ const GERMAN_REPORTS = [
     { question: "„Ich habe ___ Hund.\" 空欄に入るAkkusativ（4格）の不定冠詞はどれ？", choices: ["einen", "eine", "ein", "der"], answerIndex: 0, explanation: "habenの目的語はAkkusativ。男性名詞der Hundはeinen Hundに変化する。" }
   ]
 }
+,
+{
+  date: "2026-12-14",
+  dateLabel: "2026年12月14日（月）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "die Haltestelle", plural: "die Haltestellen",
+      meaning_ja: "バス停、停留所",
+      examples: [
+        { de: "Die Bushaltestelle ist direkt vor dem Bahnhof.", ja: "そのバス停は駅のすぐ前にあります。" },
+        { de: "Wir warten an der Haltestelle auf den Bus.", ja: "私たちはバス停でバスを待っています。" }
+      ],
+      related: [ { term: "der Bus", note_ja: "「バス」。Haltestelleで乗り降りする乗り物。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Haltestellen で語尾に -n を付ける規則的なパターン。halten（止まる）という動詞に由来する語で、バスや電車が『止まる場所』という成り立ちがわかると覚えやすい。„an der Haltestelle“（バス停で）は前置詞anと組み合わせてよく使う。"
+    },
+    {
+      type: "noun", term: "der Bus", plural: "die Busse",
+      meaning_ja: "バス",
+      examples: [
+        { de: "Der Bus kommt in fünf Minuten.", ja: "そのバスは5分後に来ます。" },
+        { de: "Ich fahre mit dem Bus zur Arbeit.", ja: "私はバスで仕事へ行きます。" }
+      ],
+      related: [ { term: "die U-Bahn", note_ja: "「地下鉄」。Busと同じ公共交通機関の仲間。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Busse で語尾に -e を付ける規則的なパターン。„mit dem Bus fahren“（バスで行く）のように交通手段を言うときはmit（Dativ支配の前置詞）を使う点に注意。"
+    },
+    {
+      type: "noun", term: "die U-Bahn", plural: "die U-Bahnen",
+      meaning_ja: "地下鉄",
+      examples: [
+        { de: "In Berlin fahre ich oft mit der U-Bahn.", ja: "ベルリンでは私はよく地下鉄に乗ります。" },
+        { de: "Die U-Bahn fährt alle fünf Minuten.", ja: "地下鉄は5分おきに走っています。" }
+      ],
+      related: [ { term: "der Bus", note_ja: "「バス」。U-Bahnと同じ公共交通機関の仲間。" } ],
+      explanation_ja: "女性名詞（die）。U（Untergrundbahn＝地下鉄道）の略とBahn（鉄道）からできた複合語で、複合名詞の性は最後の語Bahn（女性名詞）に従う。複数形は die U-Bahnen で語尾に -en を付ける規則的なパターン。"
+    },
+    {
+      type: "verb", term: "einsteigen", conjugation: "ich steige ein / du steigst ein / er-sie-es steigt ein",
+      meaning_ja: "（乗り物に）乗る",
+      examples: [
+        { de: "Ich steige am Hauptbahnhof ein.", ja: "私は中央駅で（電車・バスに）乗ります。" },
+        { de: "Steigen Sie bitte schnell ein!", ja: "お早めにご乗車ください！" }
+      ],
+      related: [ { term: "aussteigen", note_ja: "「降りる」。einsteigenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞。前綴りein-は人称変化すると文末に移動する。„Ich steige in den Bus ein.“のようにin（Akkusativ）と組み合わせて乗る乗り物を表すこともある。バスや電車に『乗り込む』イメージの動詞。"
+    },
+    {
+      type: "verb", term: "aussteigen", conjugation: "ich steige aus / du steigst aus / er-sie-es steigt aus",
+      meaning_ja: "（乗り物から）降りる",
+      examples: [
+        { de: "Wir steigen an der nächsten Haltestelle aus.", ja: "私たちは次の停留所で降ります。" },
+        { de: "Wo steigst du aus?", ja: "あなたはどこで降りますか？" }
+      ],
+      related: [ { term: "einsteigen", note_ja: "「乗る」。aussteigenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞。前綴りaus-（外へ）がein-（中へ）の反対で、乗り物から『外に出る』イメージ。„an der Haltestelle aussteigen“のようにanと組み合わせて降りる場所を表す。"
+    },
+    {
+      type: "verb", term: "umsteigen", conjugation: "ich steige um / du steigst um / er-sie-es steigt um",
+      meaning_ja: "乗り換える",
+      examples: [
+        { de: "Ich muss am Hauptbahnhof umsteigen.", ja: "私は中央駅で乗り換えなければなりません。" },
+        { de: "Wo muss ich in die U-Bahn umsteigen?", ja: "どこで地下鉄に乗り換えればいいですか？" }
+      ],
+      related: [ { term: "die Haltestelle", note_ja: "「停留所」。乗り換える場所として駅やHaltestelleがよく使われる。" } ],
+      explanation_ja: "分離動詞。前綴りum-（まわりに、別のものへ）が付き、「別の乗り物に乗り換える」という意味になる。müssen（〜しなければならない）と組み合わせて„Ich muss umsteigen.“のように使うことが多い頻出表現。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "überfüllt",
+      meaning_ja: "満員の、混雑した",
+      examples: [
+        { de: "Der Bus war heute total überfüllt.", ja: "今日のバスは完全に満員でした。" },
+        { de: "Die U-Bahn ist morgens oft überfüllt.", ja: "地下鉄は朝よくとても混んでいます。" }
+      ],
+      related: [ { term: "voll", note_ja: "「いっぱいの」。überfülltよりも一般的でやや弱いニュアンスの語。" } ],
+      explanation_ja: "過去分詞から生まれた形容詞（überfüllen→überfüllt）。既出のvoll（いっぱいの）を強調した「定員オーバーなほど混んでいる」という意味合いで、通勤ラッシュの描写によく使われる。"
+    },
+    {
+      term: "spät",
+      meaning_ja: "遅い、遅れた",
+      examples: [
+        { de: "Der Bus kommt heute spät.", ja: "今日のバスは遅れて来ます。" },
+        { de: "Ich bin zu spät für die U-Bahn.", ja: "私は地下鉄に乗るには間に合いません。" }
+      ],
+      related: [ { term: "pünktlich", note_ja: "「時間通りの」。spätの対義語。" } ],
+      explanation_ja: "既出のpünktlich（時間通りの）と対で覚えると効率的な基本形容詞。„zu spät“（遅すぎる）の形で「間に合わない」というニュアンスを表すことが多い。"
+    },
+    {
+      term: "direkt",
+      meaning_ja: "直通の、直接の",
+      examples: [
+        { de: "Fährt dieser Bus direkt zum Flughafen?", ja: "このバスは空港まで直通で行きますか？" },
+        { de: "Es gibt leider keine direkte Verbindung.", ja: "残念ながら直通の便はありません。" }
+      ],
+      related: [ { term: "umsteigen", note_ja: "「乗り換える」。directの反対で、乗り換えが必要な場合に使う動詞。" } ],
+      explanation_ja: "英語のdirectと似た形の形容詞・副詞で、乗り換えなしで目的地に行けるかを尋ねるときによく使う。„direkte Verbindung“（直通便）のように名詞を修飾する形でもよく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Fährt dieser Bus zum Bahnhof?",
+      meaning_ja: "このバスは駅へ行きますか？",
+      examples: [
+        { de: "Entschuldigung, fährt dieser Bus zum Bahnhof?", ja: "すみません、このバスは駅へ行きますか？" },
+        { de: "Nein, dieser Bus fährt nicht zum Bahnhof.", ja: "いいえ、このバスは駅へは行きません。" }
+      ],
+      explanation_ja: "乗り物が目的地へ行くかを確認する基本フレーズ。„fahren zu + Dativ“（〜へ行く）の形で、動詞fahrenの3人称単数形fährtを使う。"
+    },
+    {
+      phrase: "Wo muss ich umsteigen?",
+      meaning_ja: "どこで乗り換えればいいですか？",
+      examples: [
+        { de: "Entschuldigung, wo muss ich umsteigen?", ja: "すみません、どこで乗り換えればいいですか？" },
+        { de: "Du musst am Hauptbahnhof umsteigen.", ja: "あなたは中央駅で乗り換えなければなりません。" }
+      ],
+      explanation_ja: "助動詞müssen（〜しなければならない）と分離動詞umsteigenを組み合わせた疑問文。müssenの後にumsteigenが不定形のまま文末に置かれる基本の語順。"
+    },
+    {
+      phrase: "Wann fährt der nächste Bus?",
+      meaning_ja: "次のバスはいつ出ますか？",
+      examples: [
+        { de: "Entschuldigung, wann fährt der nächste Bus?", ja: "すみません、次のバスはいつ出ますか？" },
+        { de: "Der nächste Bus fährt in zehn Minuten.", ja: "次のバスは10分後に出ます。" }
+      ],
+      explanation_ja: "時刻を尋ねる基本フレーズ。der nächste Bus（次のバス）のようにnächste（次の）は形容詞としてder名詞の前に付く形で使われる。"
+    }
+  ],
+  grammarTip: {
+    title: "時・方法・場所の語順（TeKaMoLo）— 副詞が重なるときの並び順",
+    body_ja: "「いつ」「どうやって」「どこへ」を表す語句が一つの文に重なるときは、時間→方法→場所（Temporal→Modal→Lokal、略してTeKaMoLo）の順に並べるのが基本ルールです。例えば„Ich fahre heute mit dem Bus zur Arbeit.“（私は今日バスで仕事へ行きます）では、heute（時間）→mit dem Bus（方法）→zur Arbeit（場所）の順になっています。英語だと場所を先に言うことも多いため、ドイツ語を話すときはこの順番を意識して文を組み立てる練習をしましょう。"
+  },
+  todayQuiz: [
+    { question: "「die Haltestelle（停留所）」の複数形は？", choices: ["die Haltestellen", "die Haltestelle", "die Haltestellos", "der Haltestellen"], answerIndex: 0, explanation: "複数形は die Haltestellen で、語尾に -n を付ける規則的なパターン。" },
+    { question: "Ergänze: „Ich ___ am Hauptbahnhof ein.\"（einsteigenを正しい形に）", choices: ["steige ein", "steigst ein", "steigt ein", "steigen ein"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。分離動詞なので前綴りeinは文末に置き、steige einが正解。" },
+    { question: "Ergänze: „Wir ___ an der nächsten Haltestelle aus.\"（aussteigenを正しい形に）", choices: ["steige aus", "steigst aus", "steigt aus", "steigen aus"], answerIndex: 3, explanation: "主語がwir（1人称複数）なので語尾は-en。steigen ausが正解。" },
+    { question: "「überfüllt」の意味として正しいものは？", choices: ["満員の、混雑した", "空いている", "静かな", "遅れた"], answerIndex: 0, explanation: "überfülltは「満員の、混雑した」という意味の形容詞。" },
+    { question: "「spät」の反対の意味を持つ形容詞は？", choices: ["pünktlich", "direkt", "überfüllt", "leer"], answerIndex: 0, explanation: "spät（遅い）の反対はpünktlich（時間通りの）。" },
+    { question: "「die U-Bahn」の正しい冠詞と複数形の組み合わせは？", choices: ["die U-Bahn / die U-Bahnen", "der U-Bahn / die U-Bahne", "das U-Bahn / die U-Bahnen", "die U-Bahn / die U-Bahnes"], answerIndex: 0, explanation: "die U-Bahnは女性名詞で、複数形は die U-Bahnen。" },
+    { question: "バスが目的地へ行くか確認するときの基本フレーズはどれ？", choices: ["Fährt dieser Bus zum Bahnhof?", "Wo muss ich umsteigen?", "Ich steige hier aus.", "Guten Appetit!"], answerIndex: 0, explanation: "„Fährt dieser Bus zum Bahnhof?“はバスの行き先を確認する基本フレーズ。" },
+    { question: "„Ich fahre heute mit dem Bus zur Arbeit.\"の語順が従っている基本ルールはどれ？", choices: ["時間→方法→場所（TeKaMoLo）", "場所→方法→時間", "方法→時間→場所", "場所→時間→方法"], answerIndex: 0, explanation: "ドイツ語の基本語順は時間→方法→場所（TeKaMoLo）。heute（時間）→mit dem Bus（方法）→zur Arbeit（場所）の順になっている。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-12)
+// ── END_DATA ──  (last sync: 2026-12-14)
 
 function esc(s){
   if(s===undefined||s===null) return '';
