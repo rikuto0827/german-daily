@@ -146,130 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-11-18",
-  dateLabel: "2026年11月18日（水）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "der Briefkasten", plural: "die Briefkästen",
-      meaning_ja: "郵便受け、ポスト",
-      examples: [
-        { de: "Der Briefkasten steht vor dem Haus.", ja: "郵便受けは家の前にあります。" },
-        { de: "Ich lege den Brief in den Briefkasten.", ja: "私は手紙を郵便受けに入れます。" }
-      ],
-      related: [ { term: "die Post", note_ja: "「郵便、郵便局」。Briefkasten（郵便受け）が関係する基本語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Briefkästen で、Kasten→Kästenのようにウムラウト化する（der Garten→die Gärtenと同じパターン）。Brief（手紙）+Kasten（箱）から成る複合語で、„in den Briefkasten legen“（郵便受けに入れる）はAkkusativ（4格）と組み合わせる基本表現。"
-    },
-    {
-      type: "noun", term: "das Paket", plural: "die Pakete",
-      meaning_ja: "荷物、パッケージ",
-      examples: [
-        { de: "Ich schicke meiner Mutter ein Paket.", ja: "私は母に荷物を送ります。" },
-        { de: "Das Paket ist sehr schwer.", ja: "その荷物はとても重いです。" }
-      ],
-      related: [ { term: "schicken", note_ja: "「送る」。Paketと組み合わせてよく使われる動詞。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Pakete で語尾に -e を付ける規則的なパターン。schicken（送る）やbekommen（受け取る）とセットで使われることが多い。"
-    },
-    {
-      type: "noun", term: "die Briefmarke", plural: "die Briefmarken",
-      meaning_ja: "切手",
-      examples: [
-        { de: "Ich brauche eine Briefmarke für den Brief.", ja: "私は手紙用の切手が必要です。" },
-        { de: "Die Briefmarke ist auf dem Umschlag.", ja: "切手は封筒の上にあります。" }
-      ],
-      related: [ { term: "der Brief", note_ja: "「手紙」。Briefmarkeの基になっている複合語の要素。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Briefmarken で語尾に -n を付ける規則的なパターン。Brief（手紙）+Marke（印）から成る複合語。"
-    },
-    {
-      type: "verb", term: "schicken", conjugation: "ich schicke / du schickst / er-sie-es schickt",
-      meaning_ja: "送る",
-      examples: [
-        { de: "Ich schicke dir das Paket morgen.", ja: "私は明日あなたにその荷物を送ります。" },
-        { de: "Schickst du mir eine Nachricht?", ja: "メッセージを送ってくれますか？" }
-      ],
-      related: [ { term: "bekommen", note_ja: "「受け取る」。schickenと対になる動詞。" } ],
-      explanation_ja: "規則動詞。„schicken + 人（Dativ）+ 物（Akkusativ）“の順で「〜に〜を送る」という意味になる（„Ich schicke dir das Paket.“）。"
-    },
-    {
-      type: "verb", term: "bekommen", conjugation: "ich bekomme / du bekommst / er-sie-es bekommt",
-      meaning_ja: "受け取る、もらう",
-      examples: [
-        { de: "Ich bekomme oft Pakete von meiner Familie.", ja: "私はよく家族から荷物を受け取ります。" },
-        { de: "Bekommst du heute Post?", ja: "今日郵便は届きますか？" }
-      ],
-      related: [ { term: "schicken", note_ja: "「送る」。bekommenと対になる動詞。" } ],
-      explanation_ja: "規則動詞（前綴り be- は分離しない）。英語のbecomeと見た目が似ているが、意味は「得る、もらう」で全く異なる点に注意（„werden“が「〜になる」の意味）。"
-    },
-    {
-      type: "verb", term: "abholen", conjugation: "ich hole ab / du holst ab / er-sie-es holt ab",
-      meaning_ja: "（取り・迎えに）行く",
-      examples: [
-        { de: "Ich hole das Paket von der Post ab.", ja: "私はその荷物を郵便局から受け取りに行きます。" },
-        { de: "Holst du mich vom Bahnhof ab?", ja: "駅まで迎えに来てくれますか？" }
-      ],
-      related: [ { term: "holen", note_ja: "「取ってくる」。abholenの元になる動詞。" } ],
-      explanation_ja: "分離動詞（holen＋ab）。前綴り ab は人称変化すると文末に移動する（„Ich hole das Paket ab.“）。物を「取りに行く」だけでなく、人を「迎えに行く」の意味でも使える。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "fertig",
-      meaning_ja: "終わった、準備ができた",
-      examples: [
-        { de: "Bist du fertig?", ja: "準備はできましたか？" },
-        { de: "Das Essen ist fertig.", ja: "料理ができました。" }
-      ],
-      related: [ { term: "vorbereiten", note_ja: "「準備する」。fertig seinになる前の動作を表す動詞。" } ],
-      explanation_ja: "„fertig sein“（終わっている、準備ができている）、„fertig werden“（終わる、仕上がる）のように sein や werden と組み合わせて使う基本形容詞。"
-    },
-    {
-      term: "vorsichtig",
-      meaning_ja: "注意深い、慎重な",
-      examples: [
-        { de: "Sei vorsichtig auf der Straße!", ja: "道路で気をつけて！" },
-        { de: "Er fährt immer sehr vorsichtig.", ja: "彼はいつもとても慎重に運転します。" }
-      ],
-      related: [ { term: "die Vorsicht", note_ja: "「注意、警戒」。vorsichtigの名詞形。" } ],
-      explanation_ja: "名詞 die Vorsicht（注意）に形容詞語尾 -ig を付けた形。„Sei vorsichtig!“（気をつけて！）は命令形でよく使う警告表現。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Kannst du mir helfen?",
-      meaning_ja: "手伝ってもらえますか？",
-      examples: [
-        { de: "Entschuldigung, kannst du mir helfen?", ja: "すみません、手伝ってもらえますか？" },
-        { de: "Kannst du mir bitte mit der Tasche helfen?", ja: "そのバッグを手伝ってもらえますか？" }
-      ],
-      explanation_ja: "助動詞können（〜できる）を使った依頼表現。helfen（手伝う）はDativ（3格）の相手を取る動詞なので、„mir“（私に）という3格の形を使う点に注意。"
-    },
-    {
-      phrase: "Wo ist die Post?",
-      meaning_ja: "郵便局はどこですか？",
-      examples: [
-        { de: "Entschuldigung, wo ist die Post?", ja: "すみません、郵便局はどこですか？" },
-        { de: "Die Post ist gleich um die Ecke.", ja: "郵便局はすぐそこの角にあります。" }
-      ],
-      explanation_ja: "場所を尋ねる基本表現 „Wo ist ...?“ に施設名を入れるだけのシンプルな構文。答えるときは„... ist (gleich) um die Ecke.“のように場所を伝える。"
-    }
-  ],
-  grammarTip: {
-    title: "wenn（〜するとき・もし〜なら）— 条件・時を表す従属接続詞",
-    body_ja: "weil（なぜなら）と同様に、wenn（〜するとき、もし〜なら）で始まる文でも動詞は文末に移動します。„Wenn ich Zeit habe, besuche ich dich.“（時間があるとき、私はあなたを訪ねます）のように、habeが従属文の最後に来ます。wennの文を先頭に置くと、続くメイン文では動詞が主語より前に来る「倒置」が起こる点にも注意しましょう（besucheがichより前）。wennは「もし〜なら」という条件と「〜するたびに」という繰り返しの時の両方を表せますが、一度きりの過去の出来事には別の接続詞alsを使います。"
-  },
-  todayQuiz: [
-    { question: "「der Briefkasten」の複数形は？", choices: ["die Briefkästen", "die Briefkastens", "die Briefkasten", "der Briefkästen"], answerIndex: 0, explanation: "複数形は die Briefkästen で、Kasten→Kästenのようにウムラウト化する複合語。" },
-    { question: "Ergänze: „Ich ___ dir das Paket morgen.\"（schickenを正しい形に）", choices: ["schicke", "schickst", "schickt", "schicken"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。schickeが正解。" },
-    { question: "「bekommen」の意味として正しいものは？", choices: ["受け取る、もらう", "〜になる", "送る", "待つ"], answerIndex: 0, explanation: "bekommenは「受け取る、もらう」という意味。英語のbecomeと見た目は似ているが意味は全く異なる。" },
-    { question: "Ergänze: „___ du mich vom Bahnhof ab?\"（abholenを正しい形に、疑問文）", choices: ["Holst", "Hole", "Holt", "Holen"], answerIndex: 0, explanation: "主語がdu（2人称単数）で分離動詞abholenの語尾は-st。前綴りabは文末に置かれ „Holst du ... ab?“になる。" },
-    { question: "「fertig」の意味として正しいものは？", choices: ["終わった、準備ができた", "忙しい", "静かな", "注意深い"], answerIndex: 0, explanation: "fertigは「終わった」「準備ができた」という意味の形容詞。" },
-    { question: "「vorsichtig」の名詞形はどれ？", choices: ["die Vorsicht", "die Sicherheit", "die Achtung", "die Gefahr"], answerIndex: 0, explanation: "vorsichtigの名詞形はdie Vorsicht（注意）。" },
-    { question: "助けを求めたいときに使う基本フレーズはどれ？", choices: ["Kannst du mir helfen?", "Wo ist die Post?", "Sei vorsichtig!", "Ich bin fertig."], answerIndex: 0, explanation: "„Kannst du mir helfen?“は助けを求めるときの基本的な依頼表現。" },
-    { question: "„Wenn ich Zeit habe, ___ ich dich.\"（besuchenを正しい形に、倒置に注意）", choices: ["besuche", "besuchst", "besucht", "besuchen"], answerIndex: 0, explanation: "wennで始まる従属文のあとにメイン文が続くとき、動詞は主語より前に来る倒置が起こる。主語ichなのでbesucheが正解。" }
-  ]
-}
-,
-{
   date: "2026-11-19",
   dateLabel: "2026年11月19日（木）",
   readTimeMin: 18,
@@ -1985,8 +1861,141 @@ const GERMAN_REPORTS = [
     { question: "住居の立地が良いことを伝える表現はどれ？", choices: ["Die Wohnung liegt zentral.", "Die Wohnung ist kaputt.", "Ich habe keine Zeit.", "Das macht nichts."], answerIndex: 0, explanation: "„Die Wohnung liegt zentral.“は住居が中心的な場所にあることを伝える表現。" }
   ]
 }
+,
+{
+  date: "2026-12-17",
+  dateLabel: "2026年12月17日（木）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Fußball", plural: "die Fußbälle",
+      meaning_ja: "サッカー、サッカーボール",
+      examples: [
+        { de: "Die Kinder spielen Fußball im Park.", ja: "子供たちは公園でサッカーをしています。" },
+        { de: "Mein Bruder liebt Fußball.", ja: "私の兄（弟）はサッカーが大好きです。" }
+      ],
+      related: [ { term: "der Sport", note_ja: "「スポーツ」。Fußballはその代表的な一種目。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Fußbälle で、Ball→Bälleとウムラウト化する（既出の der Ball→die Bälleと同じパターン）。„Fußball spielen“（サッカーをする）はスポーツ名の前に冠詞を付けない決まり文句。"
+    },
+    {
+      type: "noun", term: "die Mannschaft", plural: "die Mannschaften",
+      meaning_ja: "チーム",
+      examples: [
+        { de: "Unsere Mannschaft hat heute gewonnen.", ja: "私たちのチームは今日勝ちました。" },
+        { de: "Wie viele Spieler hat eine Mannschaft?", ja: "チームには何人の選手がいますか？" }
+      ],
+      related: [ { term: "der Spieler", note_ja: "「選手」。Mannschaftを構成する一人ひとりを指す語。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Mannschaften で語尾に -en を付ける規則的なパターン。スポーツの「チーム」だけでなく、仕事上の「チーム」にも使える語。"
+    },
+    {
+      type: "noun", term: "das Tor", plural: "die Tore",
+      meaning_ja: "ゴール、門",
+      examples: [
+        { de: "Er hat ein Tor geschossen.", ja: "彼はゴールを決めました。" },
+        { de: "Das Tor ist zu!", ja: "門は閉まっています！" }
+      ],
+      related: [ { term: "das Spiel", note_ja: "「試合」。Tor（ゴール）が決まる場面。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Tore で語尾に -e を付ける規則的なパターン。サッカーの「ゴール」という意味と、建物の「門、大きな扉」という意味の両方を持つ多義語。"
+    },
+    {
+      type: "verb", term: "gewinnen", conjugation: "ich gewinne / du gewinnst / er-sie-es gewinnt",
+      meaning_ja: "勝つ、獲得する",
+      examples: [
+        { de: "Wer gewinnt das Spiel?", ja: "誰が試合に勝ちますか？" },
+        { de: "Wir wollen gewinnen!", ja: "私たちは勝ちたいです！" }
+      ],
+      related: [ { term: "verlieren", note_ja: "「負ける」。gewinnenと対になる動詞。" } ],
+      explanation_ja: "不規則動詞（過去分詞は gewonnen）。「（試合・賞などに）勝つ、獲得する」という意味で、対象はAkkusativ（4格）を取る（„das Spiel gewinnen“）。"
+    },
+    {
+      type: "verb", term: "verlieren", conjugation: "ich verliere / du verlierst / er-sie-es verliert",
+      meaning_ja: "負ける、なくす",
+      examples: [
+        { de: "Niemand verliert gern.", ja: "誰も負けるのは好きではありません。" },
+        { de: "Unsere Mannschaft hat das Spiel verloren.", ja: "私たちのチームはその試合に負けました。" }
+      ],
+      related: [ { term: "gewinnen", note_ja: "「勝つ」。verlierenと対になる動詞。" } ],
+      explanation_ja: "不規則動詞（過去分詞は verloren）。gewinnenの対義語で「負ける」という意味のほか、„Ich habe meinen Schlüssel verloren.“（鍵をなくした）のように「（物を）なくす」という意味でもよく使う。"
+    },
+    {
+      type: "verb", term: "trainieren", conjugation: "ich trainiere / du trainierst / er-sie-es trainiert",
+      meaning_ja: "トレーニングする、練習する",
+      examples: [
+        { de: "Ich trainiere jeden Tag im Park.", ja: "私は毎日公園でトレーニングします。" },
+        { de: "Die Mannschaft trainiert am Montag.", ja: "そのチームは月曜日に練習します。" }
+      ],
+      related: [ { term: "das Training", note_ja: "名詞形「トレーニング、練習」。trainierenと語源が同じ。" } ],
+      explanation_ja: "規則動詞。-ierenで終わる動詞は過去分詞に ge- を付けない特殊なグループ（既出の funktionieren と同じ）。体を鍛えるだけでなく、チームが「練習する」ときにも使う基本動詞。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "stolz",
+      meaning_ja: "誇りに思う",
+      examples: [
+        { de: "Ich bin stolz auf meine Mannschaft.", ja: "私は自分のチームを誇りに思います。" },
+        { de: "Die Eltern sind stolz auf ihr Kind.", ja: "両親は自分の子供を誇りに思っています。" }
+      ],
+      related: [ { term: "der Stolz", note_ja: "名詞形「誇り」。stolzと語源が同じ。" } ],
+      explanation_ja: "„stolz auf + Akkusativ（4格）“（〜を誇りに思う）の形でよく使われる。人を褒めるときによく使う基本形容詞。"
+    },
+    {
+      term: "nervös",
+      meaning_ja: "緊張した、神経質な",
+      examples: [
+        { de: "Vor dem Spiel bin ich immer nervös.", ja: "試合の前はいつも緊張しています。" },
+        { de: "Sei nicht so nervös!", ja: "そんなに緊張しないで！" }
+      ],
+      related: [ { term: "ruhig", note_ja: "「落ち着いた」。既出語で、nervösの対義語。" } ],
+      explanation_ja: "「緊張した、神経質な」という意味の形容詞。既出の aufgeregt（興奮した）と似ているが、nervösは「不安・緊張」寄りのニュアンスが強い。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Viel Erfolg!",
+      meaning_ja: "健闘を祈ります！、頑張ってね！",
+      examples: [
+        { de: "Viel Erfolg bei der Prüfung!", ja: "試験、頑張ってね！" },
+        { de: "Wir drücken dir die Daumen. Viel Erfolg!", ja: "応援しているよ。健闘を祈る！" }
+      ],
+      explanation_ja: "試験やコンテストなど、努力の結果が出る場面での応援に使う。既出の „Viel Glück!“（幸運を祈る）と似ているが、Viel Erfolg!は努力の成果としての成功を願うニュアンスが強い。"
+    },
+    {
+      phrase: "Wer hat gewonnen?",
+      meaning_ja: "誰が勝ちましたか？",
+      examples: [
+        { de: "Wer hat das Spiel gewonnen?", ja: "誰がその試合に勝ちましたか？" },
+        { de: "Weißt du, wer gewonnen hat?", ja: "誰が勝ったか知っていますか？" }
+      ],
+      explanation_ja: "疑問詞werを使った基本的な疑問文。現在完了形„hat gewonnen“で結果を尋ねている。"
+    },
+    {
+      phrase: "Ich bin stolz auf dich.",
+      meaning_ja: "あなたを誇りに思うよ。",
+      examples: [
+        { de: "Du hast dein Bestes gegeben. Ich bin stolz auf dich.", ja: "あなたはベストを尽くしたね。あなたを誇りに思うよ。" },
+        { de: "Ich bin so stolz auf dich!", ja: "本当にあなたを誇りに思うよ！" }
+      ],
+      explanation_ja: "„stolz auf + Akkusativ“を使った、人を励ます・褒めるときの定番フレーズ。"
+    }
+  ],
+  grammarTip: {
+    title: "未来のことを言う：werden＋不定詞（Futur I）",
+    body_ja: "ドイツ語で「〜するだろう」「〜するつもりだ」という未来のことを表すときは、werdenを人称変化させ、文末に動詞の不定形（Infinitiv）を置きます。„Wir werden gewinnen!“（私たちは勝つだろう！）のように、werdenが2番目の位置に来て、動詞の原形は文の最後に置かれます。実は日常会話では、現在形に morgen や nächste Woche などの時を表す言葉を添えるだけで未来を表すことも多く、Futur Iは「強い確信」や「予測・決意」を表すときに特によく使われます。werdenの人称変化は ich werde / du wirst / er-sie-es wird / wir werden / ihr werdet / sie werden です。"
+  },
+  todayQuiz: [
+    { question: "「der Fußball」の複数形は？", choices: ["die Fußbälle", "die Fußballe", "die Fußbällen", "der Fußbälle"], answerIndex: 0, explanation: "複数形は die Fußbälle で、既出の der Ball→die Bälleと同じウムラウト化パターン。" },
+    { question: "Ergänze: „Unsere Mannschaft ___ heute gewonnen.\"（habenを正しい形に）", choices: ["hat", "ist", "habt", "haben"], answerIndex: 0, explanation: "主語die Mannschaftは3人称単数なのでhat。gewinnenの現在完了はhaben+gewonnenで作る。" },
+    { question: "「verlieren」の過去分詞は？", choices: ["verloren", "verliert", "geverliert", "verliehen"], answerIndex: 0, explanation: "verlierenは不規則動詞で、過去分詞はverloren。" },
+    { question: "「das Tor」の意味として正しいものは？", choices: ["ゴール、門", "チーム", "試合", "勝利"], answerIndex: 0, explanation: "Torはサッカーの「ゴール」と「門、大きな扉」の両方の意味を持つ多義語。" },
+    { question: "Ergänze: „Ich ___ jeden Tag im Park.\"（trainierenを正しい形に）", choices: ["trainiere", "trainierst", "trainiert", "trainieren"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。trainiereが正解。" },
+    { question: "「〜を誇りに思う」という決まった言い方はどれ？", choices: ["stolz auf + 4格", "stolz für + 4格", "stolz mit + 3格", "stolz zu + 3格"], answerIndex: 0, explanation: "「〜を誇りに思う」は stolz auf + Akkusativ（4格）の形で使う。" },
+    { question: "未来のことを表すFutur Iの基本構造はどれ？", choices: ["werden（人称変化）＋文末に不定詞", "sein＋過去分詞", "haben＋過去分詞", "werden＋過去分詞"], answerIndex: 0, explanation: "Futur Iはwerdenを人称変化させ、動詞の不定形を文末に置く。„Wir werden gewinnen.“のように使う。" },
+    { question: "試合前に緊張していることを伝える形容詞はどれ？", choices: ["nervös", "stolz", "mutig", "ruhig"], answerIndex: 0, explanation: "「緊張した」はnervös。ruhig（落ち着いた）が対義語。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-15)
+// ── END_DATA ──  (last sync: 2026-12-17)
 
 function esc(s){
   if(s===undefined||s===null) return '';
