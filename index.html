@@ -146,130 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-11-19",
-  dateLabel: "2026年11月19日（木）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "der Pass", plural: "die Pässe",
-      meaning_ja: "パスポート",
-      examples: [
-        { de: "Hast du deinen Pass dabei?", ja: "パスポートを持っていますか？" },
-        { de: "Ich brauche meinen Pass für den Flug.", ja: "私はそのフライトのためにパスポートが必要です。" }
-      ],
-      related: [ { term: "der Ausweis", note_ja: "「身分証明書」。Pass（パスポート）より広く、国内で使う身分証も含む語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Pässe で語幹の母音がウムラウト化するパターン（a→ä、der Schrank→die Schränkeと同じタイプ）。„etwas dabei haben“（〜を持っている、携帯している）とセットで使われることが多い。"
-    },
-    {
-      type: "noun", term: "das Ticket", plural: "die Tickets",
-      meaning_ja: "乗車券、搭乗券、チケット",
-      examples: [
-        { de: "Ich habe mein Ticket schon gebucht.", ja: "私はすでにチケットを予約しました。" },
-        { de: "Wo ist mein Ticket?", ja: "私のチケットはどこですか？" }
-      ],
-      related: [ { term: "buchen", note_ja: "「予約する」。Ticketを手配するときによく使う動詞。" } ],
-      explanation_ja: "中性名詞（das）。複数形は外来語らしく die Tickets で -s を付けるパターン（das Büro→die Bürosと同じタイプ）。英語からの外来語で、ドイツ語の日常会話でもそのまま使われる。"
-    },
-    {
-      type: "noun", term: "die Ankunft", plural: "die Ankünfte",
-      meaning_ja: "到着",
-      examples: [
-        { de: "Die Ankunft ist um neun Uhr.", ja: "到着は9時です。" },
-        { de: "Wir warten auf die Ankunft des Zuges.", ja: "私たちは電車の到着を待っています。" }
-      ],
-      related: [ { term: "ankommen", note_ja: "動詞「到着する」。die Ankunftと語源が同じ。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Ankünfte で語幹の母音がウムラウト化するパターン。動詞ankommen（到着する）の名詞形で、空港や駅の「到着案内板」などでよく見かける語。"
-    },
-    {
-      type: "verb", term: "buchen", conjugation: "ich buche / du buchst / er-sie-es bucht",
-      meaning_ja: "予約する",
-      examples: [
-        { de: "Ich buche das Hotel online.", ja: "私はホテルをオンラインで予約します。" },
-        { de: "Hast du die Tickets schon gebucht?", ja: "チケットはもう予約しましたか？" }
-      ],
-      related: [ { term: "die Buchung", note_ja: "名詞形「予約」。buchenと語源が同じ。" } ],
-      explanation_ja: "規則動詞。語幹 buch- に -e/-st/-t を付けるだけ。buchenはホテル・チケット・フライトなど旅行関連の予約で使う基本動詞（レストランの予約には „reservieren“ を使うことが多い）。"
-    },
-    {
-      type: "verb", term: "ankommen", conjugation: "ich komme an / du kommst an / er-sie-es kommt an",
-      meaning_ja: "到着する",
-      examples: [
-        { de: "Der Zug kommt um neun Uhr an.", ja: "その電車は9時に到着します。" },
-        { de: "Wann kommst du an?", ja: "あなたはいつ到着しますか？" }
-      ],
-      related: [ { term: "abfahren", note_ja: "「出発する」。ankommenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（kommen＋an）。前綴り an- は人称変化すると文末に移動する。kommenは語幹が変化しない動詞なので、du/erの形も規則的に -st/-t を付けるだけ（komme→kommst/kommt）。"
-    },
-    {
-      type: "verb", term: "sich freuen auf", conjugation: "ich freue mich auf / du freust dich auf / er-sie-es freut sich auf",
-      meaning_ja: "〜を楽しみにする",
-      examples: [
-        { de: "Ich freue mich auf die Reise.", ja: "私はその旅行を楽しみにしています。" },
-        { de: "Freust du dich auf den Urlaub?", ja: "あなたは休暇を楽しみにしていますか？" }
-      ],
-      related: [ { term: "sich freuen über", note_ja: "「〜について（すでに起きたことを）喜ぶ」。aufは未来の出来事、überは既に起きた出来事に使う違いがある。" } ],
-      explanation_ja: "再帰動詞＋前置詞auf（＋Akkusativ）の組み合わせ。主語に応じて再帰代名詞（mich/dich/sich）の形が変わる点に注意。これから起こることへの期待・楽しみを表す頻出表現。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "aufgeregt",
-      meaning_ja: "興奮した、緊張した",
-      examples: [
-        { de: "Ich bin vor der Reise immer aufgeregt.", ja: "私は旅行前はいつも興奮しています。" },
-        { de: "Sie ist sehr aufgeregt wegen der Prüfung.", ja: "彼女は試験のことでとても緊張しています。" }
-      ],
-      related: [ { term: "ruhig", note_ja: "「落ち着いた」。aufgeregtの対義語。" } ],
-      explanation_ja: "過去分詞から形容詞になった語（aufregen→aufgeregt）。„aufgeregt sein“（興奮・緊張している）の形で使う。旅行前や試験前など、わくわく・不安どちらの緊張感にも使える。"
-    },
-    {
-      term: "spannend",
-      meaning_ja: "わくわくする、ハラハラする",
-      examples: [
-        { de: "Der Film ist sehr spannend.", ja: "その映画はとてもわくわくします。" },
-        { de: "Unsere Reise war wirklich spannend.", ja: "私たちの旅行は本当にわくわくするものでした。" }
-      ],
-      related: [ { term: "langweilig", note_ja: "「退屈な」。spannendの対義語。" } ],
-      explanation_ja: "映画・本・旅行など「刺激的でわくわくする」ものを表す形容詞。動詞spannen（張る、緊張させる）から派生した語で、langweilig（退屈な）と対で覚えると効率的。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Gute Reise!",
-      meaning_ja: "良い旅を！",
-      examples: [
-        { de: "Du fliegst morgen? Gute Reise!", ja: "明日飛行機で行くの？良い旅を！" },
-        { de: "Vielen Dank, gute Reise euch auch!", ja: "ありがとう、あなたたちも良い旅を！" }
-      ],
-      explanation_ja: "旅立つ人を見送るときの定番フレーズ。Gute Besserung!（お大事に！）やGute Nacht!（おやすみ！）と同じ „Gute + 名詞!“ のパターン。"
-    },
-    {
-      phrase: "Wann kommen wir an?",
-      meaning_ja: "私たちはいつ到着しますか？",
-      examples: [
-        { de: "Wann kommen wir in Berlin an?", ja: "私たちはいつベルリンに到着しますか？" },
-        { de: "Entschuldigung, wann kommt der Bus an?", ja: "すみません、そのバスはいつ到着しますか？" }
-      ],
-      explanation_ja: "分離動詞ankommenを使った疑問文。前綴りanが文末に残る形（„Wann kommen wir ... an?“）に注目。到着時刻を尋ねるときの基本表現。"
-    }
-  ],
-  grammarTip: {
-    title: "zu Hause と nach Hause — 前置詞なしで使う「家」の言い方",
-    body_ja: "「家」を表すHausは、特別な慣用表現では前置詞なしの特殊な形で使われます。すでに家にいる場所を言うときは „zu Hause“（家で）を使い、„Ich bin zu Hause.“（私は家にいます）となります。一方、家という方向へ向かう動きを言うときは „nach Hause“（家へ）を使い、„Ich gehe nach Hause.“（私は家に帰ります）となります。どちらもHausの前に冠詞（das, dem など）を付けない決まり文句なので、一つのセットとして覚えましょう。「家にいる＝zu Hause」「家に帰る＝nach Hause」と動作の方向で区別するのがポイントです。"
-  },
-  todayQuiz: [
-    { question: "「der Pass」の複数形は？", choices: ["die Pässe", "die Passe", "die Pässen", "der Pässe"], answerIndex: 0, explanation: "複数形は die Pässe で語幹がウムラウト化するパターン（a→ä）。" },
-    { question: "Ergänze: „Ich ___ das Hotel online.\"（buchenを正しい形に）", choices: ["buche", "buchst", "bucht", "buchen"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。bucheが正解。" },
-    { question: "Ergänze: „Der Zug ___ um neun Uhr ___.\"（ankommenを正しい形に）", choices: ["kommt / an", "komme / an", "kommst / an", "kommen / an"], answerIndex: 0, explanation: "主語der Zugは3人称単数。kommt anが正解で、分離動詞の前綴りanは文末に置かれる。" },
-    { question: "「die Ankunft」の複数形は？", choices: ["die Ankünfte", "die Ankunfte", "die Ankunften", "der Ankünfte"], answerIndex: 0, explanation: "複数形は die Ankünfte で語幹がウムラウト化するパターン。動詞ankommenの名詞形。" },
-    { question: "「spannend」の反対の意味を持つ形容詞は？", choices: ["langweilig", "aufgeregt", "ruhig", "modern"], answerIndex: 0, explanation: "spannend（わくわくする）の反対はlangweilig（退屈な）。" },
-    { question: "旅立つ人を見送るときに使うフレーズはどれ？", choices: ["Gute Reise!", "Wann kommen wir an?", "Mach schnell!", "Keine Ursache!"], answerIndex: 0, explanation: "„Gute Reise!“は旅立つ人への「良い旅を！」という定番フレーズ。" },
-    { question: "家に帰るという「動き」を表すときに使う表現はどれ？", choices: ["nach Hause", "zu Hause", "in Hause", "im Haus"], answerIndex: 0, explanation: "家という方向への移動には前置詞なしの „nach Hause“ を使う。すでに家にいる状態は„zu Hause“。" },
-    { question: "「sich freuen auf」の意味として正しいものは？", choices: ["〜を楽しみにする", "〜に驚く", "〜を忘れる", "〜を手伝う"], answerIndex: 0, explanation: "„sich freuen auf“＋Akkusativは「これから起こる〜を楽しみにする」という意味。既に起きたことを喜ぶときは„sich freuen über“を使う。" }
-  ]
-}
-,
-{
   date: "2026-11-20",
   dateLabel: "2026年11月20日（金）",
   readTimeMin: 18,
@@ -1993,9 +1869,132 @@ const GERMAN_REPORTS = [
     { question: "未来のことを表すFutur Iの基本構造はどれ？", choices: ["werden（人称変化）＋文末に不定詞", "sein＋過去分詞", "haben＋過去分詞", "werden＋過去分詞"], answerIndex: 0, explanation: "Futur Iはwerdenを人称変化させ、動詞の不定形を文末に置く。„Wir werden gewinnen.“のように使う。" },
     { question: "試合前に緊張していることを伝える形容詞はどれ？", choices: ["nervös", "stolz", "mutig", "ruhig"], answerIndex: 0, explanation: "「緊張した」はnervös。ruhig（落ち着いた）が対義語。" }
   ]
+},
+{
+  date: "2026-12-18",
+  dateLabel: "2026年12月18日（金）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Weihnachtsbaum", plural: "die Weihnachtsbäume",
+      meaning_ja: "クリスマスツリー",
+      examples: [
+        { de: "Wir schmücken den Weihnachtsbaum zusammen.", ja: "私たちは一緒にクリスマスツリーを飾ります。" },
+        { de: "Der Weihnachtsbaum steht im Wohnzimmer.", ja: "クリスマスツリーはリビングに置いてあります。" }
+      ],
+      related: [ { term: "die Kerze", note_ja: "「ろうそく」。Weihnachtsbaumを飾るときによく使われる。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Weihnachtsbäume で、der Baum→die Bäumeと同じウムラウト化パターン。Weihnachten（クリスマス）＋der Baum（木）の合成語で、複合語の性は最後の語が決める。"
+    },
+    {
+      type: "noun", term: "der Adventskalender", plural: "die Adventskalender",
+      meaning_ja: "アドベントカレンダー",
+      examples: [
+        { de: "Jeden Tag öffne ich ein Türchen am Adventskalender.", ja: "私は毎日アドベントカレンダーの小窓を一つ開けます。" },
+        { de: "Hast du schon einen Adventskalender gekauft?", ja: "もうアドベントカレンダーを買いましたか？" }
+      ],
+      related: [ { term: "der Kalender", note_ja: "「カレンダー」。Adventskalenderの基になる語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Adventskalender で、-erで終わる男性名詞は複数形でも形が変わらないパターン（der Lehrer→die Lehrerと同じ）。12月1日から24日まで毎日一つずつ扉を開ける習慣に由来する語。"
+    },
+    {
+      type: "noun", term: "der Schneemann", plural: "die Schneemänner",
+      meaning_ja: "雪だるま",
+      examples: [
+        { de: "Die Kinder bauen einen Schneemann im Garten.", ja: "子供たちは庭で雪だるまを作っています。" },
+        { de: "Der Schneemann hat eine Karotte als Nase.", ja: "その雪だるまは鼻がにんじんです。" }
+      ],
+      related: [ { term: "der Schnee", note_ja: "「雪」。Schneemannの材料になる語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Schneemänner で、der Mann→die Männerと同じウムラウト化パターン。Schnee（雪）＋der Mann（人）の合成語で、「雪だるまを作る」はeinen Schneemann bauenという。"
+    },
+    {
+      type: "verb", term: "schmücken", conjugation: "ich schmücke / du schmückst / er-sie-es schmückt",
+      meaning_ja: "飾る",
+      examples: [
+        { de: "Wir schmücken das Haus für Weihnachten.", ja: "私たちはクリスマスのために家を飾ります。" },
+        { de: "Schmückst du den Baum mit Kerzen?", ja: "あなたはろうそくでツリーを飾りますか？" }
+      ],
+      related: [ { term: "der Schmuck", note_ja: "「装飾、アクセサリー」。schmückenと語源が同じ名詞。" } ],
+      explanation_ja: "規則動詞。語幹 schmück- に -e/-st/-t を付けるだけ。クリスマスツリーや部屋、家全体を「飾り付ける」ときに使う季節感のある基本動詞。"
+    },
+    {
+      type: "verb", term: "basteln", conjugation: "ich bastle / du bastelst / er-sie-es bastelt",
+      meaning_ja: "工作する、手作りする",
+      examples: [
+        { de: "Die Kinder basteln Sterne aus Papier.", ja: "子供たちは紙で星を手作りしています。" },
+        { de: "Bastelst du gern in deiner Freizeit?", ja: "あなたは暇な時に工作するのが好きですか？" }
+      ],
+      related: [ { term: "malen", note_ja: "「絵を描く」。bastelnと同じく手を動かす趣味の動詞。" } ],
+      explanation_ja: "-el動詞の特殊パターン：ich形では語幹の -e- が落ちて ich bastle となる（basteleではない）点に注意。クリスマス飾りや工作など、手先を使って何かを作るときの基本動詞。"
+    },
+    {
+      type: "verb", term: "auspacken", conjugation: "ich packe aus / du packst aus / er-sie-es packt aus",
+      meaning_ja: "（包みを）開ける、開封する",
+      examples: [
+        { de: "Die Kinder packen ihre Geschenke aus.", ja: "子供たちはプレゼントを開けています。" },
+        { de: "Wann packst du deine Geschenke aus?", ja: "あなたはいつプレゼントを開けますか？" }
+      ],
+      related: [ { term: "einpacken", note_ja: "「包む」。auspackenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（packen＋aus）。前綴り aus- は人称変化すると文末に移動する。einpacken（包む）の反対の動作で、プレゼントや荷物を「開封する」ときに使う。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "festlich",
+      meaning_ja: "お祝いの、華やかな",
+      examples: [
+        { de: "Die Stadt ist festlich geschmückt.", ja: "街はお祝いムードで飾られています。" },
+        { de: "Wir essen heute festlich zu Abend.", ja: "私たちは今日華やかに夕食をとります。" }
+      ],
+      related: [ { term: "feiern", note_ja: "「祝う」。festlichと語源が近い動詞。" } ],
+      explanation_ja: "お祝いの行事や雰囲気にふさわしい「華やかな、お祝いムードの」という意味の形容詞。クリスマスや誕生日など特別な日の装飾や食事を表すときによく使う。"
+    },
+    {
+      term: "verschneit",
+      meaning_ja: "雪に覆われた",
+      examples: [
+        { de: "Die Stadt sieht im Winter sehr verschneit aus.", ja: "その街は冬、とても雪に覆われて見えます。" },
+        { de: "Wir fahren in ein verschneites Dorf.", ja: "私たちは雪に覆われた村へ行きます。" }
+      ],
+      related: [ { term: "der Schnee", note_ja: "「雪」。verschneitの元になる名詞。" } ],
+      explanation_ja: "過去分詞から形容詞になった語（verschneien→verschneit）。「雪が降り積もって覆われた」風景を表すときに使い、冬のクリスマスカードによく登場する表現。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Frohes neues Jahr!",
+      meaning_ja: "新年おめでとう！",
+      examples: [
+        { de: "Frohes neues Jahr, liebe Familie!", ja: "新年おめでとう、愛する家族！" },
+        { de: "Ich wünsche dir ein frohes neues Jahr.", ja: "あなたに新しい良い年を願っています。" }
+      ],
+      explanation_ja: "年明けの挨拶の定番フレーズ。大晦日に使う„Guten Rutsch!“（良いお年を！）とセットで覚えると便利。年が明けたあとは„Frohes neues Jahr!“を使う。"
+    },
+    {
+      phrase: "Wie viele Tage sind es noch bis Weihnachten?",
+      meaning_ja: "クリスマスまであと何日ですか？",
+      examples: [
+        { de: "Wie viele Tage sind es noch bis Weihnachten? – Nur noch eine Woche!", ja: "クリスマスまであと何日ですか？—あと一週間だけです！" },
+        { de: "Die Kinder fragen jeden Tag, wie viele Tage es noch bis Weihnachten sind.", ja: "子供たちは毎日クリスマスまであと何日か聞いてきます。" }
+      ],
+      explanation_ja: "„Wie viele Tage sind es noch bis ...?“（〜まであと何日ですか）は期間を尋ねる応用の効く表現。bisは「〜まで」を表す前置詞。"
+    }
+  ],
+  grammarTip: {
+    title: "müssen（〜しなければならない）と sollen（〜すべきだ）の違い",
+    body_ja: "müssenは自分自身や状況から来る「客観的な必要性」を表し、„Ich muss arbeiten.“（私は働かなければならない）のように使います。一方sollenは他人からの助言・指示や期待を表し、„Du sollst mehr schlafen.“（あなたはもっと寝るべきだ）のように使います。人称変化はich muss / du musst / er-sie-es muss / wir müssen / ihr müsst / sie müssen（母音がウムラウト化する不規則動詞）に対し、sollenはich soll / du sollst / er-sie-es soll / wir sollen / ihr sollt / sie sollenと母音変化がない点が大きな違いです。"
+  },
+  todayQuiz: [
+    { question: "「der Weihnachtsbaum」の複数形は？", choices: ["die Weihnachtsbäume", "die Weihnachtsbaume", "die Weihnachtsbäumer", "der Weihnachtsbäume"], answerIndex: 0, explanation: "複数形は die Weihnachtsbäume で、der Baum→die Bäumeと同じウムラウト化パターン。" },
+    { question: "「der Adventskalender」の複数形は？", choices: ["die Adventskalender", "die Adventskalenders", "die Adventskalendern", "der Adventskalenders"], answerIndex: 0, explanation: "-erで終わる男性名詞は複数形でも形が変わらない。die Adventskalenderが正解。" },
+    { question: "Ergänze: „Wir ___ das Haus für Weihnachten.\"（schmückenを正しい形に）", choices: ["schmücken", "schmückst", "schmückt", "schmücke"], answerIndex: 0, explanation: "主語がwir（1人称複数）なので語尾は-en。schmückenが正解。" },
+    { question: "Ergänze: „Ich ___ gern Sterne aus Papier.\"（bastelnを正しい形に）", choices: ["bastle", "bastele", "bastelst", "bastelt"], answerIndex: 0, explanation: "-el動詞bastelnはich形で語幹の-e-が落ち、bastleになる（basteleではない）。" },
+    { question: "「auspacken」の反対の意味を持つ分離動詞はどれ？", choices: ["einpacken", "auschecken", "mitnehmen", "abholen"], answerIndex: 0, explanation: "auspacken（開封する）の反対はeinpacken（包む）。" },
+    { question: "「verschneit」の意味として正しいものは？", choices: ["雪に覆われた", "お祝いの", "寒い", "暗い"], answerIndex: 0, explanation: "verschneitは「雪に覆われた」という意味の形容詞。" },
+    { question: "年が明けたあとに使う挨拶はどれ？", choices: ["Frohes neues Jahr!", "Guten Rutsch!", "Frohe Weihnachten!", "Alles Gute!"], answerIndex: 0, explanation: "「Guten Rutsch!」は大晦日前、「Frohes neues Jahr!」は年が明けたあとに使う。" },
+    { question: "「他人からの助言・期待」を表す助動詞はどれ？", choices: ["sollen", "müssen", "können", "dürfen"], answerIndex: 0, explanation: "sollenは他人からの助言・指示・期待を表す。müssenは客観的な必要性を表す。" }
+  ]
 }
 ];
-// ── END_DATA ──  (last sync: 2026-12-17)
+// ── END_DATA ──  (last sync: 2026-12-18)
 
 function esc(s){
   if(s===undefined||s===null) return '';
