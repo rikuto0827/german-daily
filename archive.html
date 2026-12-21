@@ -4400,8 +4400,142 @@ const GERMAN_REPORTS = [
     { question: "「sich freuen auf」の意味として正しいものは？", choices: ["〜を楽しみにする", "〜に驚く", "〜を忘れる", "〜を手伝う"], answerIndex: 0, explanation: "„sich freuen auf“＋Akkusativは「これから起こる〜を楽しみにする」という意味。既に起きたことを喜ぶときは„sich freuen über“を使う。" }
   ]
 }
+,
+{
+  date: "2026-11-20",
+  dateLabel: "2026年11月20日（金）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "der Kühlschrank", plural: "die Kühlschränke",
+      meaning_ja: "冷蔵庫",
+      examples: [
+        { de: "Der Kühlschrank ist fast leer.", ja: "冷蔵庫はほとんど空っぽです。" },
+        { de: "Ich stelle die Milch in den Kühlschrank.", ja: "私は牛乳を冷蔵庫に入れます。" }
+      ],
+      related: [ { term: "der Herd", note_ja: "「コンロ、レンジ」。冷やすKühlschrankと熱するHerdは家電としてよく対で話題になる。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Kühlschränke で語幹の母音がウムラウト化するパターン（der Schrank→die Schränkeと同じタイプ）。Kühl-（冷たい）＋Schrank（収納家具）の合成語。„in den Kühlschrank stellen“のように4格（Akkusativ）と組み合わせて使う。"
+    },
+    {
+      type: "noun", term: "der Herd", plural: "die Herde",
+      meaning_ja: "コンロ、レンジ",
+      examples: [
+        { de: "Der Herd ist sehr heiß.", ja: "そのコンロはとても熱いです。" },
+        { de: "Pass auf, der Herd ist noch an!", ja: "気をつけて、コンロはまだついているよ！" }
+      ],
+      related: [ { term: "kochen", note_ja: "「料理する」。Herdを使って行う基本的な動作。" } ],
+      explanation_ja: "男性名詞（der）。複数形die Herdeは動物の「群れ」と同じ形だが、文脈で簡単に区別できる。„der Herd ist an/aus“（コンロがついている/消えている）という状態表現が日常で頻出する。"
+    },
+    {
+      type: "noun", term: "die Waschmaschine", plural: "die Waschmaschinen",
+      meaning_ja: "洗濯機",
+      examples: [
+        { de: "Die Waschmaschine ist kaputt.", ja: "洗濯機が壊れています。" },
+        { de: "Ich mache gerade Wäsche in der Waschmaschine.", ja: "私は今洗濯機で洗濯をしています。" }
+      ],
+      related: [ { term: "waschen", note_ja: "「洗う」。Waschmaschineと語源が同じ動詞。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Waschmaschinen で、-eで終わる女性名詞らしく語尾に -n を付ける規則的なパターン。waschen（洗う）＋Maschine（機械）の合成語。"
+    },
+    {
+      type: "verb", term: "einschalten", conjugation: "ich schalte ein / du schaltest ein / er-sie-es schaltet ein",
+      meaning_ja: "（電源を）入れる、スイッチを入れる",
+      examples: [
+        { de: "Ich schalte den Fernseher ein.", ja: "私はテレビの電源を入れます。" },
+        { de: "Schaltest du das Licht ein?", ja: "電気をつけますか？" }
+      ],
+      related: [ { term: "ausschalten", note_ja: "「電源を切る」。einschaltenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（規則動詞）。前綴り ein- は人称変化すると文末に移動する。語幹 schalt- が -t で終わるため、du/erの形では発音しやすくするための余分な -e- が入る（schaltest, schaltet）。"
+    },
+    {
+      type: "verb", term: "ausschalten", conjugation: "ich schalte aus / du schaltest aus / er-sie-es schaltet aus",
+      meaning_ja: "（電源を）切る",
+      examples: [
+        { de: "Bitte schalte den Herd aus!", ja: "コンロの電源を切ってください！" },
+        { de: "Ich schalte den Computer vor dem Schlafen aus.", ja: "私は寝る前にパソコンの電源を切ります。" }
+      ],
+      related: [ { term: "einschalten", note_ja: "「電源を入れる」。ausschaltenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（規則動詞）。前綴り aus- は人称変化すると文末に移動する。einschaltenと同じく語幹が -t で終わるため、du/erの形に -e- が入る活用パターン。"
+    },
+    {
+      type: "verb", term: "funktionieren", conjugation: "ich funktioniere / du funktionierst / er-sie-es funktioniert",
+      meaning_ja: "作動する、機能する",
+      examples: [
+        { de: "Die Waschmaschine funktioniert nicht mehr.", ja: "その洗濯機はもう動きません。" },
+        { de: "Funktioniert der Kühlschrank richtig?", ja: "冷蔵庫は正常に動いていますか？" }
+      ],
+      related: [ { term: "kaputt", note_ja: "「壊れている」。„nicht funktionieren“（機能しない）とほぼ同じ場面で使われる形容詞。" } ],
+      explanation_ja: "規則動詞だが、-ierenで終わる動詞は過去分詞にge-を付けない特殊なグループ。機械やシステムが「正常に動く」ことを表し、主語は人ではなく物であることが多い。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "kaputt",
+      meaning_ja: "壊れている、故障した",
+      examples: [
+        { de: "Mein Handy ist kaputt.", ja: "私の携帯は壊れています。" },
+        { de: "Die Lampe im Bad ist kaputt.", ja: "浴室のランプは壊れています。" }
+      ],
+      related: [ { term: "funktionieren", note_ja: "「機能する」。kaputt（壊れている）とは反対の状態を表す動詞。" } ],
+      explanation_ja: "日常会話で非常に頻出する形容詞。物が「壊れた、故障した」という意味で使う基本語で、„Das ist kaputt.“のようにistと組み合わせて状態を表す。"
+    },
+    {
+      term: "praktisch",
+      meaning_ja: "実用的な、便利な",
+      examples: [
+        { de: "Die neue Waschmaschine ist sehr praktisch.", ja: "新しい洗濯機はとても便利です。" },
+        { de: "Ein Regenschirm im Auto ist praktisch.", ja: "車に傘があると便利です。" }
+      ],
+      related: [ { term: "nützlich", note_ja: "「役に立つ」。praktisch（使って便利）と似た意味で使われる形容詞。" } ],
+      explanation_ja: "道具や方法が「使いやすい、実用的」であることを表す形容詞。英語のpracticalと同じ語源で、意味も近いので覚えやすい。"
+    },
+    {
+      term: "elektrisch",
+      meaning_ja: "電気の、電動の",
+      examples: [
+        { de: "Wir haben einen elektrischen Herd.", ja: "私たちは電気コンロを持っています。" },
+        { de: "Das Fahrrad ist elektrisch.", ja: "その自転車は電動です。" }
+      ],
+      related: [ { term: "der Strom", note_ja: "「電気、電流」。elektrisch（電気の）に関連する名詞。" } ],
+      explanation_ja: "名詞の前に置くときは語尾変化に注意（„ein elektrischer Herd“、„ein elektrisches Fahrrad“）。「電気で動く」機器を説明するときに使う基本語。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Es ist kaputt.",
+      meaning_ja: "壊れています",
+      examples: [
+        { de: "Entschuldigung, es ist kaputt.", ja: "すみません、壊れています。" },
+        { de: "Mein Computer – es ist kaputt!", ja: "私のパソコン—壊れてる！" }
+      ],
+      explanation_ja: "物が壊れている・故障していることを伝える基本フレーズ。esは話題になっている物（冷蔵庫・洗濯機など）を指す。"
+    },
+    {
+      phrase: "Das funktioniert nicht.",
+      meaning_ja: "それは動きません、うまくいきません",
+      examples: [
+        { de: "Die Heizung funktioniert nicht.", ja: "暖房が動きません。" },
+        { de: "Das funktioniert nicht, probier es noch einmal.", ja: "それはうまくいかないよ、もう一回試して。" }
+      ],
+      explanation_ja: "機械の不具合だけでなく、計画や方法が「うまくいかない」ときにも使える汎用的な表現。"
+    }
+  ],
+  grammarTip: {
+    title: "dürfen（〜してもよい）と können（〜できる）の違い",
+    body_ja: "können（〜できる）は能力や可能性を表すのに対し、dürfen（〜してもよい）は許可を表します。例えば „Ich kann kochen.“（私は料理ができる＝能力）と „Ich darf hier nicht rauchen.“（私はここでタバコを吸ってはいけない＝許可の有無）は意味が大きく異なります。否定文„nicht dürfen“は「禁止」を表すので、「できない」のnicht könnenと混同しないよう注意しましょう。dürfenの人称変化はich darf / du darfst / er-sie-es darf / wir dürfen / ihr dürft / sie dürfenで、könnenと同じく語幹の母音がウムラウト化する不規則動詞です。"
+  },
+  todayQuiz: [
+    { question: "「Kühlschrank（冷蔵庫）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "Kühlschrankは男性名詞なのでder Kühlschrankが正解。複数形はdie Kühlschränke。" },
+    { question: "「die Waschmaschine」の複数形は？", choices: ["die Waschmaschinen", "die Waschmaschine", "die Waschmaschinä", "der Waschmaschinen"], answerIndex: 0, explanation: "-eで終わる女性名詞は語尾に-nを付けて複数形にする。die Waschmaschinenが正解。" },
+    { question: "Ergänze: „Ich ___ den Fernseher ein.\"（einschaltenを正しい形に）", choices: ["schalte ein", "schaltest ein", "schaltet ein", "schalten ein"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。分離動詞なのでeinは文末に残り、schalte einが正解。" },
+    { question: "Ergänze: „___ du das Licht aus?\"（ausschaltenを正しい形に）", choices: ["Schalte", "Schaltest", "Schaltet", "Schalten"], answerIndex: 1, explanation: "主語duの形はSchaltestで、語幹が-tで終わるため余分な-e-が入る。前綴りausは文末に残る。" },
+    { question: "「funktionieren」の意味として正しいものは？", choices: ["作動する、機能する", "修理する", "購入する", "掃除する"], answerIndex: 0, explanation: "funktionierenは「作動する、機能する」という意味。主語は機械などの物であることが多い。" },
+    { question: "「kaputt」の意味として正しいものは？", choices: ["壊れている", "実用的な", "電気の", "新しい"], answerIndex: 0, explanation: "kaputtは「壊れている、故障した」という意味の頻出形容詞。" },
+    { question: "物が故障していることを伝えるフレーズはどれ？", choices: ["Es ist kaputt.", "Das macht nichts.", "Viel Glück!", "Ich habe zu tun."], answerIndex: 0, explanation: "„Es ist kaputt.“は物が壊れていることを伝える基本フレーズ。" },
+    { question: "「能力」ではなく「許可」を表す助動詞はどれ？", choices: ["dürfen", "können", "müssen", "wollen"], answerIndex: 0, explanation: "dürfenは「〜してもよい」という許可を表す。könnenは能力・可能性を表す。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-18)
+// ── END_DATA ──  (last sync: 2026-12-21)
 
 function esc(s){
   if(s===undefined||s===null) return '';
