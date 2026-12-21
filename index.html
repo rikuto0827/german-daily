@@ -146,140 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-11-20",
-  dateLabel: "2026年11月20日（金）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "der Kühlschrank", plural: "die Kühlschränke",
-      meaning_ja: "冷蔵庫",
-      examples: [
-        { de: "Der Kühlschrank ist fast leer.", ja: "冷蔵庫はほとんど空っぽです。" },
-        { de: "Ich stelle die Milch in den Kühlschrank.", ja: "私は牛乳を冷蔵庫に入れます。" }
-      ],
-      related: [ { term: "der Herd", note_ja: "「コンロ、レンジ」。冷やすKühlschrankと熱するHerdは家電としてよく対で話題になる。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Kühlschränke で語幹の母音がウムラウト化するパターン（der Schrank→die Schränkeと同じタイプ）。Kühl-（冷たい）＋Schrank（収納家具）の合成語。„in den Kühlschrank stellen“のように4格（Akkusativ）と組み合わせて使う。"
-    },
-    {
-      type: "noun", term: "der Herd", plural: "die Herde",
-      meaning_ja: "コンロ、レンジ",
-      examples: [
-        { de: "Der Herd ist sehr heiß.", ja: "そのコンロはとても熱いです。" },
-        { de: "Pass auf, der Herd ist noch an!", ja: "気をつけて、コンロはまだついているよ！" }
-      ],
-      related: [ { term: "kochen", note_ja: "「料理する」。Herdを使って行う基本的な動作。" } ],
-      explanation_ja: "男性名詞（der）。複数形die Herdeは動物の「群れ」と同じ形だが、文脈で簡単に区別できる。„der Herd ist an/aus“（コンロがついている/消えている）という状態表現が日常で頻出する。"
-    },
-    {
-      type: "noun", term: "die Waschmaschine", plural: "die Waschmaschinen",
-      meaning_ja: "洗濯機",
-      examples: [
-        { de: "Die Waschmaschine ist kaputt.", ja: "洗濯機が壊れています。" },
-        { de: "Ich mache gerade Wäsche in der Waschmaschine.", ja: "私は今洗濯機で洗濯をしています。" }
-      ],
-      related: [ { term: "waschen", note_ja: "「洗う」。Waschmaschineと語源が同じ動詞。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Waschmaschinen で、-eで終わる女性名詞らしく語尾に -n を付ける規則的なパターン。waschen（洗う）＋Maschine（機械）の合成語。"
-    },
-    {
-      type: "verb", term: "einschalten", conjugation: "ich schalte ein / du schaltest ein / er-sie-es schaltet ein",
-      meaning_ja: "（電源を）入れる、スイッチを入れる",
-      examples: [
-        { de: "Ich schalte den Fernseher ein.", ja: "私はテレビの電源を入れます。" },
-        { de: "Schaltest du das Licht ein?", ja: "電気をつけますか？" }
-      ],
-      related: [ { term: "ausschalten", note_ja: "「電源を切る」。einschaltenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（規則動詞）。前綴り ein- は人称変化すると文末に移動する。語幹 schalt- が -t で終わるため、du/erの形では発音しやすくするための余分な -e- が入る（schaltest, schaltet）。"
-    },
-    {
-      type: "verb", term: "ausschalten", conjugation: "ich schalte aus / du schaltest aus / er-sie-es schaltet aus",
-      meaning_ja: "（電源を）切る",
-      examples: [
-        { de: "Bitte schalte den Herd aus!", ja: "コンロの電源を切ってください！" },
-        { de: "Ich schalte den Computer vor dem Schlafen aus.", ja: "私は寝る前にパソコンの電源を切ります。" }
-      ],
-      related: [ { term: "einschalten", note_ja: "「電源を入れる」。ausschaltenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（規則動詞）。前綴り aus- は人称変化すると文末に移動する。einschaltenと同じく語幹が -t で終わるため、du/erの形に -e- が入る活用パターン。"
-    },
-    {
-      type: "verb", term: "funktionieren", conjugation: "ich funktioniere / du funktionierst / er-sie-es funktioniert",
-      meaning_ja: "作動する、機能する",
-      examples: [
-        { de: "Die Waschmaschine funktioniert nicht mehr.", ja: "その洗濯機はもう動きません。" },
-        { de: "Funktioniert der Kühlschrank richtig?", ja: "冷蔵庫は正常に動いていますか？" }
-      ],
-      related: [ { term: "kaputt", note_ja: "「壊れている」。„nicht funktionieren“（機能しない）とほぼ同じ場面で使われる形容詞。" } ],
-      explanation_ja: "規則動詞だが、-ierenで終わる動詞は過去分詞にge-を付けない特殊なグループ。機械やシステムが「正常に動く」ことを表し、主語は人ではなく物であることが多い。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "kaputt",
-      meaning_ja: "壊れている、故障した",
-      examples: [
-        { de: "Mein Handy ist kaputt.", ja: "私の携帯は壊れています。" },
-        { de: "Die Lampe im Bad ist kaputt.", ja: "浴室のランプは壊れています。" }
-      ],
-      related: [ { term: "funktionieren", note_ja: "「機能する」。kaputt（壊れている）とは反対の状態を表す動詞。" } ],
-      explanation_ja: "日常会話で非常に頻出する形容詞。物が「壊れた、故障した」という意味で使う基本語で、„Das ist kaputt.“のようにistと組み合わせて状態を表す。"
-    },
-    {
-      term: "praktisch",
-      meaning_ja: "実用的な、便利な",
-      examples: [
-        { de: "Die neue Waschmaschine ist sehr praktisch.", ja: "新しい洗濯機はとても便利です。" },
-        { de: "Ein Regenschirm im Auto ist praktisch.", ja: "車に傘があると便利です。" }
-      ],
-      related: [ { term: "nützlich", note_ja: "「役に立つ」。praktisch（使って便利）と似た意味で使われる形容詞。" } ],
-      explanation_ja: "道具や方法が「使いやすい、実用的」であることを表す形容詞。英語のpracticalと同じ語源で、意味も近いので覚えやすい。"
-    },
-    {
-      term: "elektrisch",
-      meaning_ja: "電気の、電動の",
-      examples: [
-        { de: "Wir haben einen elektrischen Herd.", ja: "私たちは電気コンロを持っています。" },
-        { de: "Das Fahrrad ist elektrisch.", ja: "その自転車は電動です。" }
-      ],
-      related: [ { term: "der Strom", note_ja: "「電気、電流」。elektrisch（電気の）に関連する名詞。" } ],
-      explanation_ja: "名詞の前に置くときは語尾変化に注意（„ein elektrischer Herd“、„ein elektrisches Fahrrad“）。「電気で動く」機器を説明するときに使う基本語。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Es ist kaputt.",
-      meaning_ja: "壊れています",
-      examples: [
-        { de: "Entschuldigung, es ist kaputt.", ja: "すみません、壊れています。" },
-        { de: "Mein Computer – es ist kaputt!", ja: "私のパソコン—壊れてる！" }
-      ],
-      explanation_ja: "物が壊れている・故障していることを伝える基本フレーズ。esは話題になっている物（冷蔵庫・洗濯機など）を指す。"
-    },
-    {
-      phrase: "Das funktioniert nicht.",
-      meaning_ja: "それは動きません、うまくいきません",
-      examples: [
-        { de: "Die Heizung funktioniert nicht.", ja: "暖房が動きません。" },
-        { de: "Das funktioniert nicht, probier es noch einmal.", ja: "それはうまくいかないよ、もう一回試して。" }
-      ],
-      explanation_ja: "機械の不具合だけでなく、計画や方法が「うまくいかない」ときにも使える汎用的な表現。"
-    }
-  ],
-  grammarTip: {
-    title: "dürfen（〜してもよい）と können（〜できる）の違い",
-    body_ja: "können（〜できる）は能力や可能性を表すのに対し、dürfen（〜してもよい）は許可を表します。例えば „Ich kann kochen.“（私は料理ができる＝能力）と „Ich darf hier nicht rauchen.“（私はここでタバコを吸ってはいけない＝許可の有無）は意味が大きく異なります。否定文„nicht dürfen“は「禁止」を表すので、「できない」のnicht könnenと混同しないよう注意しましょう。dürfenの人称変化はich darf / du darfst / er-sie-es darf / wir dürfen / ihr dürft / sie dürfenで、könnenと同じく語幹の母音がウムラウト化する不規則動詞です。"
-  },
-  todayQuiz: [
-    { question: "「Kühlschrank（冷蔵庫）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "Kühlschrankは男性名詞なのでder Kühlschrankが正解。複数形はdie Kühlschränke。" },
-    { question: "「die Waschmaschine」の複数形は？", choices: ["die Waschmaschinen", "die Waschmaschine", "die Waschmaschinä", "der Waschmaschinen"], answerIndex: 0, explanation: "-eで終わる女性名詞は語尾に-nを付けて複数形にする。die Waschmaschinenが正解。" },
-    { question: "Ergänze: „Ich ___ den Fernseher ein.\"（einschaltenを正しい形に）", choices: ["schalte ein", "schaltest ein", "schaltet ein", "schalten ein"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。分離動詞なのでeinは文末に残り、schalte einが正解。" },
-    { question: "Ergänze: „___ du das Licht aus?\"（ausschaltenを正しい形に）", choices: ["Schalte", "Schaltest", "Schaltet", "Schalten"], answerIndex: 1, explanation: "主語duの形はSchaltestで、語幹が-tで終わるため余分な-e-が入る。前綴りausは文末に残る。" },
-    { question: "「funktionieren」の意味として正しいものは？", choices: ["作動する、機能する", "修理する", "購入する", "掃除する"], answerIndex: 0, explanation: "funktionierenは「作動する、機能する」という意味。主語は機械などの物であることが多い。" },
-    { question: "「kaputt」の意味として正しいものは？", choices: ["壊れている", "実用的な", "電気の", "新しい"], answerIndex: 0, explanation: "kaputtは「壊れている、故障した」という意味の頻出形容詞。" },
-    { question: "物が故障していることを伝えるフレーズはどれ？", choices: ["Es ist kaputt.", "Das macht nichts.", "Viel Glück!", "Ich habe zu tun."], answerIndex: 0, explanation: "„Es ist kaputt.“は物が壊れていることを伝える基本フレーズ。" },
-    { question: "「能力」ではなく「許可」を表す助動詞はどれ？", choices: ["dürfen", "können", "müssen", "wollen"], answerIndex: 0, explanation: "dürfenは「〜してもよい」という許可を表す。könnenは能力・可能性を表す。" }
-  ]
-}
-,
-{
   date: "2026-11-25",
   dateLabel: "2026年11月25日（水）",
   readTimeMin: 18,
@@ -1993,8 +1859,141 @@ const GERMAN_REPORTS = [
     { question: "「他人からの助言・期待」を表す助動詞はどれ？", choices: ["sollen", "müssen", "können", "dürfen"], answerIndex: 0, explanation: "sollenは他人からの助言・指示・期待を表す。müssenは客観的な必要性を表す。" }
   ]
 }
+,
+{
+  date: "2026-12-21",
+  dateLabel: "2026年12月21日（月）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "die Apotheke", plural: "die Apotheken",
+      meaning_ja: "薬局",
+      examples: [
+        { de: "Die Apotheke ist gleich um die Ecke.", ja: "その薬局はすぐ角にあります。" },
+        { de: "Ich gehe heute noch in die Apotheke.", ja: "私は今日まだ薬局に行きます。" }
+      ],
+      related: [ { term: "der Arzt / die Ärztin", note_ja: "「医者」。Apothekeで薬をもらう前にArztで診察してもらうことが多い。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Apotheken で、-eで終わる女性名詞らしく語尾に -n を付ける規則的なパターン。„in die Apotheke gehen“（薬局へ行く）のようにAkkusativ（4格）と組み合わせて使う。"
+    },
+    {
+      type: "noun", term: "das Medikament", plural: "die Medikamente",
+      meaning_ja: "薬",
+      examples: [
+        { de: "Ich nehme jeden Tag ein Medikament.", ja: "私は毎日薬を飲んでいます。" },
+        { de: "Dieses Medikament hilft gegen Kopfschmerzen.", ja: "この薬は頭痛に効きます。" }
+      ],
+      related: [ { term: "die Tablette", note_ja: "「錠剤」。Medikamentの具体的な形の一つ。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Medikamente で語尾に -e を付ける規則的なパターン。„ein Medikament gegen + Akkusativ“（〜に効く薬）の形で、症状と組み合わせて使う。"
+    },
+    {
+      type: "noun", term: "der Schmerz", plural: "die Schmerzen",
+      meaning_ja: "痛み",
+      examples: [
+        { de: "Ich habe starke Schmerzen im Rücken.", ja: "私は背中にひどい痛みがあります。" },
+        { de: "Der Schmerz wird langsam besser.", ja: "痛みは少しずつ良くなっています。" }
+      ],
+      related: [ { term: "schmerzhaft", note_ja: "「痛みを伴う」。Schmerzから作られる形容詞。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Schmerzen で語尾に -en を付ける。痛みを言うときは単数より複数形„Schmerzen“を使うことが多い（例: Kopfschmerzen頭痛、Bauchschmerzen腹痛）。"
+    },
+    {
+      type: "verb", term: "einnehmen", conjugation: "ich nehme ein / du nimmst ein / er-sie-es nimmt ein",
+      meaning_ja: "（薬を）服用する",
+      examples: [
+        { de: "Ich nehme die Tablette dreimal am Tag ein.", ja: "私はその錠剤を一日に3回服用します。" },
+        { de: "Wann soll ich das Medikament einnehmen?", ja: "その薬はいつ服用すればいいですか？" }
+      ],
+      related: [ { term: "verschreiben", note_ja: "「処方する」。医者がeinnehmenする薬をverschreibenする。" } ],
+      explanation_ja: "分離動詞（nehmen＋ein）。nehmenと同じく不規則変化で、du/erの形でe→iに変わる（nimmst, nimmt）。前綴りein-は文末に移動するので„Ich nehme die Tablette ein.“という語順になる。"
+    },
+    {
+      type: "verb", term: "verschreiben", conjugation: "ich verschreibe / du verschreibst / er-sie-es verschreibt",
+      meaning_ja: "（薬を）処方する",
+      examples: [
+        { de: "Der Arzt verschreibt mir ein neues Medikament.", ja: "医者は私に新しい薬を処方します。" },
+        { de: "Können Sie mir etwas gegen die Schmerzen verschreiben?", ja: "痛みに効く薬を処方してもらえますか？" }
+      ],
+      related: [ { term: "das Rezept", note_ja: "「処方箋」。verschreibenした結果、受け取る紙。" } ],
+      explanation_ja: "非分離動詞（前綴り ver- は常に動詞にくっついたまま）。主語は基本的に医者（der Arzt）で、„jemandem（Dativ）etwas（Akkusativ）verschreiben“の形で「誰に何を処方する」かを表す。"
+    },
+    {
+      type: "verb", term: "wehtun", conjugation: "es tut mir weh / es tut dir weh / es tut ihm/ihr weh",
+      meaning_ja: "痛む",
+      examples: [
+        { de: "Mein Kopf tut mir weh.", ja: "私は頭が痛いです。" },
+        { de: "Tut der Bauch noch weh?", ja: "お腹はまだ痛みますか？" }
+      ],
+      related: [ { term: "der Schmerz", note_ja: "「痛み」。wehtunから感じる状態の名詞形。" } ],
+      explanation_ja: "分離動詞（weh＋tun）。主語は痛む体の部分（Kopf, Bauchなど）で、痛みを感じる人はDativ（3格）„mir/dir/ihm“で表す。tunはich tue/du tust/er tutと不規則変化する。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "schmerzhaft",
+      meaning_ja: "痛みを伴う、痛い",
+      examples: [
+        { de: "Die Spritze war nicht sehr schmerzhaft.", ja: "その注射はあまり痛くありませんでした。" },
+        { de: "Eine Erkältung ist unangenehm, aber selten schmerzhaft.", ja: "風邪は不快ですが、痛みを伴うことはめったにありません。" }
+      ],
+      related: [ { term: "der Schmerz", note_ja: "「痛み」。schmerzhaftの元になる名詞。" } ],
+      explanation_ja: "名詞Schmerz（痛み）に形容詞を作る語尾-haftを付けた語。身体的な痛みだけでなく、比喩的に「つらい」経験を表すときにも使われる。"
+    },
+    {
+      term: "harmlos",
+      meaning_ja: "害のない、心配のない",
+      examples: [
+        { de: "Keine Sorge, die Erkältung ist harmlos.", ja: "心配いりません、その風邪は心配のないものです。" },
+        { de: "Dieses Medikament ist harmlos für Kinder.", ja: "この薬は子供にとって害がありません。" }
+      ],
+      related: [ { term: "schmerzhaft", note_ja: "「痛みを伴う」。harmlos（害のない）とは対照的な印象を与える語。" } ],
+      explanation_ja: "名詞Harm（害）＋losから成る語で、-losは英語の-lessと同じく「〜がない」を表す。症状や薬の安全性について医者が患者を安心させるときによく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Haben Sie etwas gegen Husten?",
+      meaning_ja: "咳に効く薬はありますか？",
+      examples: [
+        { de: "Entschuldigung, haben Sie etwas gegen Husten?", ja: "すみません、咳に効く薬はありますか？" },
+        { de: "Haben Sie auch etwas gegen Halsschmerzen?", ja: "喉の痛みに効く薬もありますか？" }
+      ],
+      explanation_ja: "薬局で症状を伝えて薬を探すときの定番フレーズ。„etwas gegen + Akkusativ“（〜に効く何か）の形は他の症状にも応用できる。"
+    },
+    {
+      phrase: "Wie oft muss ich das einnehmen?",
+      meaning_ja: "それはどのくらいの頻度で服用すればいいですか？",
+      examples: [
+        { de: "Wie oft muss ich das einnehmen, dreimal am Tag?", ja: "それは一日に何回服用すればいいですか、3回ですか？" },
+        { de: "Muss ich das vor oder nach dem Essen einnehmen?", ja: "それは食前と食後どちらに服用すればいいですか？" }
+      ],
+      explanation_ja: "服用方法を確認する実用的な質問。wie oft（どのくらいの頻度で）は習慣や服薬頻度を尋ねるときに便利な疑問詞句。"
+    },
+    {
+      phrase: "Brauche ich ein Rezept dafür?",
+      meaning_ja: "それには処方箋が必要ですか？",
+      examples: [
+        { de: "Entschuldigung, brauche ich ein Rezept dafür?", ja: "すみません、それには処方箋が必要ですか？" },
+        { de: "Nein, dieses Medikament bekommen Sie auch ohne Rezept.", ja: "いいえ、この薬は処方箋なしでも手に入りますよ。" }
+      ],
+      explanation_ja: "薬局で処方箋の要否を確認する便利な表現。dafür（それに対して）はfür das/dasの代用で、前置詞＋物を指す代名詞da-複合語の一種。"
+    }
+  ],
+  grammarTip: {
+    title: "dass（〜ということ）— 従属接続詞で動詞が文末に行く仕組み",
+    body_ja: "dass（〜ということ）は英語のthatにあたる従属接続詞で、文の内容をまとめて別の動詞の目的語にします。weil（なぜなら）やwenn（〜するとき）と同じく、dassで始まる副文では動詞が文末に移動します（例: Der Arzt sagt, dass ich Medikamente nehmen soll.）。glauben（思う）、sagen（言う）、hoffen（望む）などの動詞の後によく使われ、主文と副文はコンマで区切ります。dassを省略して„Ich glaube, du bist krank.“のように言うこともできますが、その場合は動詞の位置が元（2番目）に戻る点に注意しましょう。"
+  },
+  todayQuiz: [
+    { question: "「die Apotheke（薬局）」の複数形は？", choices: ["die Apotheken", "die Apotheke", "die Apothekes", "der Apotheken"], answerIndex: 0, explanation: "-eで終わる女性名詞は語尾に-nを付けて複数形にする。die Apothekenが正解。" },
+    { question: "「das Medikament（薬）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 2, explanation: "Medikamentは中性名詞なのでdas Medikamentが正解。複数形はdie Medikamente。" },
+    { question: "「der Schmerz」の複数形は？", choices: ["die Schmerzen", "die Schmerze", "die Schmerzer", "der Schmerzen"], answerIndex: 0, explanation: "複数形はdie Schmerzenで、語尾に-enを付けるパターン。頭痛はKopfschmerzenのように複数形で使うことが多い。" },
+    { question: "Ergänze: „Ich ___ die Tablette dreimal am Tag ein.\"（einnehmenを正しい形に）", choices: ["nehme ein", "nimmst ein", "nimmt ein", "nehmen ein"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e、不規則変化の影響を受けない。nehme einが正解。" },
+    { question: "「verschreiben」の主語として最も自然なのはどれ？", choices: ["der Arzt", "der Patient", "die Apotheke", "das Medikament"], answerIndex: 0, explanation: "verschreiben（処方する）の主語は基本的に医者（der Arzt）。" },
+    { question: "Ergänze: „Mein Kopf ___ mir weh.\"（wehtunを正しい形に）", choices: ["tut", "tue", "tust", "tun"], answerIndex: 0, explanation: "主語がMein Kopf（3人称単数）なのでtutが正解。痛みを感じる人はmirのようにDativで表す。" },
+    { question: "「schmerzhaft」の意味として正しいものは？", choices: ["痛みを伴う", "害のない", "安全な", "簡単な"], answerIndex: 0, explanation: "schmerzhaftは「痛みを伴う、痛い」という意味。" },
+    { question: "処方箋が必要か尋ねるフレーズはどれ？", choices: ["Brauche ich ein Rezept dafür?", "Wie oft muss ich das einnehmen?", "Haben Sie etwas gegen Husten?", "Was empfehlen Sie?"], answerIndex: 0, explanation: "「それには処方箋が必要ですか？」はBrauche ich ein Rezept dafür?という。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-18)
+// ── END_DATA ──  (last sync: 2026-12-21)
 
 function esc(s){
   if(s===undefined||s===null) return '';
