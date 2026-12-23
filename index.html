@@ -146,139 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-11-25",
-  dateLabel: "2026年11月25日（水）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "das Konto", plural: "die Konten",
-      meaning_ja: "銀行口座",
-      examples: [
-        { de: "Ich habe ein Konto bei dieser Bank.", ja: "私はこの銀行に口座を持っています。" },
-        { de: "Mein Konto ist fast leer.", ja: "私の口座はほとんど空です。" }
-      ],
-      related: [ { term: "die Bank", note_ja: "「銀行」。Kontoを開設する場所。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Konten で語尾に -en を付けるパターン。„ein Konto eröffnen“（口座を開設する）、„ein Konto haben“（口座を持っている）という組み合わせが頻出。"
-    },
-    {
-      type: "noun", term: "der Geldautomat", plural: "die Geldautomaten",
-      meaning_ja: "ATM、現金自動預け払い機",
-      examples: [
-        { de: "Der Geldautomat ist um die Ecke.", ja: "そのATMは角のところにあります。" },
-        { de: "Ich hole Geld am Geldautomaten.", ja: "私はATMでお金をおろします。" }
-      ],
-      related: [ { term: "das Geld", note_ja: "「お金」。Geldautomat（お金＋自動機）の構成要素になる複合語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Geldautomaten で語尾に -en を付ける。das Geld（お金）＋der Automat（自動機）が組み合わさった複合語で、複合語の性は最後の語（der Automat）が決める。"
-    },
-    {
-      type: "noun", term: "die Kreditkarte", plural: "die Kreditkarten",
-      meaning_ja: "クレジットカード",
-      examples: [
-        { de: "Ich bezahle mit Kreditkarte.", ja: "私はクレジットカードで払います。" },
-        { de: "Akzeptieren Sie Kreditkarten?", ja: "クレジットカードは使えますか（受け付けていますか）？" }
-      ],
-      related: [ { term: "bezahlen", note_ja: "「支払う」。Kreditkarteを使うときに一緒に使う動詞。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Kreditkarten で語尾に -n を付ける規則的なパターン。„mit Kreditkarte bezahlen“（クレジットカードで払う）のように前置詞mitは無冠詞で使われることが多い。"
-    },
-    {
-      type: "verb", term: "abheben", conjugation: "ich hebe ab / du hebst ab / er-sie-es hebt ab",
-      meaning_ja: "（お金を）おろす、持ち上げる",
-      examples: [
-        { de: "Ich hebe hundert Euro ab.", ja: "私は100ユーロをおろします。" },
-        { de: "Hebst du am Automaten Geld ab?", ja: "あなたはATMでお金をおろしますか？" }
-      ],
-      related: [ { term: "einzahlen", note_ja: "「預け入れる」。abhebenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（heben＋ab）。前綴り ab- は人称変化すると文末に移動する。heben自体は「持ち上げる」という意味で、abを付けると「（お金を）おろす」という意味になる。"
-    },
-    {
-      type: "verb", term: "einzahlen", conjugation: "ich zahle ein / du zahlst ein / er-sie-es zahlt ein",
-      meaning_ja: "預け入れる、支払い込む",
-      examples: [
-        { de: "Ich zahle Geld auf mein Konto ein.", ja: "私は自分の口座にお金を預け入れます。" },
-        { de: "Wo kann ich Bargeld einzahlen?", ja: "どこで現金を預け入れられますか？" }
-      ],
-      related: [ { term: "abheben", note_ja: "「おろす」。einzahlenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（規則動詞）。前綴り ein- は人称変化すると文末に移動する。„Geld auf ein Konto einzahlen“（口座にお金を預け入れる）のように前置詞aufと組み合わせて使う。"
-    },
-    {
-      type: "verb", term: "überweisen", conjugation: "ich überweise / du überweist / er-sie-es überweist",
-      meaning_ja: "（お金を）振り込む",
-      examples: [
-        { de: "Ich überweise dir das Geld morgen.", ja: "私は明日あなたにお金を振り込みます。" },
-        { de: "Wie lange dauert eine Überweisung?", ja: "振込にはどのくらい時間がかかりますか？" }
-      ],
-      related: [ { term: "die Überweisung", note_ja: "名詞形「振込」。überweisenと語源が同じ。" } ],
-      explanation_ja: "非分離動詞（前綴り über- は常に動詞にくっついたまま）。語幹が-sで終わるため、duとerの形がどちらもüberweistになる点に注意（heißenと同じパターン）。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "wichtig",
-      meaning_ja: "重要な",
-      examples: [
-        { de: "Die PIN ist sehr wichtig.", ja: "暗証番号はとても重要です。" },
-        { de: "Es ist wichtig, das Passwort nicht zu vergessen.", ja: "パスワードを忘れないことが重要です。" }
-      ],
-      related: [ { term: "unwichtig", note_ja: "「重要でない」。wichtigの対義語。" } ],
-      explanation_ja: "日常会話でも頻出の基本形容詞。„es ist wichtig, ... zu + 不定形“（〜することが重要だ）という形でよく使われる。"
-    },
-    {
-      term: "sicher",
-      meaning_ja: "安全な、確実な",
-      examples: [
-        { de: "Online-Banking ist heute sehr sicher.", ja: "オンラインバンキングは今日とても安全です。" },
-        { de: "Bist du sicher?", ja: "あなたは確実ですか（確かですか）？" }
-      ],
-      related: [ { term: "unsicher", note_ja: "「不安な、不確実な」。sicherの対義語。" } ],
-      explanation_ja: "「安全」という物理的な意味と「確実、確信している」という心理的な意味の両方を持つ基本形容詞。„Bist du sicher?“（本当に？）は会話で非常によく使う表現。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Wo ist der nächste Geldautomat?",
-      meaning_ja: "一番近いATMはどこですか？",
-      examples: [
-        { de: "Entschuldigung, wo ist der nächste Geldautomat?", ja: "すみません、一番近いATMはどこですか？" },
-        { de: "Der nächste Geldautomat ist im Supermarkt.", ja: "一番近いATMはスーパーの中にあります。" }
-      ],
-      explanation_ja: "nächste（最も近い）を使った実用的な道案内フレーズ。「一番近い〜はどこですか」はWo ist der/die/das nächste ...?の形で色々な名詞に応用できる。"
-    },
-    {
-      phrase: "Kann ich mit Karte bezahlen?",
-      meaning_ja: "カードで払えますか？",
-      examples: [
-        { de: "Kann ich mit Karte bezahlen, oder nur bar?", ja: "カードで払えますか、それとも現金のみですか？" },
-        { de: "Ja, Karte ist kein Problem.", ja: "はい、カードで問題ありません。" }
-      ],
-      explanation_ja: "お店での支払い方法を確認する決まり文句。„mit Karte“（カードで）と „bar“（現金で）はセットで覚えると便利。"
-    },
-    {
-      phrase: "Ich habe meine PIN vergessen.",
-      meaning_ja: "暗証番号を忘れました。",
-      examples: [
-        { de: "Ich habe meine PIN vergessen, was soll ich tun?", ja: "暗証番号を忘れました、どうすればいいですか？" },
-        { de: "Keine Sorge, Sie können eine neue PIN beantragen.", ja: "ご心配なく、新しい暗証番号を申請できます。" }
-      ],
-      explanation_ja: "すでに学んだ動詞vergessen（忘れる）を使った実用フレーズ。銀行や窓口で困ったときに使える表現。"
-    }
-  ],
-  grammarTip: {
-    title: "man — 「人は」を表す不定代名詞の使い方",
-    body_ja: "ドイツ語には日本語の「人は」「誰でも」に近い意味を表す不定代名詞 man があります。man は常に3人称単数として扱われ、動詞も er/sie/es と同じ形に変化します（例: Man muss ein Konto eröffnen. 口座を開設しなければならない）。所有冠詞や再帰代名詞で受けるときは sein / sich を使います（例: Man wäscht sich die Hände. 人は手を洗う）。一般的な規則や習慣を述べるときに便利な表現です。"
-  },
-  todayQuiz: [
-    { question: "「das Konto（口座）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 2, explanation: "Kontoは中性名詞なのでdas Kontoが正解。複数形はdie Konten。" },
-    { question: "Ergänze: „Ich ___ hundert Euro ab.\"（abhebenを正しい形に）", choices: ["hebe ab", "hebst ab", "hebt ab", "heben ab"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。分離動詞なのでabは文末に残り、hebe abが正解。" },
-    { question: "Ergänze: „Er ___ Geld auf sein Konto ein.\"（einzahlenを正しい形に）", choices: ["zahle ein", "zahlst ein", "zahlt ein", "zahlen ein"], answerIndex: 2, explanation: "主語がer（3人称単数）なので語尾は-t。zahlt einが正解。" },
-    { question: "「überweisen」の意味として正しいものは？", choices: ["（お金を）振り込む", "（お金を）おろす", "借りる", "現金で払う"], answerIndex: 0, explanation: "überweisenは「（お金を）振り込む」という意味。名詞形はdie Überweisung（振込）。" },
-    { question: "「wichtig」の反対の意味を持つ語はどれ？", choices: ["unwichtig", "unsicher", "unfreundlich", "unbequem"], answerIndex: 0, explanation: "wichtig（重要な）の反対はun-を付けたunwichtig。" },
-    { question: "「die Kreditkarte」の複数形は？", choices: ["die Kreditkarten", "die Kreditkarte", "die Kreditkarts", "der Kreditkarten"], answerIndex: 0, explanation: "複数形はdie Kreditkartenで、語尾に-nを付ける規則的なパターン。" },
-    { question: "ATMの場所を尋ねるフレーズはどれ？", choices: ["Wo ist der nächste Geldautomat?", "Kann ich mit Karte bezahlen?", "Ich habe meine PIN vergessen.", "Ich habe eine Frage."], answerIndex: 0, explanation: "「一番近いATMはどこですか？」はWo ist der nächste Geldautomat?。" },
-    { question: "不定代名詞manの動詞の人称変化はどれと同じ？", choices: ["er/sie/es", "ich", "du", "wir"], answerIndex: 0, explanation: "manは常に3人称単数として扱われるため、動詞はer/sie/esと同じ形になる。" }
-  ]
-}
-,
-{
   date: "2026-11-28",
   dateLabel: "2026年11月28日（土・復習）",
   readTimeMin: 12,
@@ -1992,8 +1859,141 @@ const GERMAN_REPORTS = [
     { question: "処方箋が必要か尋ねるフレーズはどれ？", choices: ["Brauche ich ein Rezept dafür?", "Wie oft muss ich das einnehmen?", "Haben Sie etwas gegen Husten?", "Was empfehlen Sie?"], answerIndex: 0, explanation: "「それには処方箋が必要ですか？」はBrauche ich ein Rezept dafür?という。" }
   ]
 }
+,
+{
+  date: "2026-12-23",
+  dateLabel: "2026年12月23日（水）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "das Einzelzimmer", plural: "die Einzelzimmer",
+      meaning_ja: "シングルルーム（一人部屋）",
+      examples: [
+        { de: "Ich habe ein Einzelzimmer reserviert.", ja: "私はシングルルームを予約しました。" },
+        { de: "Das Einzelzimmer kostet 80 Euro pro Nacht.", ja: "シングルルームは一泊80ユーロです。" }
+      ],
+      related: [ { term: "das Doppelzimmer", note_ja: "「ツインルーム、ダブルルーム」。Einzelzimmerと対になる部屋タイプ。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Einzelzimmer で、-zimmerで終わる名詞は複数形でも変化しない（das Zimmer→die Zimmerと同じパターン）。ein-（一人の）＋Zimmer（部屋）の複合語で、複合語の性は最後の語Zimmerが決める。"
+    },
+    {
+      type: "noun", term: "das Doppelzimmer", plural: "die Doppelzimmer",
+      meaning_ja: "ツインルーム、ダブルルーム",
+      examples: [
+        { de: "Wir brauchen ein Doppelzimmer für zwei Nächte.", ja: "私たちは2泊用のダブルルームが必要です。" },
+        { de: "Hat das Doppelzimmer ein eigenes Bad?", ja: "ダブルルームには専用のバスルームがありますか？" }
+      ],
+      related: [ { term: "das Einzelzimmer", note_ja: "「シングルルーム」。Doppelzimmerと対になる部屋タイプ。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Doppelzimmer で変化しない。doppel-（二重の）＋Zimmerの複合語。「〜のために」はfür＋Akkusativで表すので„für zwei Nächte“となる。"
+    },
+    {
+      type: "noun", term: "die Rezeption", plural: "die Rezeptionen",
+      meaning_ja: "フロント（受付）",
+      examples: [
+        { de: "Die Rezeption ist rund um die Uhr geöffnet.", ja: "フロントは24時間開いています。" },
+        { de: "Fragen Sie an der Rezeption nach dem Schlüssel.", ja: "鍵についてはフロントで聞いてください。" }
+      ],
+      related: [ { term: "einchecken", note_ja: "「チェックインする」。Rezeptionで行う手続き。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Rezeptionen で語尾に -en を付けるパターン。„rund um die Uhr“（24時間、一日中）という決まり文句も一緒に覚えておくと便利。"
+    },
+    {
+      type: "verb", term: "reservieren", conjugation: "ich reserviere / du reservierst / er-sie-es reserviert",
+      meaning_ja: "予約する",
+      examples: [
+        { de: "Ich möchte ein Zimmer reservieren.", ja: "部屋を予約したいです。" },
+        { de: "Haben Sie schon reserviert?", ja: "もう予約されましたか？" }
+      ],
+      related: [ { term: "buchen", note_ja: "「予約する」。reservierenとほぼ同じ意味で、ホテルやレストランでよく使われる。" } ],
+      explanation_ja: "規則動詞（外来語由来）。語幹reservier-に-e/-st/-tを付けるだけ。buchenよりもやや丁寧でフォーマルな響きがあり、ホテルやレストランの予約でよく使われる。"
+    },
+    {
+      type: "verb", term: "einchecken", conjugation: "ich checke ein / du checkst ein / er-sie-es checkt ein",
+      meaning_ja: "チェックインする",
+      examples: [
+        { de: "Wir checken um 15 Uhr ein.", ja: "私たちは15時にチェックインします。" },
+        { de: "Kann ich schon jetzt einchecken?", ja: "もう今チェックインできますか？" }
+      ],
+      related: [ { term: "auschecken", note_ja: "「チェックアウトする」。einCheckenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（英語由来のcheckにein-を付けた混成語）。人称変化してもcheckの部分だけ変化し（checke/checkst/checkt）、einは文末に残る。"
+    },
+    {
+      type: "verb", term: "auschecken", conjugation: "ich checke aus / du checkst aus / er-sie-es checkt aus",
+      meaning_ja: "チェックアウトする",
+      examples: [
+        { de: "Wann müssen wir auschecken?", ja: "私たちは何時にチェックアウトしなければなりませんか？" },
+        { de: "Ich checke morgen früh aus.", ja: "私は明日の朝チェックアウトします。" }
+      ],
+      related: [ { term: "einchecken", note_ja: "「チェックインする」。auscheckenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞。einchecken同様、checkの部分のみ人称変化し、ausが文末に残る。„müssen + 不定形“（〜しなければならない）との組み合わせでもよく使われる。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "ausgebucht",
+      meaning_ja: "満室の、予約でいっぱいの",
+      examples: [
+        { de: "Das Hotel ist dieses Wochenende leider ausgebucht.", ja: "そのホテルは残念ながら今週末満室です。" },
+        { de: "Alle Zimmer sind ausgebucht.", ja: "すべての部屋が予約でいっぱいです。" }
+      ],
+      related: [ { term: "frei", note_ja: "「空いている」。ausgebuchtとは逆の状態を表す語。" } ],
+      explanation_ja: "過去分詞から形容詞になった語（ausbuchen→ausgebucht）。「予約枠が埋まっている」ことを表し、ホテルやレストラン、イベントのチケットなど幅広く使える。"
+    },
+    {
+      term: "kostenlos",
+      meaning_ja: "無料の",
+      examples: [
+        { de: "Das Frühstück ist kostenlos.", ja: "朝食は無料です。" },
+        { de: "Ist das WLAN hier kostenlos?", ja: "ここのWi-Fiは無料ですか？" }
+      ],
+      related: [ { term: "gratis", note_ja: "「無料の」。kostenlosとほぼ同じ意味で使われる類義語。" } ],
+      explanation_ja: "Kosten（費用）＋los（〜がない）から成る形容詞。「お金がかからない」という意味で、gratisとほぼ同義に使われる日常頻出語。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Ich habe ein Zimmer reserviert.",
+      meaning_ja: "部屋を予約してあります。",
+      examples: [
+        { de: "Guten Tag, ich habe ein Zimmer reserviert, mein Name ist Tanaka.", ja: "こんにちは、部屋を予約しています、田中と申します。" },
+        { de: "Haben Sie meine Reservierung gefunden?", ja: "私の予約は見つかりましたか？" }
+      ],
+      explanation_ja: "チェックイン時にフロントで名乗る定番フレーズ。現在完了形（habe...reserviert）を使い、「すでに予約済みである」状態を表す。"
+    },
+    {
+      phrase: "Gibt es WLAN im Zimmer?",
+      meaning_ja: "部屋にWi-Fiはありますか？",
+      examples: [
+        { de: "Gibt es WLAN im Zimmer, und ist es kostenlos?", ja: "部屋にWi-Fiはありますか、そしてそれは無料ですか？" },
+        { de: "Ja, das WLAN-Passwort finden Sie auf dem Tisch.", ja: "はい、Wi-Fiのパスワードはテーブルの上にあります。" }
+      ],
+      explanation_ja: "es gibt＋Akkusativ（4格）「〜がある」を使った質問フレーズ。ホテルやカフェで設備の有無を尋ねるときに幅広く応用できる。"
+    },
+    {
+      phrase: "Wann ist der Check-out?",
+      meaning_ja: "チェックアウトは何時ですか？",
+      examples: [
+        { de: "Wann ist der Check-out, bitte?", ja: "すみません、チェックアウトは何時ですか？" },
+        { de: "Der Check-out ist bis 11 Uhr.", ja: "チェックアウトは11時までです。" }
+      ],
+      explanation_ja: "英語由来の名詞der Check-out（男性名詞扱い）を使った実用フレーズ。„bis + 時刻“（〜時まで）という表現とセットで覚えておくと便利。"
+    }
+  ],
+  grammarTip: {
+    title: "並列接続詞 und/aber/oder/denn — 語順を変えない接続詞",
+    body_ja: "これまで学んだweil・dass・wennなどの従属接続詞は動詞を文末に移動させますが、und（そして）、aber（しかし）、oder（あるいは）、denn（なぜなら）という並列接続詞は違います。これらは2つの対等な文をコンマでつなぐだけで、後ろに続く文の語順（動詞は2番目というルール）はまったく変わりません（例: Ich bin müde, aber ich arbeite noch. 私は疲れていますが、まだ働いています）。従属接続詞と違って動詞が文末に飛ばないという違いをしっかり区別しておきましょう。"
+  },
+  todayQuiz: [
+    { question: "「das Einzelzimmer」の複数形は？", choices: ["die Einzelzimmer", "die Einzelzimmers", "die Einzelzimmern", "der Einzelzimmer"], answerIndex: 0, explanation: "-zimmerで終わる名詞は複数形でも変化しないため、die Einzelzimmerが正解。" },
+    { question: "Ergänze: „Wir ___ um 15 Uhr ein.\"（einCheckenを正しい形に）", choices: ["checken", "checkst", "checkt", "checke"], answerIndex: 0, explanation: "主語がwir（1人称複数）なので語尾は-en。分離動詞なのでeinは文末に残り、checkenが正解。" },
+    { question: "「auschecken」の意味として正しいものは？", choices: ["チェックアウトする", "チェックインする", "予約する", "支払う"], answerIndex: 0, explanation: "auscheckenは「チェックアウトする」という意味の分離動詞。" },
+    { question: "Ergänze: „Ich ___ ein Zimmer reservieren.\"（möchtenを正しい形に、丁寧な依頼）", choices: ["möchte", "möchtest", "möchtet", "möchten"], answerIndex: 0, explanation: "主語がich（1人称単数）なのでmöchteが正解。möchte＋不定形で丁寧な依頼を表す。" },
+    { question: "「ausgebucht」の意味として正しいものは？", choices: ["満室の、予約でいっぱいの", "空いている", "無料の", "高価な"], answerIndex: 0, explanation: "ausgebuchtは「満室の、予約でいっぱいの」という意味。" },
+    { question: "„Gibt es WLAN im Zimmer?\" で使われている文法は？", choices: ["es gibt + Akkusativ（4格）", "es gibt + Dativ（3格）", "esは形式主語", "分離動詞"], answerIndex: 0, explanation: "es gibtは「〜がある」を表し、後ろにAkkusativ（4格）の名詞が続く。" },
+    { question: "並列接続詞に分類されるのはどれ？", choices: ["aber", "weil", "dass", "wenn"], answerIndex: 0, explanation: "aber（しかし）は並列接続詞で、後ろの文の語順を変えない。weil/dass/wennは従属接続詞で動詞を文末に移動させる。" },
+    { question: "「Wann ist der Check-out?」への自然な返答はどれ？", choices: ["Der Check-out ist bis 11 Uhr.", "Ich habe ein Zimmer reserviert.", "Das Hotel ist ausgebucht.", "Gibt es WLAN im Zimmer?"], answerIndex: 0, explanation: "チェックアウト時刻を尋ねられたら、„Der Check-out ist bis 11 Uhr.“のように時刻で答えるのが自然。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-21)
+// ── END_DATA ──  (last sync: 2026-12-23)
 
 function esc(s){
   if(s===undefined||s===null) return '';
