@@ -4534,8 +4534,141 @@ const GERMAN_REPORTS = [
     { question: "「能力」ではなく「許可」を表す助動詞はどれ？", choices: ["dürfen", "können", "müssen", "wollen"], answerIndex: 0, explanation: "dürfenは「〜してもよい」という許可を表す。könnenは能力・可能性を表す。" }
   ]
 }
+,
+{
+  date: "2026-11-25",
+  dateLabel: "2026年11月25日（水）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "das Konto", plural: "die Konten",
+      meaning_ja: "銀行口座",
+      examples: [
+        { de: "Ich habe ein Konto bei dieser Bank.", ja: "私はこの銀行に口座を持っています。" },
+        { de: "Mein Konto ist fast leer.", ja: "私の口座はほとんど空です。" }
+      ],
+      related: [ { term: "die Bank", note_ja: "「銀行」。Kontoを開設する場所。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Konten で語尾に -en を付けるパターン。„ein Konto eröffnen“（口座を開設する）、„ein Konto haben“（口座を持っている）という組み合わせが頻出。"
+    },
+    {
+      type: "noun", term: "der Geldautomat", plural: "die Geldautomaten",
+      meaning_ja: "ATM、現金自動預け払い機",
+      examples: [
+        { de: "Der Geldautomat ist um die Ecke.", ja: "そのATMは角のところにあります。" },
+        { de: "Ich hole Geld am Geldautomaten.", ja: "私はATMでお金をおろします。" }
+      ],
+      related: [ { term: "das Geld", note_ja: "「お金」。Geldautomat（お金＋自動機）の構成要素になる複合語。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Geldautomaten で語尾に -en を付ける。das Geld（お金）＋der Automat（自動機）が組み合わさった複合語で、複合語の性は最後の語（der Automat）が決める。"
+    },
+    {
+      type: "noun", term: "die Kreditkarte", plural: "die Kreditkarten",
+      meaning_ja: "クレジットカード",
+      examples: [
+        { de: "Ich bezahle mit Kreditkarte.", ja: "私はクレジットカードで払います。" },
+        { de: "Akzeptieren Sie Kreditkarten?", ja: "クレジットカードは使えますか（受け付けていますか）？" }
+      ],
+      related: [ { term: "bezahlen", note_ja: "「支払う」。Kreditkarteを使うときに一緒に使う動詞。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Kreditkarten で語尾に -n を付ける規則的なパターン。„mit Kreditkarte bezahlen“（クレジットカードで払う）のように前置詞mitは無冠詞で使われることが多い。"
+    },
+    {
+      type: "verb", term: "abheben", conjugation: "ich hebe ab / du hebst ab / er-sie-es hebt ab",
+      meaning_ja: "（お金を）おろす、持ち上げる",
+      examples: [
+        { de: "Ich hebe hundert Euro ab.", ja: "私は100ユーロをおろします。" },
+        { de: "Hebst du am Automaten Geld ab?", ja: "あなたはATMでお金をおろしますか？" }
+      ],
+      related: [ { term: "einzahlen", note_ja: "「預け入れる」。abhebenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（heben＋ab）。前綴り ab- は人称変化すると文末に移動する。heben自体は「持ち上げる」という意味で、abを付けると「（お金を）おろす」という意味になる。"
+    },
+    {
+      type: "verb", term: "einzahlen", conjugation: "ich zahle ein / du zahlst ein / er-sie-es zahlt ein",
+      meaning_ja: "預け入れる、支払い込む",
+      examples: [
+        { de: "Ich zahle Geld auf mein Konto ein.", ja: "私は自分の口座にお金を預け入れます。" },
+        { de: "Wo kann ich Bargeld einzahlen?", ja: "どこで現金を預け入れられますか？" }
+      ],
+      related: [ { term: "abheben", note_ja: "「おろす」。einzahlenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（規則動詞）。前綴り ein- は人称変化すると文末に移動する。„Geld auf ein Konto einzahlen“（口座にお金を預け入れる）のように前置詞aufと組み合わせて使う。"
+    },
+    {
+      type: "verb", term: "überweisen", conjugation: "ich überweise / du überweist / er-sie-es überweist",
+      meaning_ja: "（お金を）振り込む",
+      examples: [
+        { de: "Ich überweise dir das Geld morgen.", ja: "私は明日あなたにお金を振り込みます。" },
+        { de: "Wie lange dauert eine Überweisung?", ja: "振込にはどのくらい時間がかかりますか？" }
+      ],
+      related: [ { term: "die Überweisung", note_ja: "名詞形「振込」。überweisenと語源が同じ。" } ],
+      explanation_ja: "非分離動詞（前綴り über- は常に動詞にくっついたまま）。語幹が-sで終わるため、duとerの形がどちらもüberweistになる点に注意（heißenと同じパターン）。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "wichtig",
+      meaning_ja: "重要な",
+      examples: [
+        { de: "Die PIN ist sehr wichtig.", ja: "暗証番号はとても重要です。" },
+        { de: "Es ist wichtig, das Passwort nicht zu vergessen.", ja: "パスワードを忘れないことが重要です。" }
+      ],
+      related: [ { term: "unwichtig", note_ja: "「重要でない」。wichtigの対義語。" } ],
+      explanation_ja: "日常会話でも頻出の基本形容詞。„es ist wichtig, ... zu + 不定形“（〜することが重要だ）という形でよく使われる。"
+    },
+    {
+      term: "sicher",
+      meaning_ja: "安全な、確実な",
+      examples: [
+        { de: "Online-Banking ist heute sehr sicher.", ja: "オンラインバンキングは今日とても安全です。" },
+        { de: "Bist du sicher?", ja: "あなたは確実ですか（確かですか）？" }
+      ],
+      related: [ { term: "unsicher", note_ja: "「不安な、不確実な」。sicherの対義語。" } ],
+      explanation_ja: "「安全」という物理的な意味と「確実、確信している」という心理的な意味の両方を持つ基本形容詞。„Bist du sicher?“（本当に？）は会話で非常によく使う表現。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Wo ist der nächste Geldautomat?",
+      meaning_ja: "一番近いATMはどこですか？",
+      examples: [
+        { de: "Entschuldigung, wo ist der nächste Geldautomat?", ja: "すみません、一番近いATMはどこですか？" },
+        { de: "Der nächste Geldautomat ist im Supermarkt.", ja: "一番近いATMはスーパーの中にあります。" }
+      ],
+      explanation_ja: "nächste（最も近い）を使った実用的な道案内フレーズ。「一番近い〜はどこですか」はWo ist der/die/das nächste ...?の形で色々な名詞に応用できる。"
+    },
+    {
+      phrase: "Kann ich mit Karte bezahlen?",
+      meaning_ja: "カードで払えますか？",
+      examples: [
+        { de: "Kann ich mit Karte bezahlen, oder nur bar?", ja: "カードで払えますか、それとも現金のみですか？" },
+        { de: "Ja, Karte ist kein Problem.", ja: "はい、カードで問題ありません。" }
+      ],
+      explanation_ja: "お店での支払い方法を確認する決まり文句。„mit Karte“（カードで）と „bar“（現金で）はセットで覚えると便利。"
+    },
+    {
+      phrase: "Ich habe meine PIN vergessen.",
+      meaning_ja: "暗証番号を忘れました。",
+      examples: [
+        { de: "Ich habe meine PIN vergessen, was soll ich tun?", ja: "暗証番号を忘れました、どうすればいいですか？" },
+        { de: "Keine Sorge, Sie können eine neue PIN beantragen.", ja: "ご心配なく、新しい暗証番号を申請できます。" }
+      ],
+      explanation_ja: "すでに学んだ動詞vergessen（忘れる）を使った実用フレーズ。銀行や窓口で困ったときに使える表現。"
+    }
+  ],
+  grammarTip: {
+    title: "man — 「人は」を表す不定代名詞の使い方",
+    body_ja: "ドイツ語には日本語の「人は」「誰でも」に近い意味を表す不定代名詞 man があります。man は常に3人称単数として扱われ、動詞も er/sie/es と同じ形に変化します（例: Man muss ein Konto eröffnen. 口座を開設しなければならない）。所有冠詞や再帰代名詞で受けるときは sein / sich を使います（例: Man wäscht sich die Hände. 人は手を洗う）。一般的な規則や習慣を述べるときに便利な表現です。"
+  },
+  todayQuiz: [
+    { question: "「das Konto（口座）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 2, explanation: "Kontoは中性名詞なのでdas Kontoが正解。複数形はdie Konten。" },
+    { question: "Ergänze: „Ich ___ hundert Euro ab.\"（abhebenを正しい形に）", choices: ["hebe ab", "hebst ab", "hebt ab", "heben ab"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。分離動詞なのでabは文末に残り、hebe abが正解。" },
+    { question: "Ergänze: „Er ___ Geld auf sein Konto ein.\"（einzahlenを正しい形に）", choices: ["zahle ein", "zahlst ein", "zahlt ein", "zahlen ein"], answerIndex: 2, explanation: "主語がer（3人称単数）なので語尾は-t。zahlt einが正解。" },
+    { question: "「überweisen」の意味として正しいものは？", choices: ["（お金を）振り込む", "（お金を）おろす", "借りる", "現金で払う"], answerIndex: 0, explanation: "überweisenは「（お金を）振り込む」という意味。名詞形はdie Überweisung（振込）。" },
+    { question: "「wichtig」の反対の意味を持つ語はどれ？", choices: ["unwichtig", "unsicher", "unfreundlich", "unbequem"], answerIndex: 0, explanation: "wichtig（重要な）の反対はun-を付けたunwichtig。" },
+    { question: "「die Kreditkarte」の複数形は？", choices: ["die Kreditkarten", "die Kreditkarte", "die Kreditkarts", "der Kreditkarten"], answerIndex: 0, explanation: "複数形はdie Kreditkartenで、語尾に-nを付ける規則的なパターン。" },
+    { question: "ATMの場所を尋ねるフレーズはどれ？", choices: ["Wo ist der nächste Geldautomat?", "Kann ich mit Karte bezahlen?", "Ich habe meine PIN vergessen.", "Ich habe eine Frage."], answerIndex: 0, explanation: "「一番近いATMはどこですか？」はWo ist der nächste Geldautomat?。" },
+    { question: "不定代名詞manの動詞の人称変化はどれと同じ？", choices: ["er/sie/es", "ich", "du", "wir"], answerIndex: 0, explanation: "manは常に3人称単数として扱われるため、動詞はer/sie/esと同じ形になる。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-21)
+// ── END_DATA ──  (last sync: 2026-12-23)
 
 function esc(s){
   if(s===undefined||s===null) return '';
