@@ -146,139 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-12-01",
-  dateLabel: "2026年12月1日（火）",
-  readTimeMin: 18,
-  coreItems: [
-    {
-      type: "noun", term: "der Winter", plural: "die Winter",
-      meaning_ja: "冬",
-      examples: [
-        { de: "Der Winter ist meine Lieblingsjahreszeit.", ja: "冬は私の一番好きな季節です。" },
-        { de: "Im Winter schneit es oft.", ja: "冬にはよく雪が降ります。" }
-      ],
-      related: [ { term: "der Sommer", note_ja: "「夏」。Winterと対になる季節を表す語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Winter で変化しない無変化パターン（der Lehrer・das Fensterと同じグループ）。季節を表す語は „im + 季節“ の形で使い、„im Winter“（冬に）のように前置詞imと組み合わせるのが基本。"
-    },
-    {
-      type: "noun", term: "die Kerze", plural: "die Kerzen",
-      meaning_ja: "ろうそく",
-      examples: [
-        { de: "Wir zünden heute die erste Kerze an.", ja: "私たちは今日、最初のろうそくに火をつけます。" },
-        { de: "Die Kerze brennt sehr ruhig.", ja: "そのろうそくは静かに燃えています。" }
-      ],
-      related: [ { term: "anzünden", note_ja: "「火をつける」。Kerzeと一緒によく使われる分離動詞。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Kerzen で語尾に -n を付ける規則的なパターン。アドベント（Advent）の時期には毎週日曜日に一本ずつKerzeに火をつける習慣があり、12月によく使われる季節の単語。"
-    },
-    {
-      type: "noun", term: "der Stern", plural: "die Sterne",
-      meaning_ja: "星",
-      examples: [
-        { de: "Der Himmel ist voller Sterne.", ja: "空は星でいっぱいです。" },
-        { de: "Im Dezember sieht man viele Sterne als Dekoration.", ja: "12月には飾りとして多くの星を見かけます。" }
-      ],
-      related: [ { term: "der Himmel", note_ja: "「空」。Sternが見える場所を表す語。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Sterne で語尾に -e を付ける規則的なパターン。クリスマスの時期には窓や部屋の飾りとしてStern型のライトがよく使われる。"
-    },
-    {
-      type: "verb", term: "schneien", conjugation: "ich schneie / du schneist / er-sie-es schneit",
-      meaning_ja: "雪が降る",
-      examples: [
-        { de: "Es schneit heute den ganzen Tag.", ja: "今日は一日中雪が降っています。" },
-        { de: "Schneit es morgen auch?", ja: "明日も雪は降りますか？" }
-      ],
-      related: [ { term: "der Schnee", note_ja: "「雪」。schneien（雪が降る）の名詞形。" } ],
-      explanation_ja: "規則動詞（語幹 schnei- に -e/-st/-t を付ける）。regnen（雨が降る）と同じく天候を表す非人称動詞で、主語には常にes（それ）を使い、実際には„es schneit“（雪が降る）の形でしか使わない点に注意。"
-    },
-    {
-      type: "verb", term: "feiern", conjugation: "ich feiere / du feierst / er-sie-es feiert",
-      meaning_ja: "祝う、パーティーをする",
-      examples: [
-        { de: "Wir feiern dieses Jahr zusammen Weihnachten.", ja: "私たちは今年一緒にクリスマスを祝います。" },
-        { de: "Feierst du deinen Geburtstag groß?", ja: "あなたは誕生日を盛大に祝いますか？" }
-      ],
-      related: [ { term: "die Feier", note_ja: "「祝賀会、パーティー」。feiernから作られる名詞。" } ],
-      explanation_ja: "規則動詞（語幹 feier- に -e/-st/-t を付ける）。語幹がすでに -er で終わるため、ich形は feiere のように -e が重なる形になる点に注意。誕生日や祝日など「お祝いする」場面で広く使われる基本動詞。"
-    },
-    {
-      type: "verb", term: "schenken", conjugation: "ich schenke / du schenkst / er-sie-es schenkt",
-      meaning_ja: "（人に物を）プレゼントする",
-      examples: [
-        { de: "Ich schenke meiner Mutter einen Schal.", ja: "私は母にマフラーをプレゼントします。" },
-        { de: "Was schenkst du deinem Vater zu Weihnachten?", ja: "あなたはクリスマスに父に何をプレゼントしますか？" }
-      ],
-      related: [ { term: "das Geschenk", note_ja: "「プレゼント」。schenkenから作られる名詞。" } ],
-      explanation_ja: "規則動詞。„jemandem（Dativ）etwas（Akkusativ）schenken“（人[3格]に物[4格]をプレゼントする）という形で、Dativ（人）とAkkusativ（物）の両方を取る点がポイント。贈り物の場面で頻出する動詞。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "weiß",
-      meaning_ja: "白い",
-      examples: [
-        { de: "Die Berge sind im Winter weiß.", ja: "山々は冬に白くなります。" },
-        { de: "Sie trägt ein weißes Kleid.", ja: "彼女は白いドレスを着ています。" }
-      ],
-      related: [ { term: "der Schnee", note_ja: "「雪」。weiß（白い）で表されることが多い自然現象。" } ],
-      explanation_ja: "色を表す基本形容詞。名詞の前に置くときは語尾変化し„ein weißes Kleid“（中性・Akkusativ）のようになる。雪（Schnee）の色を表すときによく使われる。"
-    },
-    {
-      term: "gemütlich",
-      meaning_ja: "居心地が良い、くつろげる",
-      examples: [
-        { de: "Das Café ist sehr gemütlich.", ja: "そのカフェはとても居心地が良いです。" },
-        { de: "Wir sitzen gemütlich zu Hause.", ja: "私たちは家でくつろいで過ごしています。" }
-      ],
-      related: [ { term: "die Gemütlichkeit", note_ja: "「居心地の良さ」。gemütlichから作られる名詞。" } ],
-      explanation_ja: "場所や雰囲気の「居心地の良さ」を表す、ドイツ語らしい基本形容詞。冬に家の中で暖かくくつろぐ様子を表すときに特によく使われる。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Frohe Weihnachten!",
-      meaning_ja: "メリークリスマス！",
-      examples: [
-        { de: "Frohe Weihnachten und ein gutes neues Jahr!", ja: "メリークリスマス、そして良いお年を！" },
-        { de: "Ich wünsche dir Frohe Weihnachten!", ja: "あなたにメリークリスマスを！" }
-      ],
-      explanation_ja: "クリスマスの時期に使う定番の挨拶。froh（嬉しい、楽しい）とWeihnachten（クリスマス）を組み合わせた表現で、口頭でもカードでもよく使われる。"
-    },
-    {
-      phrase: "Guten Rutsch!",
-      meaning_ja: "良いお年を！",
-      examples: [
-        { de: "Guten Rutsch ins neue Jahr!", ja: "良いお年を！（新しい年へ良いスタートを）" },
-        { de: "Wir sehen uns 2027. Guten Rutsch!", ja: "2027年に会いましょう。良いお年を！" }
-      ],
-      explanation_ja: "大晦日や年末に言う決まり文句。直訳は「良い滑り」で、新しい年へスムーズに移れますように、という意味合いのくだけた表現。"
-    },
-    {
-      phrase: "Wie schön!",
-      meaning_ja: "なんて素敵！",
-      examples: [
-        { de: "Du hast ein Geschenk für mich? Wie schön!", ja: "私にプレゼントがあるの？なんて素敵！" },
-        { de: "Wie schön, dass du da bist!", ja: "あなたがここにいてくれて、なんて素敵なこと！" }
-      ],
-      explanation_ja: "感動や喜びを表すときに使う短い決まり文句。形容詞schön（美しい、素敵な）をそのまま感嘆文として使う、日常会話で頻出のリアクション表現。"
-    }
-  ],
-  grammarTip: {
-    title: "日付の言い方：am 1. Dezember — 序数（Ordnungszahl）の基本",
-    body_ja: "ドイツ語で日付を言うときは「am＋序数（Ordnungszahl）＋月」の形を使います。序数は1〜19までは基数に -te を、20以降は -ste を付けて作ります（例：drei→der dritte、zwanzig→der zwanzigste）。日付では序数の後にピリオドを付けて省略形で書くのが一般的で、„am 1. Dezember“（12月1日に）のように表します。eins→erste、drei→dritte、sieben→siebteなど一部は不規則に変化するので、よく使う日付の数字から覚えていきましょう。"
-  },
-  todayQuiz: [
-    { question: "「der Winter」の複数形は？", choices: ["die Winter", "die Wintere", "die Winters", "der Winter"], answerIndex: 0, explanation: "-erで終わる男性名詞Winterの複数形は変化しないdie Winter（der Lehrer, das Fensterと同じ無変化パターン）。" },
-    { question: "「die Kerze」の複数形は？", choices: ["die Kerzen", "die Kerzes", "die Kerze", "der Kerzen"], answerIndex: 0, explanation: "-eで終わる女性名詞Kerzeの複数形は語尾に-nを付けるdie Kerzenという規則的なパターン。" },
-    { question: "Ergänze: „Im Dezember ___ es oft.\"（schneienを正しい形に）", choices: ["schneie", "schneist", "schneit", "schneien"], answerIndex: 2, explanation: "schneienは天候を表す非人称動詞で、主語esの形は常にschneit（規則動詞の3人称単数語尾-t）。" },
-    { question: "Ergänze: „Wir ___ dieses Jahr zusammen Weihnachten.\"（feiernを正しい形に）", choices: ["feiere", "feierst", "feiert", "feiern"], answerIndex: 3, explanation: "主語がwir（1人称複数）なので語尾は-en。feiernが正解。" },
-    { question: "Ergänze: „Ich ___ meiner Mutter einen Schal.\"（schenkenを正しい形に）", choices: ["schenke", "schenkst", "schenkt", "schenken"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。schenkenは„人[Dativ]に物[Akkusativ]をプレゼントする\"の形で使う。" },
-    { question: "「gemütlich」の意味として正しいものは？", choices: ["居心地が良い、くつろげる", "忙しい、せわしない", "退屈な", "新鮮な"], answerIndex: 0, explanation: "gemütlichは場所や雰囲気の「居心地の良さ」を表す形容詞。" },
-    { question: "「weiß」の意味として正しいものは？", choices: ["白い", "黒い", "赤い", "青い"], answerIndex: 0, explanation: "weißは色を表す基本形容詞で「白い」という意味。" },
-    { question: "„Mein Geburtstag ist ___ 3. Mai.\"（日付を表す正しい前置詞）", choices: ["am", "im", "um", "an"], answerIndex: 0, explanation: "日付（日にち）を表すときは „am＋序数“ の形を使う。amはan+demの融合形。" }
-  ]
-}
-,
-{
   date: "2026-12-02",
   dateLabel: "2026年12月2日（水）",
   readTimeMin: 17,
@@ -2011,8 +1878,151 @@ const GERMAN_REPORTS = [
     { question: "レストランで会計を頼むときの決まり文句はどれ？", choices: ["Zahlen, bitte!", "Guten Appetit!", "Ich bin satt.", "Es schmeckt mir."], answerIndex: 0, explanation: "会計をお願いするときの定番フレーズはZahlen, bitte!（お会計をお願いします！）。" }
   ]
 }
+,
+{
+  date: "2026-12-30",
+  dateLabel: "2026年12月30日（水）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "die Blume", plural: "die Blumen",
+      meaning_ja: "花",
+      examples: [
+        { de: "Ich kaufe meiner Mutter Blumen.", ja: "私は母に花を買います。" },
+        { de: "Die Blumen im Garten blühen schön.", ja: "庭の花が美しく咲いています。" }
+      ],
+      related: [ { term: "blühen", note_ja: "「咲く」。Blume（花）の動作を表す動詞。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Blumen で語尾に -n を付ける規則的なパターン。花をプレゼントするときは „jemandem Blumen schenken“（人に花をプレゼントする）という言い方が定番。数えられる名詞なので、複数形で使われることが多い点にも注意。"
+    },
+    {
+      type: "noun", term: "die Pflanze", plural: "die Pflanzen",
+      meaning_ja: "植物",
+      examples: [
+        { de: "Ich habe viele Pflanzen auf dem Balkon.", ja: "私はバルコニーにたくさんの植物を持っています。" },
+        { de: "Diese Pflanze braucht viel Wasser.", ja: "この植物はたくさんの水を必要とします。" }
+      ],
+      related: [ { term: "gießen", note_ja: "「水をやる」。Pflanzeの世話に欠かせない動詞。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Pflanzen で語尾に -n を付ける規則的なパターン。動詞pflanzen（植える）と語源が同じ名詞なので、一緒に覚えると定着しやすい。室内でも屋外でも使える基本的な「植物」を表す語。"
+    },
+    {
+      type: "noun", term: "der Rasen", plural: "die Rasen",
+      meaning_ja: "芝生",
+      examples: [
+        { de: "Der Rasen ist im Sommer sehr grün.", ja: "芝生は夏にとても緑色です。" },
+        { de: "Wir mähen jeden Samstag den Rasen.", ja: "私たちは毎週土曜日に芝生を刈ります。" }
+      ],
+      related: [ { term: "mähen", note_ja: "「（芝を）刈る」。Rasenの手入れに使う基本動詞。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Rasen で変化しない無変化パターン（der Lehrerと同じグループ、ウムラウトしない点に注意）。„den Rasen mähen“（芝生を刈る）はセットでよく使われる表現。"
+    },
+    {
+      type: "verb", term: "gießen", conjugation: "ich gieße / du gießt / er-sie-es gießt",
+      meaning_ja: "（植物に）水をやる",
+      examples: [
+        { de: "Ich gieße jeden Tag die Blumen.", ja: "私は毎日花に水をやります。" },
+        { de: "Gießt du schon die Pflanzen?", ja: "もう植物に水をやりましたか？" }
+      ],
+      related: [ { term: "das Wasser", note_ja: "「水」。gießen（水をやる）に使うもの。" } ],
+      explanation_ja: "不規則動詞。語幹が -ß で終わるため、duとer-sie-esの形はどちらも gießt（同形）になる点に注意（heißenと似たパターン）。植物やガーデニングの場面で頻出する基本動詞。"
+    },
+    {
+      type: "verb", term: "pflanzen", conjugation: "ich pflanze / du pflanzt / er-sie-es pflanzt",
+      meaning_ja: "植える",
+      examples: [
+        { de: "Wir pflanzen heute neue Blumen.", ja: "私たちは今日新しい花を植えます。" },
+        { de: "Pflanzt ihr auch Gemüse?", ja: "あなたたちは野菜も植えますか？" }
+      ],
+      related: [ { term: "die Pflanze", note_ja: "「植物」。pflanzenと語源が同じ名詞。" } ],
+      explanation_ja: "規則動詞。語幹が -z で終わるため、発音をしやすくするためduの語尾は-stではなく-tだけになる（pflanzt、tanzenと同じパターン）。春や秋に庭や畑で植物を「植える」ときに使う基本動詞。"
+    },
+    {
+      type: "verb", term: "mähen", conjugation: "ich mähe / du mähst / er-sie-es mäht",
+      meaning_ja: "（芝を）刈る",
+      examples: [
+        { de: "Mein Vater mäht jeden Samstag den Rasen.", ja: "父は毎週土曜日に芝生を刈ります。" },
+        { de: "Ich mähe den Rasen nicht gern.", ja: "私は芝生を刈るのが好きではありません。" }
+      ],
+      related: [ { term: "der Rasen", note_ja: "「芝生」。mähenの対象になる基本語。" } ],
+      explanation_ja: "規則動詞（語幹 mäh- に -e/-st/-t を付ける）。„den Rasen mähen“（芝生を刈る）という組み合わせで覚えるのが効率的。庭仕事（Gartenarbeit）を表す基本動詞のひとつ。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "grün",
+      meaning_ja: "緑の",
+      examples: [
+        { de: "Der Rasen ist sehr grün.", ja: "その芝生はとても緑色です。" },
+        { de: "Sie hat ein grünes Fahrrad.", ja: "彼女は緑色の自転車を持っています。" }
+      ],
+      related: [ { term: "die Farbe", note_ja: "「色」。grün（緑）はFarbeの一種。" } ],
+      explanation_ja: "色を表す基本形容詞。名詞の前に置くときは語尾変化し „ein grünes Fahrrad“（中性・Akkusativ）のようになる。自然や植物について話すときによく使われる色の語。"
+    },
+    {
+      term: "sonnig",
+      meaning_ja: "晴れた、日当たりの良い",
+      examples: [
+        { de: "Heute ist es schön sonnig.", ja: "今日はとても良い天気（晴れ）です。" },
+        { de: "Der Garten liegt sehr sonnig.", ja: "その庭はとても日当たりが良いです。" }
+      ],
+      related: [ { term: "die Sonne", note_ja: "「太陽」。sonnigの語源になる名詞。" } ],
+      explanation_ja: "名詞die Sonne（太陽）に形容詞語尾-igを付けて作られた形容詞。天気を表すときにも、庭や部屋が「日当たりが良い」ことを表すときにも使える。"
+    },
+    {
+      term: "hoch",
+      meaning_ja: "高い",
+      examples: [
+        { de: "Die Pflanze ist schon sehr hoch.", ja: "その植物はもうとても高くなっています。" },
+        { de: "Der Baum im Garten ist sehr hoch.", ja: "庭の木はとても高いです。" }
+      ],
+      related: [ { term: "niedrig", note_ja: "「低い」。hochの対義語。" } ],
+      explanation_ja: "高さを表す基本形容詞だが、名詞の前に置くときは語幹がhoh-に変わる点に要注意（„ein hohes Haus“のように）。比較級はhöher、最上級はam höchstenと不規則に変化する。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Kannst du die Blumen gießen?",
+      meaning_ja: "花に水をやってくれる？",
+      examples: [
+        { de: "Kannst du die Blumen gießen, bevor du gehst?", ja: "出かける前に花に水をやってくれる？" },
+        { de: "Klar, ich gieße sie sofort.", ja: "もちろん、すぐに水をやるよ。" }
+      ],
+      explanation_ja: "家族や同居人に頼みごとをするときの基本フレーズ。話法の助動詞können（〜できる）を使った丁寧な依頼表現で、„Kannst du...?“は他の頼みごとにも応用できる形。"
+    },
+    {
+      phrase: "Der Garten sieht toll aus!",
+      meaning_ja: "庭、すごく素敵に見える！",
+      examples: [
+        { de: "Der Garten sieht im Sommer toll aus!", ja: "庭は夏、すごく素敵に見えます！" },
+        { de: "Danke, wir arbeiten jedes Wochenende dort.", ja: "ありがとう、私たちは毎週末そこで作業しているんです。" }
+      ],
+      explanation_ja: "見た目の感想を伝えるときに使う分離動詞aussehen（〜に見える）を使った表現。„... sieht toll aus.“の形で人や物の見た目を褒めるときに幅広く使える。"
+    },
+    {
+      phrase: "Ich brauche frische Luft.",
+      meaning_ja: "新鮮な空気が必要です。",
+      examples: [
+        { de: "Ich brauche frische Luft, gehen wir in den Garten.", ja: "新鮮な空気が必要だから、庭に行きましょう。" },
+        { de: "Nach der Arbeit brauche ich immer frische Luft.", ja: "仕事の後はいつも新鮮な空気が必要です。" }
+      ],
+      explanation_ja: "気分転換をしたいときによく使われる日常フレーズ。動詞brauchen（必要とする）を使った基本文型で、frische Luft（新鮮な空気）はそのままセットで覚えると便利。"
+    }
+  ],
+  grammarTip: {
+    title: "幹母音が変わる動詞：sprechen型・lesen型の不規則変化（e→i / e→ie）の見分け方",
+    body_ja: "ドイツ語の不規則動詞の中には、duとer-sie-esの形で幹母音eがiまたはieに変わるグループがあります。sprechen（話す）やessen（食べる）のようにe→iに変わるタイプと、lesen（読む）やempfehlen（勧める）のようにe→ieに変わるタイプの2種類があり、ichの形は変化せず、duとer-sie-esだけがこのパターンに従う点を押さえましょう。新しい動詞を覚えるときは、まずどちらのタイプか辞書で確認する習慣をつけると安心です。"
+  },
+  todayQuiz: [
+    { question: "「die Blume」の複数形は？", choices: ["die Blumen", "die Blume", "die Blumes", "der Blumen"], answerIndex: 0, explanation: "女性名詞Blumeの複数形は語尾に-nを付けるdie Blumenという規則的なパターン。" },
+    { question: "「der Rasen」の複数形は？", choices: ["die Rasen", "die Räsen", "die Rasens", "der Rasen"], answerIndex: 0, explanation: "Rasenは-enで終わる男性名詞で、複数形は変化しないdie Rasen（der Lehrerと同じ無変化パターン）。" },
+    { question: "Ergänze: „Ich ___ jeden Tag die Blumen.\"（gießenを正しい形に）", choices: ["gieße", "gießt", "gießen", "gießest"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。gießeが正解。" },
+    { question: "Ergänze: „Mein Vater ___ jeden Samstag den Rasen.\"（mähenを正しい形に）", choices: ["mähe", "mähst", "mäht", "mähen"], answerIndex: 2, explanation: "主語Vaterは3人称単数なので語尾は-t。mähtが正解。" },
+    { question: "「pflanzen」のduの正しい形はどれ？", choices: ["pflanzst", "pflanzt", "pflanze", "pflanzen"], answerIndex: 1, explanation: "語幹が-zで終わる動詞は、発音のためduの語尾が-stではなく-tだけになる（pflanzt）。" },
+    { question: "„ein ___ Haus\"（hochを正しい形に）", choices: ["hohes", "hoches", "höches", "hoch"], answerIndex: 0, explanation: "hochは名詞の前に置くとき語幹がhoh-に変わり、„ein hohes Haus“のようになる。" },
+    { question: "「sonnig」の意味として正しいものは？", choices: ["晴れた、日当たりの良い", "曇った", "風が強い", "雨の"], answerIndex: 0, explanation: "sonnigは名詞die Sonne（太陽）から作られた形容詞で「晴れた、日当たりの良い」という意味。" },
+    { question: "誰かに花への水やりを頼むときのフレーズはどれ？", choices: ["Kannst du die Blumen gießen?", "Guten Appetit!", "Ich bin satt.", "Es ist kaputt."], answerIndex: 0, explanation: "話法の助動詞könnenを使った依頼表現„Kannst du...?“を使ったフレーズ。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-29)
+// ── END_DATA ──  (last sync: 2026-12-30)
 
 function esc(s){
   if(s===undefined||s===null) return '';
