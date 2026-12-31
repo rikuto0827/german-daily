@@ -4924,8 +4924,151 @@ const GERMAN_REPORTS = [
     { question: "„Mein Geburtstag ist ___ 3. Mai.\"（日付を表す正しい前置詞）", choices: ["am", "im", "um", "an"], answerIndex: 0, explanation: "日付（日にち）を表すときは „am＋序数“ の形を使う。amはan+demの融合形。" }
   ]
 }
+,
+{
+  date: "2026-12-02",
+  dateLabel: "2026年12月2日（水）",
+  readTimeMin: 17,
+  coreItems: [
+    {
+      type: "noun", term: "der Hund", plural: "die Hunde",
+      meaning_ja: "犬",
+      examples: [
+        { de: "Ich habe einen Hund.", ja: "私は犬を1匹飼っています。" },
+        { de: "Der Hund schläft auf dem Sofa.", ja: "その犬はソファで寝ています。" }
+      ],
+      related: [ { term: "die Katze", note_ja: "「猫」。Hundと並んでドイツでよく飼われるペットの代表格。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Hunde で語尾に -e を付ける規則的なパターン。Akkusativ（4格）では„einen Hund“「meinen Hund」のように冠詞がder→den/einen型に変化する点に注意。ペットを飼っていると言うときは „Ich habe einen Hund.“ が基本の文型。"
+    },
+    {
+      type: "noun", term: "die Katze", plural: "die Katzen",
+      meaning_ja: "猫",
+      examples: [
+        { de: "Meine Katze heißt Mimi.", ja: "私の猫はミミという名前です。" },
+        { de: "Die Katze schläft den ganzen Tag.", ja: "その猫は一日中寝ています。" }
+      ],
+      related: [ { term: "der Hund", note_ja: "「犬」。Katzeとセットでペットの基本語として覚えたい。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Katzen で語尾に -n を付ける規則的なパターン。Akkusativでも女性名詞の冠詞はdie→eine/meineのままNominativと同じ形を保つので、der Hundとの変化の違いを比べておくとよい。"
+    },
+    {
+      type: "noun", term: "der Vogel", plural: "die Vögel",
+      meaning_ja: "鳥",
+      examples: [
+        { de: "Der Vogel singt jeden Morgen.", ja: "その鳥は毎朝歌います（さえずります）。" },
+        { de: "Wir haben zwei Vögel zu Hause.", ja: "私たちは家で2羽の鳥を飼っています。" }
+      ],
+      related: [ { term: "singen", note_ja: "「歌う」。既出の動詞で、鳥の「さえずる」様子を表すときにも使われる。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Vögel で語幹の母音がウムラウト化するパターン（o→ö、KopfやBauchと同じグループ）。小鳥を家で飼う場合は複数で飼うことが多いので複数形もよく使われる。"
+    },
+    {
+      type: "verb", term: "füttern", conjugation: "ich füttere / du fütterst / er-sie-es füttert",
+      meaning_ja: "餌をやる",
+      examples: [
+        { de: "Ich füttere meinen Hund jeden Abend.", ja: "私は毎晩、犬に餌をやります。" },
+        { de: "Fütterst du die Katze schon?", ja: "もう猫に餌をやりましたか？" }
+      ],
+      related: [ { term: "das Futter", note_ja: "「（動物の）餌」。fütternと同じ語源の名詞。" } ],
+      explanation_ja: "規則動詞。語幹が -er で終わるため、ich形は füttere のように語尾-eが付く。„meinen Hund füttern“のように対象の動物をAkkusativ（4格）で表すのが基本パターン。"
+    },
+    {
+      type: "verb", term: "streicheln", conjugation: "ich streichle / du streichelst / er-sie-es streichelt",
+      meaning_ja: "なでる",
+      examples: [
+        { de: "Darf ich deine Katze streicheln?", ja: "あなたの猫をなでてもいいですか？" },
+        { de: "Er streichelt den Hund sanft.", ja: "彼は犬を優しくなでます。" }
+      ],
+      related: [ { term: "die Hand", note_ja: "「手」。streicheln（なでる）の動作に使う体の部位。" } ],
+      explanation_ja: "規則動詞だが、語幹が -el で終わるため、ich形では streichle のようにeが1つ省略される（sammelnと同じパターン）。動物を優しく触れる動作を表す基本動詞。"
+    },
+    {
+      type: "verb", term: "bellen", conjugation: "ich belle / du bellst / er-sie-es bellt",
+      meaning_ja: "吠える",
+      examples: [
+        { de: "Der Hund bellt laut.", ja: "その犬は大声で吠えます。" },
+        { de: "Warum bellt dein Hund so viel?", ja: "あなたの犬はなぜそんなに吠えるのですか？" }
+      ],
+      related: [ { term: "laut", note_ja: "「うるさい、大声の」。既出の形容詞で、bellenの様子を表すときによく一緒に使われる。" } ],
+      explanation_ja: "規則動詞。犬の「吠える」という鳴き声を表す動詞で、猫の鳴き声を表すmiauen（ニャーと鳴く）と対比して覚えると語彙が広がる。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "treu",
+      meaning_ja: "忠実な",
+      examples: [
+        { de: "Hunde sind sehr treu.", ja: "犬はとても忠実です。" },
+        { de: "Mein Hund ist mir treu.", ja: "私の犬は私に忠実です。" }
+      ],
+      related: [ { term: "die Treue", note_ja: "「忠実さ」。treuから作られた名詞。" } ],
+      explanation_ja: "動物や人の「忠実さ、誠実さ」を表す形容詞。ペットについて話すときによく使われ、„jemandem treu sein“（誰かに忠実である）の形でDativ（3格）を取る点に注意。"
+    },
+    {
+      term: "klug",
+      meaning_ja: "賢い",
+      examples: [
+        { de: "Katzen sind sehr klug.", ja: "猫はとても賢いです。" },
+        { de: "Mein Vogel ist klug und lustig.", ja: "私の鳥は賢くて面白いです。" }
+      ],
+      related: [ { term: "dumm", note_ja: "「ばかな、頭の悪い」。klugの対義語。" } ],
+      explanation_ja: "知的な賢さを表す基本形容詞。動物の知能について話すときにも人と同じようにklugを使える。"
+    },
+    {
+      term: "zahm",
+      meaning_ja: "飼いならされた、おとなしい",
+      examples: [
+        { de: "Dieser Vogel ist sehr zahm.", ja: "この鳥はとてもおとなしいです（よく慣れています）。" },
+        { de: "Wilde Tiere sind nicht zahm.", ja: "野生動物はおとなしくありません。" }
+      ],
+      related: [ { term: "wild", note_ja: "「野生の」。zahmの対義語。" } ],
+      explanation_ja: "動物が人に慣れていて「おとなしい、飼いならされている」ことを表す形容詞。対義語のwild（野生の）とペアで覚えると、動物について話す語彙が広がる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Wie heißt dein Hund?",
+      meaning_ja: "あなたの犬の名前は何ですか？",
+      examples: [
+        { de: "Wie heißt dein Hund? – Er heißt Bruno.", ja: "あなたの犬の名前は？―ブルーノです。" },
+        { de: "Wie heißt deine Katze?", ja: "あなたの猫の名前は何ですか？" }
+      ],
+      explanation_ja: "ペットの名前を尋ねる基本フレーズ。既出の„Wie heißt du?“（あなたの名前は？）のペット版で、同じ疑問詞heißenを使う。"
+    },
+    {
+      phrase: "Darf ich deine Katze streicheln?",
+      meaning_ja: "あなたの猫をなでてもいいですか？",
+      examples: [
+        { de: "Darf ich deinen Hund streicheln?", ja: "あなたの犬をなでてもいいですか？" },
+        { de: "Ja, klar, er ist sehr freundlich.", ja: "もちろん、彼（その犬）はとても優しいですよ。" }
+      ],
+      explanation_ja: "話法の助動詞 dürfen（〜してもよい）を使った許可を求める基本文。既出のfreundlich（親しみやすい）を使った返答例も一緒に確認できる。"
+    },
+    {
+      phrase: "Ich habe einen Hund und eine Katze.",
+      meaning_ja: "私は犬と猫を飼っています。",
+      examples: [
+        { de: "Hast du Haustiere? – Ja, ich habe einen Hund und eine Katze.", ja: "ペットはいますか？―はい、犬と猫を飼っています。" },
+        { de: "Wir haben leider keine Haustiere.", ja: "残念ながら、私たちはペットを飼っていません。" }
+      ],
+      explanation_ja: "ペットを飼っていることを伝える基本文型。einen Hund（男性名詞のAkkusativ）とeine Katze（女性名詞のAkkusativ）で冠詞の形が異なる点を、今日のgrammarTipと合わせて確認したい。"
+    }
+  ],
+  grammarTip: {
+    title: "所有冠詞の格変化：meinen Hund / meine Katze — Akkusativでの変化",
+    body_ja: "所有冠詞（mein, dein, sein, ihrなど）はeinと同じように格変化します。Akkusativ（4格）では、男性名詞の冠詞がeinen/meinenのように-enに変わります：der Hund→ich habe einen Hund／meinen Hund。女性名詞・中性名詞はNominativと同じ形のままです：die Katze→meine Katze、das Buch→mein Buch。ペットについて話すとき„Ich habe einen Hund und eine Katze.“のように、名詞の性によって所有冠詞の形が変わる点に注意しましょう。"
+  },
+  todayQuiz: [
+    { question: "「Hund（犬）」の正しい複数形はどれ？", choices: ["die Hunde", "die Hunden", "die Hünder", "der Hunde"], answerIndex: 0, explanation: "Hundの複数形はdie Hundeで、語尾に-eを付ける規則的なパターン。" },
+    { question: "Ergänze: „Ich ___ meinen Hund jeden Abend.\"（fütternを正しい形に）", choices: ["füttere", "fütterst", "füttert", "füttern"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。fütternは規則動詞なのでfüttereが正解。" },
+    { question: "Ergänze: „Er ___ den Hund sanft.\"（streichelnを正しい形に）", choices: ["streichle", "streichelst", "streichelt", "streicheln"], answerIndex: 2, explanation: "主語がer（3人称単数）なので語尾は-t。streichelnは語幹が-elで終わる規則動詞でstreicheltになる。" },
+    { question: "「Vogel（鳥）」の複数形は？", choices: ["die Vögel", "die Vogel", "die Vögeln", "der Vögel"], answerIndex: 0, explanation: "複数形はdie Vögelで、語幹の母音がウムラウト化するパターン（o→ö）。" },
+    { question: "「treu」の意味として正しいものは？", choices: ["忠実な", "賢い", "うるさい", "野生の"], answerIndex: 0, explanation: "treuは「忠実な、誠実な」という意味の形容詞。" },
+    { question: "「zahm」の反対の意味を持つ形容詞は？", choices: ["wild", "klug", "laut", "ruhig"], answerIndex: 0, explanation: "zahm（おとなしい、飼いならされた）の反対はwild（野生の）。" },
+    { question: "„Ich habe einen Hund.“でeinen Hundの格はどれ？", choices: ["Akkusativ（4格）", "Dativ（3格）", "Nominativ（1格）", "Genitiv（2格）"], answerIndex: 0, explanation: "habenの目的語はAkkusativ（4格）を取るため、der Hund→einen Hundに変化する。" },
+    { question: "犬が「吠える」ことを表す動詞はどれ？", choices: ["bellen", "singen", "sprechen", "schreien"], answerIndex: 0, explanation: "犬の鳴き声「吠える」を表す動詞はbellen。singenは「歌う」、schreienは「叫ぶ」の意味。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-30)
+// ── END_DATA ──  (last sync: 2026-12-31)
 
 function esc(s){
   if(s===undefined||s===null) return '';
