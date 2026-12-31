@@ -146,149 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-12-02",
-  dateLabel: "2026年12月2日（水）",
-  readTimeMin: 17,
-  coreItems: [
-    {
-      type: "noun", term: "der Hund", plural: "die Hunde",
-      meaning_ja: "犬",
-      examples: [
-        { de: "Ich habe einen Hund.", ja: "私は犬を1匹飼っています。" },
-        { de: "Der Hund schläft auf dem Sofa.", ja: "その犬はソファで寝ています。" }
-      ],
-      related: [ { term: "die Katze", note_ja: "「猫」。Hundと並んでドイツでよく飼われるペットの代表格。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Hunde で語尾に -e を付ける規則的なパターン。Akkusativ（4格）では„einen Hund“「meinen Hund」のように冠詞がder→den/einen型に変化する点に注意。ペットを飼っていると言うときは „Ich habe einen Hund.“ が基本の文型。"
-    },
-    {
-      type: "noun", term: "die Katze", plural: "die Katzen",
-      meaning_ja: "猫",
-      examples: [
-        { de: "Meine Katze heißt Mimi.", ja: "私の猫はミミという名前です。" },
-        { de: "Die Katze schläft den ganzen Tag.", ja: "その猫は一日中寝ています。" }
-      ],
-      related: [ { term: "der Hund", note_ja: "「犬」。Katzeとセットでペットの基本語として覚えたい。" } ],
-      explanation_ja: "女性名詞（die）。複数形は die Katzen で語尾に -n を付ける規則的なパターン。Akkusativでも女性名詞の冠詞はdie→eine/meineのままNominativと同じ形を保つので、der Hundとの変化の違いを比べておくとよい。"
-    },
-    {
-      type: "noun", term: "der Vogel", plural: "die Vögel",
-      meaning_ja: "鳥",
-      examples: [
-        { de: "Der Vogel singt jeden Morgen.", ja: "その鳥は毎朝歌います（さえずります）。" },
-        { de: "Wir haben zwei Vögel zu Hause.", ja: "私たちは家で2羽の鳥を飼っています。" }
-      ],
-      related: [ { term: "singen", note_ja: "「歌う」。既出の動詞で、鳥の「さえずる」様子を表すときにも使われる。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Vögel で語幹の母音がウムラウト化するパターン（o→ö、KopfやBauchと同じグループ）。小鳥を家で飼う場合は複数で飼うことが多いので複数形もよく使われる。"
-    },
-    {
-      type: "verb", term: "füttern", conjugation: "ich füttere / du fütterst / er-sie-es füttert",
-      meaning_ja: "餌をやる",
-      examples: [
-        { de: "Ich füttere meinen Hund jeden Abend.", ja: "私は毎晩、犬に餌をやります。" },
-        { de: "Fütterst du die Katze schon?", ja: "もう猫に餌をやりましたか？" }
-      ],
-      related: [ { term: "das Futter", note_ja: "「（動物の）餌」。fütternと同じ語源の名詞。" } ],
-      explanation_ja: "規則動詞。語幹が -er で終わるため、ich形は füttere のように語尾-eが付く。„meinen Hund füttern“のように対象の動物をAkkusativ（4格）で表すのが基本パターン。"
-    },
-    {
-      type: "verb", term: "streicheln", conjugation: "ich streichle / du streichelst / er-sie-es streichelt",
-      meaning_ja: "なでる",
-      examples: [
-        { de: "Darf ich deine Katze streicheln?", ja: "あなたの猫をなでてもいいですか？" },
-        { de: "Er streichelt den Hund sanft.", ja: "彼は犬を優しくなでます。" }
-      ],
-      related: [ { term: "die Hand", note_ja: "「手」。streicheln（なでる）の動作に使う体の部位。" } ],
-      explanation_ja: "規則動詞だが、語幹が -el で終わるため、ich形では streichle のようにeが1つ省略される（sammelnと同じパターン）。動物を優しく触れる動作を表す基本動詞。"
-    },
-    {
-      type: "verb", term: "bellen", conjugation: "ich belle / du bellst / er-sie-es bellt",
-      meaning_ja: "吠える",
-      examples: [
-        { de: "Der Hund bellt laut.", ja: "その犬は大声で吠えます。" },
-        { de: "Warum bellt dein Hund so viel?", ja: "あなたの犬はなぜそんなに吠えるのですか？" }
-      ],
-      related: [ { term: "laut", note_ja: "「うるさい、大声の」。既出の形容詞で、bellenの様子を表すときによく一緒に使われる。" } ],
-      explanation_ja: "規則動詞。犬の「吠える」という鳴き声を表す動詞で、猫の鳴き声を表すmiauen（ニャーと鳴く）と対比して覚えると語彙が広がる。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "treu",
-      meaning_ja: "忠実な",
-      examples: [
-        { de: "Hunde sind sehr treu.", ja: "犬はとても忠実です。" },
-        { de: "Mein Hund ist mir treu.", ja: "私の犬は私に忠実です。" }
-      ],
-      related: [ { term: "die Treue", note_ja: "「忠実さ」。treuから作られた名詞。" } ],
-      explanation_ja: "動物や人の「忠実さ、誠実さ」を表す形容詞。ペットについて話すときによく使われ、„jemandem treu sein“（誰かに忠実である）の形でDativ（3格）を取る点に注意。"
-    },
-    {
-      term: "klug",
-      meaning_ja: "賢い",
-      examples: [
-        { de: "Katzen sind sehr klug.", ja: "猫はとても賢いです。" },
-        { de: "Mein Vogel ist klug und lustig.", ja: "私の鳥は賢くて面白いです。" }
-      ],
-      related: [ { term: "dumm", note_ja: "「ばかな、頭の悪い」。klugの対義語。" } ],
-      explanation_ja: "知的な賢さを表す基本形容詞。動物の知能について話すときにも人と同じようにklugを使える。"
-    },
-    {
-      term: "zahm",
-      meaning_ja: "飼いならされた、おとなしい",
-      examples: [
-        { de: "Dieser Vogel ist sehr zahm.", ja: "この鳥はとてもおとなしいです（よく慣れています）。" },
-        { de: "Wilde Tiere sind nicht zahm.", ja: "野生動物はおとなしくありません。" }
-      ],
-      related: [ { term: "wild", note_ja: "「野生の」。zahmの対義語。" } ],
-      explanation_ja: "動物が人に慣れていて「おとなしい、飼いならされている」ことを表す形容詞。対義語のwild（野生の）とペアで覚えると、動物について話す語彙が広がる。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Wie heißt dein Hund?",
-      meaning_ja: "あなたの犬の名前は何ですか？",
-      examples: [
-        { de: "Wie heißt dein Hund? – Er heißt Bruno.", ja: "あなたの犬の名前は？―ブルーノです。" },
-        { de: "Wie heißt deine Katze?", ja: "あなたの猫の名前は何ですか？" }
-      ],
-      explanation_ja: "ペットの名前を尋ねる基本フレーズ。既出の„Wie heißt du?“（あなたの名前は？）のペット版で、同じ疑問詞heißenを使う。"
-    },
-    {
-      phrase: "Darf ich deine Katze streicheln?",
-      meaning_ja: "あなたの猫をなでてもいいですか？",
-      examples: [
-        { de: "Darf ich deinen Hund streicheln?", ja: "あなたの犬をなでてもいいですか？" },
-        { de: "Ja, klar, er ist sehr freundlich.", ja: "もちろん、彼（その犬）はとても優しいですよ。" }
-      ],
-      explanation_ja: "話法の助動詞 dürfen（〜してもよい）を使った許可を求める基本文。既出のfreundlich（親しみやすい）を使った返答例も一緒に確認できる。"
-    },
-    {
-      phrase: "Ich habe einen Hund und eine Katze.",
-      meaning_ja: "私は犬と猫を飼っています。",
-      examples: [
-        { de: "Hast du Haustiere? – Ja, ich habe einen Hund und eine Katze.", ja: "ペットはいますか？―はい、犬と猫を飼っています。" },
-        { de: "Wir haben leider keine Haustiere.", ja: "残念ながら、私たちはペットを飼っていません。" }
-      ],
-      explanation_ja: "ペットを飼っていることを伝える基本文型。einen Hund（男性名詞のAkkusativ）とeine Katze（女性名詞のAkkusativ）で冠詞の形が異なる点を、今日のgrammarTipと合わせて確認したい。"
-    }
-  ],
-  grammarTip: {
-    title: "所有冠詞の格変化：meinen Hund / meine Katze — Akkusativでの変化",
-    body_ja: "所有冠詞（mein, dein, sein, ihrなど）はeinと同じように格変化します。Akkusativ（4格）では、男性名詞の冠詞がeinen/meinenのように-enに変わります：der Hund→ich habe einen Hund／meinen Hund。女性名詞・中性名詞はNominativと同じ形のままです：die Katze→meine Katze、das Buch→mein Buch。ペットについて話すとき„Ich habe einen Hund und eine Katze.“のように、名詞の性によって所有冠詞の形が変わる点に注意しましょう。"
-  },
-  todayQuiz: [
-    { question: "「Hund（犬）」の正しい複数形はどれ？", choices: ["die Hunde", "die Hunden", "die Hünder", "der Hunde"], answerIndex: 0, explanation: "Hundの複数形はdie Hundeで、語尾に-eを付ける規則的なパターン。" },
-    { question: "Ergänze: „Ich ___ meinen Hund jeden Abend.\"（fütternを正しい形に）", choices: ["füttere", "fütterst", "füttert", "füttern"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。fütternは規則動詞なのでfüttereが正解。" },
-    { question: "Ergänze: „Er ___ den Hund sanft.\"（streichelnを正しい形に）", choices: ["streichle", "streichelst", "streichelt", "streicheln"], answerIndex: 2, explanation: "主語がer（3人称単数）なので語尾は-t。streichelnは語幹が-elで終わる規則動詞でstreicheltになる。" },
-    { question: "「Vogel（鳥）」の複数形は？", choices: ["die Vögel", "die Vogel", "die Vögeln", "der Vögel"], answerIndex: 0, explanation: "複数形はdie Vögelで、語幹の母音がウムラウト化するパターン（o→ö）。" },
-    { question: "「treu」の意味として正しいものは？", choices: ["忠実な", "賢い", "うるさい", "野生の"], answerIndex: 0, explanation: "treuは「忠実な、誠実な」という意味の形容詞。" },
-    { question: "「zahm」の反対の意味を持つ形容詞は？", choices: ["wild", "klug", "laut", "ruhig"], answerIndex: 0, explanation: "zahm（おとなしい、飼いならされた）の反対はwild（野生の）。" },
-    { question: "„Ich habe einen Hund.“でeinen Hundの格はどれ？", choices: ["Akkusativ（4格）", "Dativ（3格）", "Nominativ（1格）", "Genitiv（2格）"], answerIndex: 0, explanation: "habenの目的語はAkkusativ（4格）を取るため、der Hund→einen Hundに変化する。" },
-    { question: "犬が「吠える」ことを表す動詞はどれ？", choices: ["bellen", "singen", "sprechen", "schreien"], answerIndex: 0, explanation: "犬の鳴き声「吠える」を表す動詞はbellen。singenは「歌う」、schreienは「叫ぶ」の意味。" }
-  ]
-}
-,
-{
   date: "2026-12-05",
   dateLabel: "2026年12月5日（土・復習）",
   readTimeMin: 12,
@@ -2021,8 +1878,132 @@ const GERMAN_REPORTS = [
     { question: "誰かに花への水やりを頼むときのフレーズはどれ？", choices: ["Kannst du die Blumen gießen?", "Guten Appetit!", "Ich bin satt.", "Es ist kaputt."], answerIndex: 0, explanation: "話法の助動詞könnenを使った依頼表現„Kannst du...?“を使ったフレーズ。" }
   ]
 }
+,
+{
+  date: "2026-12-31",
+  dateLabel: "2026年12月31日（木）",
+  readTimeMin: 18,
+  coreItems: [
+    {
+      type: "noun", term: "das Feuerwerk", plural: "die Feuerwerke",
+      meaning_ja: "花火",
+      examples: [
+        { de: "Wir sehen uns das Feuerwerk um Mitternacht an.", ja: "私たちは真夜中に花火を見ます。" },
+        { de: "Das Feuerwerk war dieses Jahr besonders schön.", ja: "今年の花火は特にきれいでした。" }
+      ],
+      related: [ { term: "die Rakete", note_ja: "「ロケット、打ち上げ花火」。Feuerwerkを構成する道具の一つ。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Feuerwerke で語尾に -e を付ける規則的なパターン。Feuer（火）とWerk（作品・仕事）が組み合わさった複合語で、性は最後の語（das Werk）に従う。大晦日の夜、„sich (Dativ) das Feuerwerk ansehen“（花火を見る）という再帰動詞との組み合わせでよく使われる。"
+    },
+    {
+      type: "noun", term: "der Wunsch", plural: "die Wünsche",
+      meaning_ja: "願い、望み",
+      examples: [
+        { de: "Hast du einen Wunsch fürs neue Jahr?", ja: "新年の願い事はありますか？" },
+        { de: "Mein größter Wunsch ist Gesundheit für die Familie.", ja: "私の一番の願いは家族の健康です。" }
+      ],
+      related: [ { term: "sich wünschen", note_ja: "「（自分のために）望む」。Wunschと同じ語源の再帰動詞。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Wünsche で語幹の母音がウムラウト化するパターン（u→ü）。„einen Wunsch haben“（願いがある）の形で使い、新年の抱負や誕生日の願い事を話すときに頻出する。"
+    },
+    {
+      type: "noun", term: "die Rakete", plural: "die Raketen",
+      meaning_ja: "ロケット、打ち上げ花火",
+      examples: [
+        { de: "Die Kinder zünden eine Rakete an.", ja: "子供たちがロケット花火に火をつけます。" },
+        { de: "Pass auf, die Rakete ist laut!", ja: "気をつけて、その花火は大きな音がしますよ！" }
+      ],
+      related: [ { term: "das Feuerwerk", note_ja: "「花火（全体）」。Raketeはその一種の打ち上げ花火を指す。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Raketen で語尾に -n を付ける規則的なパターン。ドイツでは大晦日に個人で花火を打ち上げる習慣があり、Raketeは家庭で使う打ち上げ花火を指す日常語としてもよく使われる。"
+    },
+    {
+      type: "verb", term: "anstoßen", conjugation: "ich stoße an / du stößt an / er-sie-es stößt an",
+      meaning_ja: "乾杯する、グラスを合わせる",
+      examples: [
+        { de: "Um Mitternacht stoßen wir mit Sekt an.", ja: "真夜中にスパークリングワインで乾杯します。" },
+        { de: "Worauf stoßt ihr an?", ja: "あなたたちは何に乾杯するのですか？" }
+      ],
+      related: [ { term: "der Toast", note_ja: "「乾杯の言葉、スピーチ」。anstoßenのときに述べる言葉。" } ],
+      explanation_ja: "分離動詞（an-＋stoßen）。stoßenは幹母音がo→öに変わる不規則動詞で、duとer-sie-esの形はどちらも同じstößt（語幹が-ßで終わるためgießenなどと同じ理由）。前綴りanは人称変化すると文末に移動する。„mit etwas anstoßen“（〜で乾杯する）の形でよく使う。"
+    },
+    {
+      type: "verb", term: "explodieren", conjugation: "ich explodiere / du explodierst / er-sie-es explodiert",
+      meaning_ja: "爆発する",
+      examples: [
+        { de: "Die Rakete explodiert laut in der Luft.", ja: "そのロケット花火は空中で大きな音を立てて爆発します。" },
+        { de: "Pass auf, die Böller explodieren schnell!", ja: "気をつけて、爆竹はすぐに爆発しますよ！" }
+      ],
+      related: [ { term: "knallen", note_ja: "「バンと音を立てる」。explodierenと同じく花火や爆竹の音を表す関連語。" } ],
+      explanation_ja: "規則動詞（語幹explodier-に-e/-st/-tを付ける、外来語）。現在完了形ではseinを使う点に注意（„Die Rakete ist explodiert.“）。状態の変化を表す動詞は既出のankommenなどと同じグループでseinを使う。"
+    },
+    {
+      type: "verb", term: "zählen", conjugation: "ich zähle / du zählst / er-sie-es zählt",
+      meaning_ja: "数える",
+      examples: [
+        { de: "Wir zählen zusammen: zehn, neun, acht...", ja: "私たちは一緒に数えます：10、9、8…" },
+        { de: "Kannst du bis zehn auf Deutsch zählen?", ja: "ドイツ語で10まで数えられますか？" }
+      ],
+      related: [ { term: "die Zahl", note_ja: "「数」。zählenと同じ語源の名詞。" } ],
+      explanation_ja: "規則動詞。語幹zähl-に-e/-st/-tを付けるだけのシンプルな活用。大晦日のカウントダウン（„zehn, neun, acht, ... eins!“）で欠かせない動詞。前綴りが付くerzählen（物語る）とは意味が大きく異なる点に注意。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "fröhlich",
+      meaning_ja: "陽気な、楽しい",
+      examples: [
+        { de: "Alle sind heute Abend sehr fröhlich.", ja: "今夜はみんなとても陽気です。" },
+        { de: "Wir wünschen dir ein fröhliches neues Jahr.", ja: "あなたに楽しい新年が訪れますように。" }
+      ],
+      related: [ { term: "die Freude", note_ja: "「喜び」。fröhlichと同じ語源の名詞。" } ],
+      explanation_ja: "「陽気な、楽しい」気分を表す基本形容詞。既出の„Frohe Weihnachten!“と語源が近く、名詞の前では語尾変化する（ein fröhliches neues Jahr）。"
+    },
+    {
+      term: "gespannt",
+      meaning_ja: "わくわくしている、興味津々な",
+      examples: [
+        { de: "Ich bin gespannt, was das neue Jahr bringt.", ja: "新しい年が何をもたらすか、私はわくわくしています。" },
+        { de: "Wir sind alle gespannt auf das Feuerwerk.", ja: "私たちはみんな花火をわくわくしながら待っています。" }
+      ],
+      related: [ { term: "spannend", note_ja: "「わくわくさせる（物事の性質）」。gespanntは『わくわくしている（人の状態）』を表し、ニュアンスが異なる。" } ],
+      explanation_ja: "動詞spannen（張る）の過去分詞から来た形容詞で、「期待で張りつめている＝わくわくしている」人の状態を表す。„gespannt auf＋4格“（〜を楽しみにしている）、„gespannt sein, ob/was...“（〜かわくわくしながら待つ）の形でよく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Lass uns anstoßen!",
+      meaning_ja: "乾杯しましょう！",
+      examples: [
+        { de: "Es ist Mitternacht. Lass uns anstoßen!", ja: "真夜中です。乾杯しましょう！" },
+        { de: "Lass uns auf das neue Jahr anstoßen!", ja: "新しい年に乾杯しましょう！" }
+      ],
+      explanation_ja: "„Lass uns＋動詞（不定詞）!“（〜しましょう！）という勧誘表現。今日の分離動詞anstoßen（乾杯する）と組み合わせた、大晦日の夜にぴったりのフレーズ。"
+    },
+    {
+      phrase: "Was ist dein guter Vorsatz für 2027?",
+      meaning_ja: "2027年のあなたの抱負は何ですか？",
+      examples: [
+        { de: "Was ist dein guter Vorsatz für 2027? – Mehr lesen!", ja: "2027年の抱負は何？—もっと本を読むこと！" },
+        { de: "Hast du schon einen guten Vorsatz für das neue Jahr?", ja: "もう新年の抱負は決まりましたか？" }
+      ],
+      explanation_ja: "新年の抱負（der gute Vorsatz、複数die guten Vorsätze）を尋ねる決まり文句。年末年始の雑談で頻出する話題のひとつ。"
+    }
+  ],
+  grammarTip: {
+    title: "obwohl（〜にもかかわらず）— 逆接を表す従属接続詞",
+    body_ja: "obwohl（〜にもかかわらず）は、既出のweilやdassと同じ従属接続詞で、文の最後に動詞を置きます。例：„Obwohl es kalt ist, feiern wir draußen.“（寒いにもかかわらず、私たちは外でお祝いをします）。似た意味のtrotzdem（それにもかかわらず）は接続詞ではなく副詞なので、動詞は2番目のまま（„Es ist kalt. Trotzdem feiern wir draußen.“）という語順の違いに注意しましょう。"
+  },
+  todayQuiz: [
+    { question: "「Feuerwerk（花火）」の正しい複数形はどれ？", choices: ["die Feuerwerke", "die Feuerwerken", "die Feuerwerker", "der Feuerwerke"], answerIndex: 0, explanation: "Feuerwerkの複数形はdie Feuerwerkeで、語尾に-eを付ける規則的なパターン。" },
+    { question: "「Wunsch（願い）」の正しい複数形はどれ？", choices: ["die Wünsche", "die Wunsche", "die Wünscher", "der Wünsche"], answerIndex: 0, explanation: "Wunschの複数形はdie Wünscheで、語幹の母音がウムラウト化するパターン（u→ü）。" },
+    { question: "Ergänze: „Wir ___ um Mitternacht mit Sekt ___.\"（anstoßenを正しい形に）", choices: ["stoßen / an", "stößt / an", "stößen / an", "anstoßen / -"], answerIndex: 0, explanation: "主語がwir（1人称複数）なので不定詞と同じstoßenを使い、前綴りanは文末に残る。" },
+    { question: "„Die Rakete ___ laut explodiert.\"（現在完了形で正しい助動詞はどれ？）", choices: ["ist", "hat", "wird", "war"], answerIndex: 0, explanation: "explodierenは状態の変化を表す動詞なので、現在完了形ではseinを使う。" },
+    { question: "「zählen」の意味として正しいものは？", choices: ["数える", "話す", "物語る", "計画する"], answerIndex: 0, explanation: "zählenは「数える」という意味の規則動詞。erzählen（物語る）とは語幹は同じだが意味が異なる。" },
+    { question: "「gespannt」の意味として正しいものは？", choices: ["わくわくしている", "悲しい", "怒っている", "退屈している"], answerIndex: 0, explanation: "gespanntは期待でわくわくしている人の状態を表す形容詞。" },
+    { question: "„___ es kalt ist, feiern wir draußen.\"に入る接続詞はどれ？", choices: ["Obwohl", "Trotzdem", "Deshalb", "Und"], answerIndex: 0, explanation: "obwohlは「〜にもかかわらず」を表す従属接続詞で、動詞を文末に置く。trotzdemは副詞なので使い方が異なる。" },
+    { question: "「Lass uns anstoßen!」の意味として正しいものは？", choices: ["乾杯しましょう！", "座りましょう！", "出かけましょう！", "数えましょう！"], answerIndex: 0, explanation: "„Lass uns＋動詞!“は「〜しましょう！」という勧誘表現で、anstoßenは「乾杯する」という意味。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-30)
+// ── END_DATA ──  (last sync: 2026-12-31)
 
 function esc(s){
   if(s===undefined||s===null) return '';
