@@ -5067,8 +5067,132 @@ const GERMAN_REPORTS = [
     { question: "犬が「吠える」ことを表す動詞はどれ？", choices: ["bellen", "singen", "sprechen", "schreien"], answerIndex: 0, explanation: "犬の鳴き声「吠える」を表す動詞はbellen。singenは「歌う」、schreienは「叫ぶ」の意味。" }
   ]
 }
+,
+{
+  date: "2026-12-05",
+  dateLabel: "2026年12月5日（土・復習）",
+  readTimeMin: 12,
+  coreItems: [
+    {
+      type: "noun", term: "der Kühlschrank", plural: "die Kühlschränke",
+      meaning_ja: "冷蔵庫",
+      examples: [
+        { de: "Der Kühlschrank ist fast leer.", ja: "冷蔵庫はほとんど空っぽです。" },
+        { de: "Ich stelle die Milch in den Kühlschrank.", ja: "私は牛乳を冷蔵庫に入れます。" }
+      ],
+      related: [ { term: "der Herd", note_ja: "「コンロ、レンジ」。冷やすKühlschrankと熱するHerdは家電としてよく対で話題になる。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Kühlschränke で語幹の母音がウムラウト化するパターン（der Schrank→die Schränkeと同じタイプ）。Kühl-（冷たい）＋Schrank（収納家具）の合成語。„in den Kühlschrank stellen“のように4格（Akkusativ）と組み合わせて使う。"
+    },
+    {
+      type: "noun", term: "das Konto", plural: "die Konten",
+      meaning_ja: "銀行口座",
+      examples: [
+        { de: "Ich habe ein Konto bei dieser Bank.", ja: "私はこの銀行に口座を持っています。" },
+        { de: "Mein Konto ist fast leer.", ja: "私の口座はほとんど空です。" }
+      ],
+      related: [ { term: "die Bank", note_ja: "「銀行」。Kontoを開設する場所。" } ],
+      explanation_ja: "中性名詞（das）。複数形は die Konten で語尾に -en を付けるパターン。„ein Konto eröffnen“（口座を開設する）、„ein Konto haben“（口座を持っている）という組み合わせが頻出。"
+    },
+    {
+      type: "noun", term: "der Hund", plural: "die Hunde",
+      meaning_ja: "犬",
+      examples: [
+        { de: "Ich habe einen Hund.", ja: "私は犬を1匹飼っています。" },
+        { de: "Der Hund schläft auf dem Sofa.", ja: "その犬はソファで寝ています。" }
+      ],
+      related: [ { term: "die Katze", note_ja: "「猫」。Hundと並んでドイツでよく飼われるペットの代表格。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Hunde で語尾に -e を付ける規則的なパターン。Akkusativ（4格）では„einen Hund“「meinen Hund」のように冠詞がder→den/einen型に変化する点に注意。ペットを飼っていると言うときは „Ich habe einen Hund.“ が基本の文型。"
+    },
+    {
+      type: "verb", term: "ankommen", conjugation: "ich komme an / du kommst an / er-sie-es kommt an",
+      meaning_ja: "到着する",
+      examples: [
+        { de: "Der Zug kommt um neun Uhr an.", ja: "その電車は9時に到着します。" },
+        { de: "Wann kommst du an?", ja: "あなたはいつ到着しますか？" }
+      ],
+      related: [ { term: "abfahren", note_ja: "「出発する」。ankommenと対になる分離動詞。" } ],
+      explanation_ja: "分離動詞（kommen＋an）。前綴り an- は人称変化すると文末に移動する。kommenは語幹が変化しない動詞なので、du/erの形も規則的に -st/-t を付けるだけ（komme→kommst/kommt）。"
+    },
+    {
+      type: "verb", term: "überweisen", conjugation: "ich überweise / du überweist / er-sie-es überweist",
+      meaning_ja: "（お金を）振り込む",
+      examples: [
+        { de: "Ich überweise dir das Geld morgen.", ja: "私は明日あなたにお金を振り込みます。" },
+        { de: "Wie lange dauert eine Überweisung?", ja: "振込にはどのくらい時間がかかりますか？" }
+      ],
+      related: [ { term: "die Überweisung", note_ja: "名詞形「振込」。überweisenと語源が同じ。" } ],
+      explanation_ja: "非分離動詞（前綴り über- は常に動詞にくっついたまま）。語幹が-sで終わるため、duとerの形がどちらもüberweistになる点に注意（heißenと同じパターン）。"
+    },
+    {
+      type: "verb", term: "füttern", conjugation: "ich füttere / du fütterst / er-sie-es füttert",
+      meaning_ja: "餌をやる",
+      examples: [
+        { de: "Ich füttere meinen Hund jeden Abend.", ja: "私は毎晩、犬に餌をやります。" },
+        { de: "Fütterst du die Katze schon?", ja: "もう猫に餌をやりましたか？" }
+      ],
+      related: [ { term: "das Futter", note_ja: "「（動物の）餌」。fütternと同じ語源の名詞。" } ],
+      explanation_ja: "規則動詞。語幹が -er で終わるため、ich形は füttere のように語尾-eが付く。„meinen Hund füttern“のように対象の動物をAkkusativ（4格）で表すのが基本パターン。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "kaputt",
+      meaning_ja: "壊れている、故障した",
+      examples: [
+        { de: "Mein Handy ist kaputt.", ja: "私の携帯は壊れています。" },
+        { de: "Die Lampe im Bad ist kaputt.", ja: "浴室のランプは壊れています。" }
+      ],
+      related: [ { term: "funktionieren", note_ja: "「機能する」。kaputt（壊れている）とは反対の状態を表す動詞。" } ],
+      explanation_ja: "日常会話で非常に頻出する形容詞。物が「壊れた、故障した」という意味で使う基本語で、„Das ist kaputt.“のようにistと組み合わせて状態を表す。"
+    },
+    {
+      term: "gemütlich",
+      meaning_ja: "居心地が良い、くつろげる",
+      examples: [
+        { de: "Das Café ist sehr gemütlich.", ja: "そのカフェはとても居心地が良いです。" },
+        { de: "Wir sitzen gemütlich zu Hause.", ja: "私たちは家でくつろいで過ごしています。" }
+      ],
+      related: [ { term: "die Gemütlichkeit", note_ja: "「居心地の良さ」。gemütlichから作られる名詞。" } ],
+      explanation_ja: "場所や雰囲気の「居心地の良さ」を表す、ドイツ語らしい基本形容詞。冬に家の中で暖かくくつろぐ様子を表すときに特によく使われる。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Gute Reise!",
+      meaning_ja: "良い旅を！",
+      examples: [
+        { de: "Du fliegst morgen? Gute Reise!", ja: "明日飛行機で行くの？良い旅を！" },
+        { de: "Vielen Dank, gute Reise euch auch!", ja: "ありがとう、あなたたちも良い旅を！" }
+      ],
+      explanation_ja: "旅立つ人を見送るときの定番フレーズ。Gute Besserung!（お大事に！）やGute Nacht!（おやすみ！）と同じ „Gute + 名詞!“ のパターン。"
+    },
+    {
+      phrase: "Frohe Weihnachten!",
+      meaning_ja: "メリークリスマス！",
+      examples: [
+        { de: "Frohe Weihnachten und ein gutes neues Jahr!", ja: "メリークリスマス、そして良いお年を！" },
+        { de: "Ich wünsche dir Frohe Weihnachten!", ja: "あなたにメリークリスマスを！" }
+      ],
+      explanation_ja: "クリスマスの時期に使う定番の挨拶。froh（嬉しい、楽しい）とWeihnachten（クリスマス）を組み合わせた表現で、口頭でもカードでもよく使われる。"
+    }
+  ],
+  grammarTip: {
+    title: "今週の復習：Akkusativ（4格）でder名詞の冠詞が変わるパターン",
+    body_ja: "今週はder Hund、der Kühlschrankなど男性名詞（der）が多く登場しました。これらをAkkusativ（4格、〜を）で使うと、冠詞がder→den、ein→einenのように変化します（„Ich habe einen Hund.“／„Ich stelle die Milch in den Kühlschrank.“）。一方、女性名詞（die）・中性名詞（das）はAkkusativでもNominativと同じ形のままです（„Ich habe eine Katze.“）。名詞の性によって冠詞の変わり方が違う点を、今週の単語で振り返っておきましょう。"
+  },
+  todayQuiz: [
+    { question: "「Kühlschrank（冷蔵庫）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "Kühlschrankは男性名詞なのでder Kühlschrankが正解。" },
+    { question: "Ergänze: „Ich ___ meinen Hund jeden Abend.\"（fütternを正しい形に）", choices: ["füttere", "fütterst", "füttert", "füttern"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。füttereが正解。" },
+    { question: "„überweisen“の意味として正しいものは？", choices: ["（お金を）振り込む", "（お金を）おろす", "預け入れる", "両替する"], answerIndex: 0, explanation: "überweisenは「（お金を）振り込む」という意味の非分離動詞。" },
+    { question: "Ergänze: „Der Zug ___ um neun Uhr ___.\"（ankommenを正しい形に）", choices: ["komme / an", "kommst / an", "kommt / an", "kommen / an"], answerIndex: 2, explanation: "主語der Zugは3人称単数。分離動詞ankommenはkommt anが正解で、前綴りanは文末に残る。" },
+    { question: "「Das ist kaputt.」の意味は？", choices: ["それは壊れています", "それは安全です", "それは重要です", "それは便利です"], answerIndex: 0, explanation: "kaputtは「壊れている、故障した」という意味。" },
+    { question: "「gemütlich」の意味として正しいものは？", choices: ["居心地が良い", "忙しい", "危険な", "退屈な"], answerIndex: 0, explanation: "gemütlichは場所や雰囲気の「居心地の良さ」を表す形容詞。" },
+    { question: "„Ich habe ___ Hund.\"（正しい不定冠詞のAkkusativ形）", choices: ["einen", "ein", "eine", "einem"], answerIndex: 0, explanation: "der Hundは男性名詞で、Akkusativではein→einenに変化する。" },
+    { question: "クリスマスの挨拶として正しいフレーズはどれ？", choices: ["Frohe Weihnachten!", "Gute Reise!", "Guten Appetit!", "Viel Glück!"], answerIndex: 0, explanation: "„Frohe Weihnachten!“は「メリークリスマス！」という決まり文句。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-31)
+// ── END_DATA ──  (last sync: 2027-01-02)
 
 function esc(s){
   if(s===undefined||s===null) return '';
