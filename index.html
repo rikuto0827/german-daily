@@ -146,130 +146,6 @@ a{color:#1d4ed8}
 // ── START_DATA ──
 const GERMAN_REPORTS = [
 {
-  date: "2026-12-05",
-  dateLabel: "2026年12月5日（土・復習）",
-  readTimeMin: 12,
-  coreItems: [
-    {
-      type: "noun", term: "der Kühlschrank", plural: "die Kühlschränke",
-      meaning_ja: "冷蔵庫",
-      examples: [
-        { de: "Der Kühlschrank ist fast leer.", ja: "冷蔵庫はほとんど空っぽです。" },
-        { de: "Ich stelle die Milch in den Kühlschrank.", ja: "私は牛乳を冷蔵庫に入れます。" }
-      ],
-      related: [ { term: "der Herd", note_ja: "「コンロ、レンジ」。冷やすKühlschrankと熱するHerdは家電としてよく対で話題になる。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Kühlschränke で語幹の母音がウムラウト化するパターン（der Schrank→die Schränkeと同じタイプ）。Kühl-（冷たい）＋Schrank（収納家具）の合成語。„in den Kühlschrank stellen“のように4格（Akkusativ）と組み合わせて使う。"
-    },
-    {
-      type: "noun", term: "das Konto", plural: "die Konten",
-      meaning_ja: "銀行口座",
-      examples: [
-        { de: "Ich habe ein Konto bei dieser Bank.", ja: "私はこの銀行に口座を持っています。" },
-        { de: "Mein Konto ist fast leer.", ja: "私の口座はほとんど空です。" }
-      ],
-      related: [ { term: "die Bank", note_ja: "「銀行」。Kontoを開設する場所。" } ],
-      explanation_ja: "中性名詞（das）。複数形は die Konten で語尾に -en を付けるパターン。„ein Konto eröffnen“（口座を開設する）、„ein Konto haben“（口座を持っている）という組み合わせが頻出。"
-    },
-    {
-      type: "noun", term: "der Hund", plural: "die Hunde",
-      meaning_ja: "犬",
-      examples: [
-        { de: "Ich habe einen Hund.", ja: "私は犬を1匹飼っています。" },
-        { de: "Der Hund schläft auf dem Sofa.", ja: "その犬はソファで寝ています。" }
-      ],
-      related: [ { term: "die Katze", note_ja: "「猫」。Hundと並んでドイツでよく飼われるペットの代表格。" } ],
-      explanation_ja: "男性名詞（der）。複数形は die Hunde で語尾に -e を付ける規則的なパターン。Akkusativ（4格）では„einen Hund“「meinen Hund」のように冠詞がder→den/einen型に変化する点に注意。ペットを飼っていると言うときは „Ich habe einen Hund.“ が基本の文型。"
-    },
-    {
-      type: "verb", term: "ankommen", conjugation: "ich komme an / du kommst an / er-sie-es kommt an",
-      meaning_ja: "到着する",
-      examples: [
-        { de: "Der Zug kommt um neun Uhr an.", ja: "その電車は9時に到着します。" },
-        { de: "Wann kommst du an?", ja: "あなたはいつ到着しますか？" }
-      ],
-      related: [ { term: "abfahren", note_ja: "「出発する」。ankommenと対になる分離動詞。" } ],
-      explanation_ja: "分離動詞（kommen＋an）。前綴り an- は人称変化すると文末に移動する。kommenは語幹が変化しない動詞なので、du/erの形も規則的に -st/-t を付けるだけ（komme→kommst/kommt）。"
-    },
-    {
-      type: "verb", term: "überweisen", conjugation: "ich überweise / du überweist / er-sie-es überweist",
-      meaning_ja: "（お金を）振り込む",
-      examples: [
-        { de: "Ich überweise dir das Geld morgen.", ja: "私は明日あなたにお金を振り込みます。" },
-        { de: "Wie lange dauert eine Überweisung?", ja: "振込にはどのくらい時間がかかりますか？" }
-      ],
-      related: [ { term: "die Überweisung", note_ja: "名詞形「振込」。überweisenと語源が同じ。" } ],
-      explanation_ja: "非分離動詞（前綴り über- は常に動詞にくっついたまま）。語幹が-sで終わるため、duとerの形がどちらもüberweistになる点に注意（heißenと同じパターン）。"
-    },
-    {
-      type: "verb", term: "füttern", conjugation: "ich füttere / du fütterst / er-sie-es füttert",
-      meaning_ja: "餌をやる",
-      examples: [
-        { de: "Ich füttere meinen Hund jeden Abend.", ja: "私は毎晩、犬に餌をやります。" },
-        { de: "Fütterst du die Katze schon?", ja: "もう猫に餌をやりましたか？" }
-      ],
-      related: [ { term: "das Futter", note_ja: "「（動物の）餌」。fütternと同じ語源の名詞。" } ],
-      explanation_ja: "規則動詞。語幹が -er で終わるため、ich形は füttere のように語尾-eが付く。„meinen Hund füttern“のように対象の動物をAkkusativ（4格）で表すのが基本パターン。"
-    }
-  ],
-  adjectives: [
-    {
-      term: "kaputt",
-      meaning_ja: "壊れている、故障した",
-      examples: [
-        { de: "Mein Handy ist kaputt.", ja: "私の携帯は壊れています。" },
-        { de: "Die Lampe im Bad ist kaputt.", ja: "浴室のランプは壊れています。" }
-      ],
-      related: [ { term: "funktionieren", note_ja: "「機能する」。kaputt（壊れている）とは反対の状態を表す動詞。" } ],
-      explanation_ja: "日常会話で非常に頻出する形容詞。物が「壊れた、故障した」という意味で使う基本語で、„Das ist kaputt.“のようにistと組み合わせて状態を表す。"
-    },
-    {
-      term: "gemütlich",
-      meaning_ja: "居心地が良い、くつろげる",
-      examples: [
-        { de: "Das Café ist sehr gemütlich.", ja: "そのカフェはとても居心地が良いです。" },
-        { de: "Wir sitzen gemütlich zu Hause.", ja: "私たちは家でくつろいで過ごしています。" }
-      ],
-      related: [ { term: "die Gemütlichkeit", note_ja: "「居心地の良さ」。gemütlichから作られる名詞。" } ],
-      explanation_ja: "場所や雰囲気の「居心地の良さ」を表す、ドイツ語らしい基本形容詞。冬に家の中で暖かくくつろぐ様子を表すときに特によく使われる。"
-    }
-  ],
-  phrases: [
-    {
-      phrase: "Gute Reise!",
-      meaning_ja: "良い旅を！",
-      examples: [
-        { de: "Du fliegst morgen? Gute Reise!", ja: "明日飛行機で行くの？良い旅を！" },
-        { de: "Vielen Dank, gute Reise euch auch!", ja: "ありがとう、あなたたちも良い旅を！" }
-      ],
-      explanation_ja: "旅立つ人を見送るときの定番フレーズ。Gute Besserung!（お大事に！）やGute Nacht!（おやすみ！）と同じ „Gute + 名詞!“ のパターン。"
-    },
-    {
-      phrase: "Frohe Weihnachten!",
-      meaning_ja: "メリークリスマス！",
-      examples: [
-        { de: "Frohe Weihnachten und ein gutes neues Jahr!", ja: "メリークリスマス、そして良いお年を！" },
-        { de: "Ich wünsche dir Frohe Weihnachten!", ja: "あなたにメリークリスマスを！" }
-      ],
-      explanation_ja: "クリスマスの時期に使う定番の挨拶。froh（嬉しい、楽しい）とWeihnachten（クリスマス）を組み合わせた表現で、口頭でもカードでもよく使われる。"
-    }
-  ],
-  grammarTip: {
-    title: "今週の復習：Akkusativ（4格）でder名詞の冠詞が変わるパターン",
-    body_ja: "今週はder Hund、der Kühlschrankなど男性名詞（der）が多く登場しました。これらをAkkusativ（4格、〜を）で使うと、冠詞がder→den、ein→einenのように変化します（„Ich habe einen Hund.“／„Ich stelle die Milch in den Kühlschrank.“）。一方、女性名詞（die）・中性名詞（das）はAkkusativでもNominativと同じ形のままです（„Ich habe eine Katze.“）。名詞の性によって冠詞の変わり方が違う点を、今週の単語で振り返っておきましょう。"
-  },
-  todayQuiz: [
-    { question: "「Kühlschrank（冷蔵庫）」の正しい冠詞はどれ？", choices: ["der", "die", "das", "die（複数形のみ）"], answerIndex: 0, explanation: "Kühlschrankは男性名詞なのでder Kühlschrankが正解。" },
-    { question: "Ergänze: „Ich ___ meinen Hund jeden Abend.\"（fütternを正しい形に）", choices: ["füttere", "fütterst", "füttert", "füttern"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。füttereが正解。" },
-    { question: "„überweisen“の意味として正しいものは？", choices: ["（お金を）振り込む", "（お金を）おろす", "預け入れる", "両替する"], answerIndex: 0, explanation: "überweisenは「（お金を）振り込む」という意味の非分離動詞。" },
-    { question: "Ergänze: „Der Zug ___ um neun Uhr ___.\"（ankommenを正しい形に）", choices: ["komme / an", "kommst / an", "kommt / an", "kommen / an"], answerIndex: 2, explanation: "主語der Zugは3人称単数。分離動詞ankommenはkommt anが正解で、前綴りanは文末に残る。" },
-    { question: "「Das ist kaputt.」の意味は？", choices: ["それは壊れています", "それは安全です", "それは重要です", "それは便利です"], answerIndex: 0, explanation: "kaputtは「壊れている、故障した」という意味。" },
-    { question: "「gemütlich」の意味として正しいものは？", choices: ["居心地が良い", "忙しい", "危険な", "退屈な"], answerIndex: 0, explanation: "gemütlichは場所や雰囲気の「居心地の良さ」を表す形容詞。" },
-    { question: "„Ich habe ___ Hund.\"（正しい不定冠詞のAkkusativ形）", choices: ["einen", "ein", "eine", "einem"], answerIndex: 0, explanation: "der Hundは男性名詞で、Akkusativではein→einenに変化する。" },
-    { question: "クリスマスの挨拶として正しいフレーズはどれ？", choices: ["Frohe Weihnachten!", "Gute Reise!", "Guten Appetit!", "Viel Glück!"], answerIndex: 0, explanation: "„Frohe Weihnachten!“は「メリークリスマス！」という決まり文句。" }
-  ]
-}
-,
-{
   date: "2026-12-08",
   dateLabel: "2026年12月8日（火）",
   readTimeMin: 18,
@@ -2002,8 +1878,112 @@ const GERMAN_REPORTS = [
     { question: "「Lass uns anstoßen!」の意味として正しいものは？", choices: ["乾杯しましょう！", "座りましょう！", "出かけましょう！", "数えましょう！"], answerIndex: 0, explanation: "„Lass uns＋動詞!“は「〜しましょう！」という勧誘表現で、anstoßenは「乾杯する」という意味。" }
   ]
 }
+,
+{
+  date: "2027-01-02",
+  dateLabel: "2027年1月2日（土・復習）",
+  readTimeMin: 12,
+  coreItems: [
+    {
+      type: "noun", term: "die Speisekarte", plural: "die Speisekarten",
+      meaning_ja: "メニュー、献立表",
+      examples: [
+        { de: "Können wir die Speisekarte haben?", ja: "メニューをいただけますか？" },
+        { de: "Die Speisekarte ist auf Deutsch und Englisch.", ja: "メニューはドイツ語と英語で書かれています。" }
+      ],
+      related: [ { term: "das Gericht", note_ja: "「料理、一品」。Speisekarteに載っている個々の料理を指す語。" } ],
+      explanation_ja: "女性名詞（die）。複数形は die Speisekarten で語尾に -n を付ける規則的なパターン。Speise（食べ物）とKarte（カード、表）の合成語で、レストランに入ったらまず „Die Speisekarte, bitte.“（メニューをください）と頼むのが基本。"
+    },
+    {
+      type: "noun", term: "der Wunsch", plural: "die Wünsche",
+      meaning_ja: "願い、望み",
+      examples: [
+        { de: "Hast du einen Wunsch fürs neue Jahr?", ja: "新年の願い事はありますか？" },
+        { de: "Mein größter Wunsch ist Gesundheit für die Familie.", ja: "私の一番の願いは家族の健康です。" }
+      ],
+      related: [ { term: "sich wünschen", note_ja: "「（自分のために）望む」。Wunschと同じ語源の再帰動詞。" } ],
+      explanation_ja: "男性名詞（der）。複数形は die Wünsche で語幹の母音がウムラウト化するパターン（u→ü）。„einen Wunsch haben“（願いがある）の形で使い、新年の抱負や誕生日の願い事を話すときに頻出する。"
+    },
+    {
+      type: "verb", term: "gießen", conjugation: "ich gieße / du gießt / er-sie-es gießt",
+      meaning_ja: "（植物に）水をやる",
+      examples: [
+        { de: "Ich gieße jeden Tag die Blumen.", ja: "私は毎日花に水をやります。" },
+        { de: "Gießt du schon die Pflanzen?", ja: "もう植物に水をやりましたか？" }
+      ],
+      related: [ { term: "das Wasser", note_ja: "「水」。gießen（水をやる）に使うもの。" } ],
+      explanation_ja: "不規則動詞。語幹が -ß で終わるため、duとer-sie-esの形はどちらも gießt（同形）になる点に注意（heißenと似たパターン）。植物やガーデニングの場面で頻出する基本動詞。"
+    },
+    {
+      type: "verb", term: "anstoßen", conjugation: "ich stoße an / du stößt an / er-sie-es stößt an",
+      meaning_ja: "乾杯する、グラスを合わせる",
+      examples: [
+        { de: "Um Mitternacht stoßen wir mit Sekt an.", ja: "真夜中にスパークリングワインで乾杯します。" },
+        { de: "Worauf stoßt ihr an?", ja: "あなたたちは何に乾杯するのですか？" }
+      ],
+      related: [ { term: "der Toast", note_ja: "「乾杯の言葉、スピーチ」。anstoßenのときに述べる言葉。" } ],
+      explanation_ja: "分離動詞（an-＋stoßen）。stoßenは幹母音がo→öに変わる不規則動詞で、duとer-sie-esの形はどちらも同じstößt（語幹が-ßで終わるためgießenなどと同じ理由）。前綴りanは人称変化すると文末に移動する。„mit etwas anstoßen“（〜で乾杯する）の形でよく使う。"
+    }
+  ],
+  adjectives: [
+    {
+      term: "scharf",
+      meaning_ja: "辛い、鋭い",
+      examples: [
+        { de: "Das Curry ist mir zu scharf.", ja: "このカレーは私には辛すぎます。" },
+        { de: "Vorsicht, das Messer ist scharf!", ja: "気をつけて、そのナイフは鋭いよ！" }
+      ],
+      related: [ { term: "mild", note_ja: "「マイルドな、辛くない」。scharfの対義語（味について）。" } ],
+      explanation_ja: "「（味が）辛い」と「（刃物などが）鋭い」の両方の意味を持つ形容詞。„zu scharf“（辛すぎる）のようにzu＋形容詞で「〜すぎる」を表す形も一緒に覚えたい。"
+    },
+    {
+      term: "sonnig",
+      meaning_ja: "晴れた、日当たりの良い",
+      examples: [
+        { de: "Heute ist es schön sonnig.", ja: "今日はとても良い天気（晴れ）です。" },
+        { de: "Der Garten liegt sehr sonnig.", ja: "その庭はとても日当たりが良いです。" }
+      ],
+      related: [ { term: "die Sonne", note_ja: "「太陽」。sonnigの語源になる名詞。" } ],
+      explanation_ja: "名詞die Sonne（太陽）に形容詞語尾-igを付けて作られた形容詞。天気を表すときにも、庭や部屋が「日当たりが良い」ことを表すときにも使える。"
+    }
+  ],
+  phrases: [
+    {
+      phrase: "Zahlen, bitte!",
+      meaning_ja: "お会計をお願いします！",
+      examples: [
+        { de: "Zahlen, bitte! Wir sind fertig.", ja: "お会計をお願いします！食べ終わりました。" },
+        { de: "Können wir zusammen zahlen?", ja: "一緒に会計できますか？" }
+      ],
+      explanation_ja: "レストランで会計を頼むときの定番の決まり文句。動詞zahlen（支払う）を使った短い表現で、„Die Rechnung, bitte!“と同じ場面で使われる。"
+    },
+    {
+      phrase: "Kannst du die Blumen gießen?",
+      meaning_ja: "花に水をやってくれる？",
+      examples: [
+        { de: "Kannst du die Blumen gießen, bevor du gehst?", ja: "出かける前に花に水をやってくれる？" },
+        { de: "Klar, ich gieße sie sofort.", ja: "もちろん、すぐに水をやるよ。" }
+      ],
+      explanation_ja: "家族や同居人に頼みごとをするときの基本フレーズ。話法の助動詞können（〜できる）を使った丁寧な依頼表現で、„Kannst du...?“は他の頼みごとにも応用できる形。"
+    }
+  ],
+  grammarTip: {
+    title: "今週の復習：分離動詞の語順と、Dativ（3格）を取る動詞のパターン",
+    body_ja: "今週はgießen（水をやる）やanstoßen（乾杯する）など分離動詞（trennbare Verben）が多く登場しました。„Wir stoßen mit Sekt an.“のように、前綴り（an-など）は人称変化すると文末に移動するのが基本パターンです。また„Das Essen schmeckt mir.“のように、schmeckenやgefallenは「〜の口に合う／気に入る」人をDativ（3格）で表す動詞でした。分離動詞の語順と、Dativを取る動詞の構造、この2点を今週の単語で振り返っておきましょう。"
+  },
+  todayQuiz: [
+    { question: "「die Speisekarte」は何を指す言葉？", choices: ["メニュー、献立表", "伝票、勘定書", "注文", "レシピ"], answerIndex: 0, explanation: "die Speisekarteは「メニュー、献立表」という意味の女性名詞。" },
+    { question: "Ergänze: „Ich ___ einen Salat.\"（bestellenを正しい形に）", choices: ["bestelle", "bestellst", "bestellt", "bestellen"], answerIndex: 0, explanation: "主語がich（1人称単数）なので語尾は-e。bestelleが正解。" },
+    { question: "「der Wunsch」の複数形は？", choices: ["die Wünsche", "die Wunsche", "die Wünscher", "der Wünsche"], answerIndex: 0, explanation: "Wunschの複数形はdie Wünscheで、語幹の母音がウムラウト化するパターン（u→ü）。" },
+    { question: "Ergänze: „Wir ___ mit Sekt ___.\"（anstoßenを正しい形に）", choices: ["stoßen / an", "stößt / an", "stößen / an", "anstoßen / -"], answerIndex: 0, explanation: "主語がwir（1人称複数）なので不定詞と同じstoßenを使い、分離動詞なので前綴りanは文末に残る。" },
+    { question: "「scharf」の意味として正しいものは？", choices: ["辛い、鋭い", "甘い", "冷たい", "新鮮な"], answerIndex: 0, explanation: "scharfは「（味が）辛い」「（刃物などが）鋭い」という意味の形容詞。" },
+    { question: "「sonnig」の語源になっている名詞はどれ？", choices: ["die Sonne", "der Sommer", "die Sonde", "das Sonnenlicht"], answerIndex: 0, explanation: "sonnigは名詞die Sonne（太陽）に語尾-igを付けて作られた形容詞。" },
+    { question: "レストランで会計を頼むときの決まり文句はどれ？", choices: ["Zahlen, bitte!", "Guten Appetit!", "Ich bin satt.", "Prost!"], answerIndex: 0, explanation: "会計をお願いするときの定番フレーズはZahlen, bitte!（お会計をお願いします！）。" },
+    { question: "「Kannst du die Blumen gießen?」の意味は？", choices: ["花に水をやってくれる？", "花を買ってくれる？", "花を植えてくれる？", "花を見てくれる？"], answerIndex: 0, explanation: "„Kannst du die Blumen gießen?“は話法の助動詞könnenを使った依頼表現で「花に水をやってくれる？」という意味。" }
+  ]
+}
 ];
-// ── END_DATA ──  (last sync: 2026-12-31)
+// ── END_DATA ──  (last sync: 2027-01-02)
 
 function esc(s){
   if(s===undefined||s===null) return '';
